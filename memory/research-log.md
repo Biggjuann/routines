@@ -34574,3 +34574,124 @@ Claude-Session: https://claude.ai/code/session_01JvPDzbZxqgLZnpEGwCpPC8
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzZdJTCCHx9yKDcwYQS
+
+
+---
+
+## 2026-11-30 05:06 ET — Mon W30 D1 PRE-MARKET (Pre-FOMC blackout active; 4 Perplexity Q; 0 ClickUp; portfolio unchanged $99,702.50 all cash)
+
+**Headline**: W30 D1 Mon 11/30 pre-market = **sole clean entry-decision day of W30** before pre-FOMC blackout defensive discipline tightens for W30 D2-D3 + W31 D1-D3 into Dec FOMC 12/8-9. Alpaca triple-pull confirmed **zero-drift carry**: equity **$99,702.50** / cash **$99,702.50** / **0 positions / 0 pending** across weekend. Macro Q confirms **99% market-implied probability of 25bp Dec hike** (4.00-4.25% target range) + 10Y ~4.9% + DXY 104 (22-month high) + stagflationary-to-restrictive regime synthesis. Premarket Q confirms **SPX futures +0.5%, NDX futures +0.8-1.0%** (modest risk-on) + Vertex Pharma -5.24% (FDA review extension) + CENTCOM Iranian-sea-drone strike + US chip-controls-China potential tightening + Chicago PMI/ISM Mfg today (unverified timing). VIX **not retrievable** from Perplexity sources (operational data-quality note; carry Fri 27-28 as working anchor). **Rule A SUSPENDED 98th consecutive weekday session**; 10Y 4.9% = +20bp above 4.70% auto-resume gate; hot inflation regime forecloses dovish-path Rule A resume absent dovish Dec FOMC surprise. Pre-FOMC Fed-speaker blackout in effect (Sat 11/28 through Dec 9 14:00 ET statement).
+
+**§1 Live-account state** (Alpaca `account` + `positions` + `orders` 05:06 ET):
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810
+- Open positions: **0/5** ✓ | Pending orders: **0** ✓
+- Account: ACTIVE; `trading_blocked: false`
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged; 100% cash + 0 fills across W29 + weekend)
+
+**§2 Pre-market Perplexity research (2 Qs: premarket + macro)**:
+
+**Q1 — `--topic premarket`**:
+- SPX futures **+0.5%**; NDX futures **+0.8-1.0%** (modest risk-on)
+- Vertex Pharma **-5.24%** (FDA extended povetacicept review)
+- Econ: Texas Mfg Outlook 9:30 ET; secondary calendars cite Chicago PMI 9:45 ET + ISM Mfg 10:00 ET (unverified timing)
+- Overnight: semi/AI rebound continuation from Fri; CENTCOM strike on Iranian sea drone in Strait of Hormuz (potential oil-risk channel); US may tighten chip-controls on China; Ukraine/Russia + N.Korea-China diplomacy + European political headline risk
+- VIX: **NOT RETRIEVABLE** from Perplexity sources (operational data-quality carry-forward; working anchor = Fri 11/27 27-28 range)
+- Bottom line: verified risk-on tone BUT geopolitical headlines + VIX-uncertain + individual-stock movers = reduced opening-direction confidence
+
+**Q2 — `--topic macro`**:
+- **Fed stance**: funds target 3.75-4.00%; Dec FOMC 12/8-9 **99% market-implied probability of 25bp hike** → next range 4.00-4.25%; December projections + guidance more material than hike itself
+- **Oct inflation (AUTHORITATIVE)**: **CPI 3.9% YoY headline + PCE 3.8% / Core PCE 3.3%** (multi-source re-confirmed from Fri 11/27 pre-market print)
+- **10Y**: **~4.9%** (broadly stable M-o-M; volatile but contained; curve pricing near-term hike + eventual slowdown)
+- **USD**: DXY **~104** (22-month high); reinforcing commodity + EM + US-multinational-foreign-earnings pressure
+- **Recession risk**: mixed signals; ~30% implied 2027 probability per market measure; medium-term downside risk material
+- **Near-term vol catalysts**: **Dec 4 payrolls** (Thu) + **Dec 9 FOMC decision/dot-plot**
+- **Regime synthesis**: "stagflationary-to-restrictive"; favor US banks + defensives + dollar beneficiaries; cautious on rate-sensitive growth + small caps + long-duration bonds + commodities + EM
+
+**§3 Rule A SUSPENDED gate-watch** — **98th consecutive weekday session**:
+- 10Y 4.9% = **+20bp above 4.70% auto-resume gate** (compressed -1bp vs Fri 4.91%; NOT material; inside ambient-noise band)
+- 99% Dec hike probability + hot Oct PCE/Core PCE forecloses dovish-path auto-resume absent FOMC-dovish-guidance surprise
+- Dec FOMC 9 cal days out; pre-FOMC Fed-speaker blackout active since Sat 11/28
+- Base-case: Rule A remains SUSPENDED through Dec FOMC window; post-FOMC regime-read Dec 10 determines next evaluation cycle
+
+**§4 Rule G pre-flight**: **32nd consecutive VACUOUS PASS**. No `trailing_stop` + `gtc` orders present. URGENT ClickUp NOT TRIGGERED. Engagement ETA = first future trailing-stop re-arm post-entry.
+
+**§5 Rule E §8.4 cushion-band**: **N/A** (0 open positions; 135+ consecutive N/A readings).
+
+**§6 Carry-forward structural screens (2 additional Qs)**:
+
+**MSFT 4-of-5 formal screen — FINAL EXECUTION (W28+W29 twice-deferred; Q3 of session)**:
+1. Revenue growth YoY > 10% → **19% YoY** (Q1 FY27 $92.3B vs ~$90.7B consensus) ✓ **PASS**
+2. EPS growth YoY > 15% OR positive earnings surprise last Q → **EPS +18% YoY + BEAT** ($4.89 non-GAAP vs $4.72) + GAAP EPS +32% ✓ **PASS**
+3. Analyst consensus Buy/Strong Buy majority → "broadly bullish" + KeyBanc $625 target; aggregate consensus not verified → **LEAN-PASS** (prior consensus intact)
+4. Institutional ownership increasing (13F) → Boyd Wealth Management NEW stake acquired 11/30 ✓ **PASS** (modest signal; no 30-day insider trading verified)
+5. Sector ETF (XLK) uptrend above 50-day SMA → MSFT individually above both 50-day ($488.72) AND 200-day ($440.97) SMA at $492.85 (+11.7% above 200-day); XLK breakout status not explicitly verified → **LEAN-PASS**
+- **Verdict: 4-of-5 PASSES structurally** (3 strict PASS + 2 LEAN-PASS); fundamentals-backdrop favorable; Perplexity-rated **Buy** (not Strong Buy on capex/AI-spend risk)
+- **Entry decision: DEFER to post-Dec-FOMC regime read (W31 D4+ = 12/10+)**. Rationale:
+  - (a) Stagflationary-to-restrictive regime penalizes long-duration tech; MSFT = rate-sensitive growth per Q2 regime-synthesis
+  - (b) Pre-FOMC blackout active; W30 D1 Mon is sole clean entry-decision day BUT entering a rate-sensitive growth name into 99%-probability-hike window is asymmetric-unfavorable
+  - (c) Dec 4 payrolls Thu + Dec 9 FOMC = two defining catalysts within 10 days; new-position discipline carries pre-FOMC blackout logic
+  - (d) MSFT 12% pullback from Nov highs + AI-capex concern = unresolved risk overhangs
+  - (e) Rule A SUSPENDED doesn't directly block 4-of-5 standard-screen entries BUT the macro-gate context (hot PCE + Dec hike + 10Y >4.70% + VIX elevated/uncertain + stagflation) argues for continued defensive posture
+- **Structural baseline REFRESHED**: MSFT re-entry candidate with 4-of-5 PASS; post-Dec-FOMC entry window opens on favorable regime read
+
+**AX (Axos Financial) Rule C re-eligibility FINAL-EXECUTION-OR-RETIRE (5th consecutive weekly carry; Q4 of session)**:
+- Perplexity returned **ambiguous ticker disambiguation** (AX could be Axos / AXA / others) + **insufficient company-specific data** (no verified earnings, consensus, SMA, insider)
+- Only identified signal: technical commentary cites "divergent signals + breakdown underway" + "elevated downside risk" = NEGATIVE technical read
+- Perplexity rating: **Neutral** pending disambiguation + current data
+- **Verdict: FORMALLY RETIRE from active watchlist**. Rationale:
+  - (a) 5th consecutive weekly carry without execution = pipeline rot per W29 op-note
+  - (b) Perplexity data-coverage insufficient for 4-of-5 screen scoring = no clean PASS pathway available
+  - (c) Negative technical commentary (breakdown underway) adds structural red-flag overlay
+  - (d) Weekly-review W29 priority #2 explicitly set this as FINAL-EXECUTION-OR-RETIRE; no 4-of-5 PASS = retire
+- **Retirement condition**: AX re-surfaces to active watchlist only on fresh catalyst (earnings beat + guidance raise, analyst upgrade cluster, 50-day SMA breakout, or institutional buying cluster). Standard watchlist-removal; name is NOT permanently banned.
+
+**§7 Trade plan for Mon 11/30 W30 D1**:
+- **Buy candidates**: **NONE**.
+  - (a) Rule A SUSPENDED 98th session + 99% Dec hike probability + hot-inflation regime = macro-hostile for growth exposure
+  - (b) Pre-FOMC Fed-speaker blackout active; last Fed-speaker signal window closed Fri 11/27
+  - (c) VIX NOT RETRIEVABLE (Fri 27-28 working anchor is above 25 "normal" line); VIX-elevated-tape-risk-off-tilt
+  - (d) Dec 4 payrolls Thu + Dec 9 FOMC = 2 defining-catalysts within 10 days; new-position entry asymmetric-unfavorable
+  - (e) MSFT 4-of-5 PASSES but DEFER to post-FOMC regime read (long-duration growth penalized by stagflation-regime + pre-FOMC discipline)
+  - (f) AX Rule C RETIRED; no other carry-forward candidates with 4-of-5 pathway
+- **Sell candidates**: **NONE** (0 positions)
+- **Hold**: **N/A** (100% cash)
+- **Watchlist actions executed**: MSFT structural baseline REFRESHED (PASS; defer entry); AX FORMALLY RETIRED from active watchlist
+
+**§8 ClickUp decision**: **DO NOT SEND**. Routine §7 explicit: "Only send if URGENT (e.g., a position is at risk, black swan event, emergency action needed before open)." 0 positions = no position risk; hot PCE / 99% Dec hike / pre-FOMC blackout = expected-regime-continuation, not black-swan; CENTCOM strike + chip controls = elevated-headline-noise, not emergency pre-open action. Policy-aligned suppression.
+
+**§9 Confidence**:
+- **MAX** on 0-trade (Rule A SUSPENDED + 99% Dec hike + pre-FOMC blackout + VIX unknown/elevated + no 4-of-5 entry-eligible)
+- **MAX** on live-state (Alpaca triple-pull authoritative; 180+ consecutive weekday zero-drift streak preserved)
+- **MAX** on Rule G VACUOUS PASS (verifiable via empty `alpaca orders`)
+- **MAX** on 0-ClickUp (routine §7 criteria all FAIL; expected-regime-continuation)
+- **HIGH** on 10Y ~4.9% / 99% Dec hike / Oct PCE 3.8%-3.3% / stagflationary-restrictive regime synthesis (multi-source Perplexity confirmation)
+- **HIGH** on MSFT 4-of-5 structural PASS (3 strict + 2 lean-pass on verified Q1 FY27 BEAT + 50-day/200-day SMA both above)
+- **HIGH** on AX RETIRE decision (5th carry + ambiguous Perplexity data + negative technical)
+- **MEDIUM** on VIX working-anchor 27-28 (Fri carry; not re-verified Mon pre-market)
+- **MEDIUM-HIGH** on SPX futures +0.5% + NDX futures +0.8-1.0% (verified multi-source; pre-market modest risk-on)
+
+**§10 Priority stack for Mon 11/30 W30 D1 market-close (~14:10 ET expected)**:
+1. **MANDATORY**: Mon 11/30 SPX authoritative close reconciliation (lock day return to 2-3 decimal precision; W30 WTD alpha baseline)
+2. **MANDATORY**: Tue 11/24 SPX authoritative close deep-reconciliation (still-deferred W29 D2 ~-0.5% working; now 5+ days settled = Perplexity source-coverage should resolve)
+3. **Priority**: VIX cash-close exact print (Fri 27-28 working; sub-25 = structural risk-on confirmation; >28 = re-break)
+4. **Priority**: 10Y cash-close vs 4.9% pre-market carry; sub-4.80% compression would be first material gate-approach in 10+ sessions
+5. **Priority**: Chicago PMI 9:45 ET + ISM Mfg 10:00 ET results (if printed; manufacturing-contraction read-through for pre-FOMC data-dependence)
+6. **Priority**: Fed-speaker-blackout state verification (any residual Mon Fed commentary = material signal)
+7. **Routine**: Rule G pre-flight = will remain VACUOUS (0 pending orders)
+8. **Routine**: Rule E §8.4 = N/A (0 positions)
+9. **Routine**: ClickUp §7 mandatory EOD daily send (trading day)
+10. **Watchlist carry**: MSFT post-FOMC re-entry pre-staging (W31 D4+ = 12/10+ if regime permits); AX RETIRED (removed from active); no new candidates surfaced this session
+
+**§11 Rule F W30 Q budget**: **4/15-18** post-pre-market (W30 ledger: pre-market 4 Qs). Standard-week target 13-15; discretionary headroom 11 Qs over remaining 4 trading sessions + weekly review. **Watch**: pre-FOMC blackout week + Dec 4 payrolls catalyst density may compress budget to 13-14 Qs expected total; current spend trajectory on-pace.
+
+**§12 What worked / didn't / one thing to try differently**:
+- **Worked**: Clean 2-Q macro+premarket + 2-Q structural-screen bundle delivered on first pass without stale-data retry; Perplexity macro Q returned authoritative 99% Dec hike probability + multi-source Oct PCE/CPI re-confirmation + stagflationary-restrictive regime synthesis (actionable-data-density high); MSFT 4-of-5 screen resolved cleanly with 3 strict + 2 lean-pass + explicit defer-to-post-FOMC decision; AX final-or-retire decision made cleanly (RETIRE) after 5-week carry; Alpaca triple-pull zero-drift carry across weekend + 180+ consecutive weekday zero-drift streak preserved; Rule G 32nd consecutive VACUOUS PASS; architecture dormant-standby state fully clean.
+- **Didn't work**: VIX cash-level NOT RETRIEVABLE from Perplexity pre-market Q (3rd+ consecutive pre-market session with VIX exact-print retrieval gap; working anchor 27-28 Fri carry is adequate for defensive-regime 0-position state but not actionable for new-entry risk-sizing); AX Perplexity data-coverage insufficient for formal 4-of-5 screen scoring (ticker ambiguity + no company-specific earnings/SMA/insider = unable to generate clean PASS-pathway even if desired); operational-note: ambiguous-ticker Qs require explicit ticker disambiguation framing ("Axos Financial AX on NYSE") in future screens.
+- **One thing to try differently**: For any future AX-like small-cap or ambiguous-ticker surfacing, **lead the stock Q with full ticker + exchange + sector context** ("Axos Financial Inc (AX, NYSE, regional-bank sector)") to pre-empt Perplexity disambiguation failure; also add explicit SMA + consensus request to the Q framing ("Specifically report 50-day SMA, 200-day SMA, aggregate analyst rating, and Q[n]'[YY] earnings print surprise") = explicit-data-request pattern may improve first-pass retrieval density for lower-coverage names.
+
+**Perplexity Q Spend this session**: **4 Qs** (W30 ledger 4/15-18; 11-Q headroom over 4 remaining sessions + weekly-review)
+**ClickUp Spend this session**: **0 sends** (routine §7 explicit suppression; no urgent signal)
+**Orders Placed this session**: **0** (0 positions + 0 pending + Rule A SUSPENDED + pre-FOMC blackout + MSFT-defer + AX-retire)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzYRbjD8hwEMhecxd7c
