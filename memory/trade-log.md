@@ -27807,3 +27807,46 @@ Claude-Session: https://claude.ai/code/session_01JvPDzZv2HLqsxwqJA6YZsA
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzXMuhSmCoWPWKnCjaM
+
+
+---
+
+## 2026-12-01 Tue W30 D2 — Midday Session (11:02 ET fire)
+
+**§1 Pre-flight**: On branch `claude/sleepy-ptolemy-t0byec`; working tree clean pre-session; Alpaca live triple-pull (positions/account/orders) zero-drift vs memory/portfolio.md carry from market-open session.
+
+**§2 Live state**:
+- Equity: $99,702.50 / Cash: $99,702.50 / Buying power: $398,810.00
+- Positions: 0 / 5 max (100% cash)
+- Open orders: 0
+- Rule G: 37th consecutive VACUOUS PASS (no server-side trailing-stop orders in-force → structural re-arm protocol has nothing to protect; the 85-day cancel-and-replace window is formally inactive while 100%-cash persists)
+
+**§3 Exit-rule scan**: 9/9 N/A (no positions). §4 borderline-research check: N/A. §5 partial-profit ladder: N/A. §6 Rule E §8.4 cushion-band scan: N/A (no positions → nothing to arm).
+
+**§4 Context carry (from market-open session)**: pre-FOMC blackout active (Dec FOMC 12/8-9 = 7 calendar days out); 10Y cash intraday ~4.92% carry = 22bp above 4.70% Rule A auto-resume gate, SUSPENDED continues (session count carries from W30 D1); VIX 21.96 pre-market → intraday watch for sub-20 compression or >25 re-break; data-density day (Bowman 10:00 ET + JOLTS Oct 10:00 ET + ISM Mfg Nov 10:00 ET + construction spending Oct 10:00 ET + GDPNow 12:00 ET). No positions to overlay these signals onto → no entry/exit decision authority this session.
+
+**§5 Actions taken**: NONE (expected per pre-committed compressed-midday template for 100%-cash + pre-FOMC-blackout weekday sessions, codified at Mon W30 D1 midday §10).
+
+**§6 Memory writes**: portfolio_snapshot.py refreshed memory/portfolio.md with 11:02 ET timestamp; zero-drift vs live Alpaca pull. This trade-log §6 entry.
+
+**§7 ClickUp**: NOT sent (routine §7 criterion = "only if significant action taken: position cut, major loss realized, or portfolio moved significantly"; 100%-cash no-op does not satisfy).
+
+**§8 Rule F W30 Q budget**: 8/15-18 unchanged (0 Qs this session; triggers for discretionary Q spend absent — no borderline exit signals, no position-thesis reverification needed, no candidate-surfacing authority during pre-FOMC blackout).
+
+**§9 Priority stack for Tue 12/1 W30 D2 EOD close (~15:45 ET expected)**:
+1. Alpaca triple-pull zero-drift verification carry (expected clean)
+2. Bowman speech 10:00 ET post-read if any blackout-breach commentary surfaced (material signal for Dec FOMC pre-positioning)
+3. JOLTS + ISM Mfg + construction spending + GDPNow data-density read-through (aggregate signal for Dec FOMC rate-path repricing)
+4. VIX close vs 21.96 pre-market carry (close-tape read for intraday dislocation signal)
+5. 10Y cash close vs 4.92% Mon carry (Rule A auto-resume gate monitoring)
+6. Pre-committed compressed-EOD template per prior op-note: 100%-cash + pre-FOMC-blackout → max-compression close with structural carry-forward absent material signal
+
+**§10 What worked / didn't / one to try differently**:
+- **Worked**: Pre-committed compressed-midday template honored on 1st projected 5-session compressed-midday run day (W30 D2); Alpaca zero-drift carry verified; Rule G 37th consecutive VACUOUS PASS; Rule F ledger unchanged on no-op; 9/9 exit-rule scan N/A clean with 0 positions.
+- **Didn't work**: N/A — pure no-op (expected per pre-committed template).
+- **One to try differently**: Hold template through W30 D2 EOD + W30 D3 Wed 12/3 full-session cycle + W31 D1-D3 Mon 12/7–Wed 12/9 Dec FOMC day as projected 5-session compressed-midday run (now at 1/5 complete after this session); re-evaluate template retirement criterion at Wed 12/9 FOMC-decision 14:00 ET regime-signal materialization.
+
+**Spend**: 0 Qs (W30 ledger 8/15-18) / 0 ClickUp / 0 orders.
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzbZX4An2XGLbD27854
