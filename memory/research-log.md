@@ -34707,3 +34707,105 @@ Claude-Session: https://claude.ai/code/session_01JvPDzYRbjD8hwEMhecxd7c
 
 **What to watch tomorrow** (Tue 12/1 W30 D2): (1) Mon 11/30 SPX authoritative 16:00 ET cash close reconciliation (lock day return vs +0.44% intraday working); (2) Tue 11/24 SPX authoritative close deep-reconciliation (now 5 sessions post-event; still-deferred W29 D2 carry); (3) Chicago PMI + ISM Mfg Nov print results read-through (deferred from today's source-coverage gap); (4) VIX cash-close vs 23.62 intraday carry (watch for sub-23 compression = risk-on confirmation OR >25 re-break = pre-FOMC defensive re-emergence); (5) 10Y cash close vs 4.92% intraday (any sub-4.80% compression = material gate-approach); (6) Pre-FOMC blackout D4 Fed-speaker-absence continuation (base case); (7) W30 D2-D3 no-entry discipline continues per FOMC-week risk mgmt (Mon 11/30 was sole clean entry-decision day of W30 per W29-close priority stack); (8) MSFT 4-of-5 structural assessment carries forward from Mon pre-market PASS/DEFER baseline for post-FOMC re-entry re-check; (9) AX RETIRED = no further Axos coverage until fresh surfacing signal.
 
+
+
+---
+
+## 2026-12-01 05:06 ET — Tue W30 D2 PRE-MARKET (Pre-FOMC blackout D4; 2 Perplexity Q; 0 ClickUp; portfolio unchanged $99,702.50 all cash)
+
+**Headline**: W30 D2 Tue 12/1 pre-market = first day of W30 pre-FOMC no-entry discipline window (W30 D2-D3 + W31 D1-D3 through Dec FOMC 12/8-9). Alpaca triple-pull confirmed **zero-drift carry** from Mon: equity **$99,702.50** / cash **$99,702.50** / **0 positions / 0 pending**. **VIX compressed sharply to 21.96 (-7.77% overnight)** = first sub-22 print since W26 + first clean sub-25 "normal" line close in several weeks = material risk-on compression. SPX futures **+0.16% at 7,362.50** (modest follow-through to Mon rebound); NDX futures **-0.03% at 27,092.8** (flat; Alphabet-led gain offset by profit-taking elsewhere). Macro Q re-confirms **97-99% market-implied probability of 25bp Dec hike** (4.00-4.25% target range) + stagflationary-leaning regime + USD-positive bias + bearish duration. **Potential Fed-speaker signal within blackout**: Bowman scheduled 15:00 UTC (10:00 ET) = possible blackout breach observation (watch intraday for content; unusual). 10Y cash level not retrievable Perplexity Q (data-coverage gap; Mon intraday 4.92% carry).
+
+**§1 Live-account state** (Alpaca `account` + `positions` + `orders` 05:06 ET):
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810
+- Open positions: **0/5** ✓ | Pending orders: **0** ✓
+- Account: ACTIVE; `trading_blocked: false`
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged; ledger-pristine zero-drift carry from Mon 11/30 MC + Fri 11/27 auth close)
+
+**§2 Pre-market Perplexity research (2 Qs: premarket + macro)**:
+
+**Q1 — `--topic premarket`**:
+- SPX futures **+0.16% at 7,362.50**; NDX futures **-0.03% at 27,092.8** (modest divergence; tech profit-taking offsetting Alphabet strength)
+- VIX **21.96 / -7.77%** overnight = first sub-22 print since W26; sharp daily decline signals reduced near-term hedging demand
+- Econ: JOLTS Oct 10:00 ET; ISM Mfg Nov 10:00 ET; construction spending Oct 10:00 ET; GDPNow update 12:00 ET
+- **Fed event: Bowman speech 15:00 UTC (10:00 ET)** = possible pre-FOMC blackout breach; watch intraday for content
+- Overnight: DXY near 20-month high ahead of jobs data; AI/tech momentum supported global equities (KOSPI rally; Alphabet lifting Nasdaq); Iran-related geopolitical risk + improved risk sentiment
+- Top movers: not reliably retrieved (explicit non-fabrication)
+- Bottom line: modest risk-on tone + VIX compression + MSG geopolitical overhang + pre-FOMC blackout tightening
+
+**Q2 — `--topic macro`**:
+- **Fed stance**: policy 3.75-4.00%; Dec FOMC 12/8-9 **97-99% market-implied probability of 25bp hike** → 4.00-4.25%; bigger risk is 2027 path (further hikes priced through March 2027)
+- **Oct inflation (AUTHORITATIVE re-confirm)**: **PCE 3.8% YoY / Core PCE 3.3%** both +0.3% m/m; **Oct CPI ~0.4% m/m / Core CPI +0.3% m/m** (hotter than expected per multi-source)
+- **10Y**: no reliable Dec 1 spot; bearish duration bias / upside yield pressure
+- **USD**: supported by widening rate outlook + expected Fed hike; USD-positive bias
+- **Recession**: late-cycle slowdown not confirmed recession; monitor payrolls Dec 4 + unemployment + ISM services/manufacturing + credit spreads + 2s10s curve
+- **Regime synthesis**: "stagflationary-leaning: inflation sticky, Fed tightening, growth slowing but not yet recessionary"
+- **Swing-trader takeaway**: Favor USD strength + short-duration/value/cyclical defensives + fade long-duration growth rallies unless data weakens; main event-risk = Dec FOMC dot-plot + inflation language + 2027 guidance (not hike itself)
+
+**§3 Rule A SUSPENDED gate-watch** — **99th consecutive weekday session**:
+- 10Y cash not retrieved; Mon intraday 4.92% carry = +22bp above 4.70% auto-resume gate
+- 97-99% Dec hike + hot Oct PCE/CPI + USD 20-month high + stagflationary-regime synthesis forecloses dovish-path auto-resume absent Dec FOMC dovish-surprise
+- Dec FOMC 7 cal days out (5 trading days W30 D3 Wed 12/2 + W30 D4 Thu 12/3 + W30 D5 Fri 12/4 + W31 D1-D2 Mon 12/7–Tue 12/8 + W31 D3 Wed 12/9 FOMC-day inclusive)
+- Pre-FOMC Fed-speaker blackout active Sat 11/28 through Dec 9 14:00 ET statement (Bowman 10:00 ET potential blackout breach)
+- Base-case: Rule A remains SUSPENDED through Dec FOMC window; post-FOMC regime-read Dec 10 determines next evaluation cycle
+
+**§4 Rule G pre-flight**: **35th consecutive VACUOUS PASS**. No `trailing_stop` + `gtc` orders present. URGENT ClickUp NOT TRIGGERED. Engagement ETA = first future trailing-stop re-arm post-entry.
+
+**§5 Rule E §8.4 cushion-band**: **N/A** (0 open positions; 137+ consecutive N/A readings).
+
+**§6 Candidate screens**: **NONE EXECUTED this session**. Rationale:
+- (a) Mon W30 D1 pre-market executed MSFT 4-of-5 structural PASS/DEFER + AX Rule C formal RETIRE verdicts = both carry-forward items closed
+- (b) W30 D1 Mon was explicit sole clean entry-decision day of W30 per W29-close priority stack; W30 D2-D3 enters pre-FOMC no-entry discipline window
+- (c) Pre-FOMC blackout D4 + 97-99% Dec hike + stagflationary-regime + USD 20-month high = macro-hostile for new-entry commitment
+- (d) No new candidate surfacing from overnight tape (Alphabet strength noted but already in XLK/XLC exposure universe; no 4-of-5 pathway surfaced)
+- Candidate-screening work reserved for post-Dec-FOMC regime read (W31 D4+ = Thu 12/10+)
+
+**§7 Trade plan for Tue 12/1 W30 D2**:
+- **Buy candidates**: **NONE**.
+  - (a) Rule A SUSPENDED 99th session + 97-99% Dec hike probability + hot Oct PCE/CPI regime = macro-hostile for growth exposure
+  - (b) Pre-FOMC blackout D4 active; W30 D2 = first day of 5-day W30+W31 no-entry discipline window through Dec FOMC statement
+  - (c) VIX 21.96 compressed below 25 "normal" line = risk-on tilt BUT Rule A still blocking regardless + pre-FOMC blackout still disciplining
+  - (d) MSFT 4-of-5 PASSES Mon pre-market but DEFER to post-FOMC regime read (long-duration growth penalized by stagflation-regime + pre-FOMC discipline per swing-trader takeaway)
+  - (e) AX Rule C RETIRED Mon pre-market; no other carry-forward candidates with 4-of-5 pathway
+  - (f) No fresh 4-of-5 candidate surfaced this session
+- **Sell candidates**: **NONE** (0 positions)
+- **Hold**: **N/A** (100% cash)
+- **Watchlist carry**: MSFT post-FOMC re-entry pre-staging (W31 D4+ = 12/10+ if regime permits); AX RETIRED; no new candidates
+
+**§8 ClickUp decision**: **DO NOT SEND**. Routine §7 explicit: "Only send if URGENT (e.g., a position is at risk, black swan event, emergency action needed before open)." 0 positions = no position risk; hot-inflation + 97-99% Dec hike + pre-FOMC blackout = expected-regime-continuation, not black-swan; VIX compression = constructive risk-on, not emergency; Bowman 10:00 ET speech = intraday watch-item not pre-open action. Policy-aligned suppression.
+
+**§9 Confidence**:
+- **MAX** on 0-trade (Rule A SUSPENDED 99th + 97-99% Dec hike + pre-FOMC blackout D4 + no 4-of-5 fit + W30 D1 was sole clean entry-decision day)
+- **MAX** on live-state (Alpaca triple-pull authoritative; 181+ consecutive weekday zero-drift streak preserved post-Mon)
+- **MAX** on Rule G 35th consecutive VACUOUS PASS (verifiable via empty `alpaca orders`)
+- **MAX** on 0-ClickUp (routine §7 criteria all FAIL)
+- **HIGH** on macro-regime synthesis (stagflationary-leaning + 97-99% Dec hike + USD-positive + bearish-duration bias; multi-source Perplexity confirmation)
+- **HIGH** on VIX 21.96 (-7.77%) overnight compression = material risk-on but blocked by Rule A + pre-FOMC regardless
+- **MEDIUM-HIGH** on SPX futures +0.16% / NDX futures -0.03% (verified single-source morning snapshot)
+- **MEDIUM** on Bowman 10:00 ET blackout-breach-watch (Perplexity source cited; may be mis-dated or refer to non-material content)
+
+**§10 Priority stack for Tue 12/1 W30 D2 market-close (~14:10 ET expected if pre-close delivery continues; else 15:00 ET cron)**:
+1. **MANDATORY**: Tue 12/1 SPX authoritative 16:00 ET cash close reconciliation (lock Tue day return + W30 WTD alpha baseline)
+2. **MANDATORY**: Mon 11/30 SPX authoritative close reconciliation (lock Mon day return vs +0.44% intraday working from Mon MC)
+3. **MANDATORY**: Tue 11/24 SPX authoritative close deep-reconciliation (now 6 sessions post-event; still-deferred W29 D2 ~-0.5% working)
+4. **Priority**: VIX cash close vs 21.96 pre-market carry (watch for sub-20 compression = clean risk-on OR >25 re-break = pre-FOMC defensive re-emergence)
+5. **Priority**: 10Y cash close vs 4.92% Mon intraday carry (any sub-4.80% compression = material gate-approach)
+6. **Priority**: JOLTS Oct + ISM Mfg Nov + construction spending results read-through (data-density day)
+7. **Priority**: Bowman 10:00 ET speech content + any other Fed-speaker-blackout breach observation (hawkish-dovish tilt material for Dec FOMC pre-positioning)
+8. **Routine**: Rule G pre-flight expected VACUOUS PASS (0 pending orders)
+9. **Routine**: Rule E §8.4 N/A (0 positions)
+10. **Routine**: ClickUp §7 mandatory EOD daily send (trading day)
+11. **Watchlist carry**: MSFT post-FOMC re-entry pre-staging unchanged; AX RETIRED; no new candidates
+
+**§11 Rule F W30 Q budget**: **8/15-18** post-pre-market (W30 ledger: Mon pre 4 + Mon midday 0 + Mon MC 2 + Tue pre 2 = 8 total). 7-10 Q headroom over Tue EOD + Wed pre + Wed EOD + Thu pre + Thu EOD + Fri pre + Fri EOD + weekly review. Clean on-pace inside Rule F band.
+
+**§12 What worked / didn't / one thing to try differently**:
+- **Worked**: Clean 2-Q premarket+macro bundle delivered on first pass without retry (same efficiency as Mon pre-market); VIX cash-level successfully retrieved pre-market (21.96) vs Mon pre-market VIX-not-retrievable — reversal of Mon operational gap; multi-source macro Q confirmed 97-99% Dec hike + stagflationary regime + USD-positive bias + swing-trader takeaway (actionable-data-density high); Alpaca triple-pull zero-drift carry across Mon+overnight preserved 181+ consecutive weekday zero-drift streak; Rule G 35th consecutive VACUOUS PASS; architecture dormant-standby state fully clean; candidate-screen work legitimately skipped (Mon closed both MSFT + AX carry items; no new surfacing).
+- **Didn't work**: 10Y cash-level NOT retrieved from Perplexity macro Q (data-coverage gap on 12/1 spot; Mon intraday 4.92% carry adequate for current defensive-regime 0-position state but not actionable for new-entry risk-sizing); pre-market mover specifics (top 3 gainers/decliners) not reliably available (Perplexity correctly declined to fabricate — operational-win on honesty/non-fabrication, operational-loss on tape-read density).
+- **One thing to try differently**: For next session's macro Q, lead with explicit "What is the current US 10-year Treasury yield right now as of today [DATE]?" as standalone Q framing BEFORE the broader Fed-stance/inflation/USD bundle — single-fact anchor Q may extract 10Y where bundled macro Qs have failed 3+ consecutive times. If still fails on standalone, consider adding `topic 10y` to perplexity_research.py as dedicated single-fact extractor topic.
+
+**Perplexity Q Spend this session**: **2 Qs** (W30 ledger 8/15-18; 7-10 Q headroom over Tue EOD + Wed/Thu/Fri sessions + weekly-review)
+**ClickUp Spend this session**: **0 sends** (routine §7 explicit suppression; no urgent signal)
+**Orders Placed this session**: **0** (0 positions + 0 pending + Rule A SUSPENDED 99th + pre-FOMC blackout D4 + MSFT-defer + AX-retire + no 4-of-5 fit)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZv2HLqsxwqJA6YZsA
