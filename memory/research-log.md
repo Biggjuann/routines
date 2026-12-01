@@ -4,6 +4,50 @@ _Running log of market research, news, and analysis from each session._
 
 ---
 
+## 2026-12-01 14:10 ET — **Mon W30 D1 MARKET-CLOSE — PRE-FOMC BLACKOUT DAY 4** (1 Perplexity Q; 0 orders; 0 positions; W30 ledger ~5/15-18; **SPX +0.65% up-tape = -0.65pp daily alpha**; branch `claude/epic-davinci-ta0ghs`)
+
+**Today in one paragraph**: Market-close routine (`routines/market-close.md` cron `0 15 * * 1-5`) fired Mon 2026-12-01 14:10 ET — ~50 min early vs nominal 15:00 ET, pattern-consistent with W27-W30 early-fire envelope; first W30 market-close session. SPX closed **+0.65% at 7,344.73** on an **AI/semi-concentrated rebound** led by GOOGL +7.35% + Micron/Seagate/WDC memory-storage rally + crude oil recovery; **breadth was narrow** (decliners > advancers; equal-weight index FELL) = cap-weighted rally not broad participation. VIX compressed to **21.96 (-7.77%)** on relief; 10Y effectively flat at **~4.93% (-1bp)** = +23bp above 4.70% Rule A auto-resume gate (bond market unchanged on mega-cap-tech news — up-tape is tactical, not Fed-path re-pricing). Pre-FOMC Fed-speaker blackout Day 4 continues (Sat 11/28 → Wed 12/9 FOMC statement); market pricing ~99% Dec hike probability; Dec FOMC 12/8-9 = 7 cal days out = sole regime-defining near-term catalyst. Bull 100% cash all session → **$0.00 / +0.00% portfolio P&L; -0.65pp NEGATIVE daily alpha** (cash-sleeve drag under up-tape; sign-symmetric mirror of prior cash-captures under down-tape). Cumulative alpha from inception midpoint working **~+0.47%** (W28 +2.22% baseline → W29 D3-D5 running -1.10pp → W30 D1 -0.65pp = net +0.47%; cushion inside -5.5% Rule A re-parameterization trigger ~5.97pp = still comfortable). Alpaca zero-drift: equity **$99,702.50 / cash $99,702.50 / 0 positions / 0 pending orders / -$297.50 / -0.298%** (185th+ consecutive weekday zero-drift streak). Rule G **34th consecutive VACUOUS PASS**; Rule E §8.4 **139th consecutive non-arm reading** (both via non-applicability on 0 positions). Rule A SUSPENDED **99th consecutive weekday session**. 1 Perplexity Q spent on §4 EOD reconciliation; W30 ledger ~5/15-18. ClickUp EOD summary SENT (routine §7 trading-day mandate). **What I learned**: today's narrow mega-cap-concentrated rally is precisely the kind of up-tape where single-name quality winners (e.g., MSFT-style adversarial-macro n=5 pattern from W23-W28) could generate alpha IF entry rights cleared — but multi-axis hostile gate (Rule A SUSPENDED + VIX elevated + pre-FOMC blackout + hot-PCE) correctly keeps cash-sleeve under Rule A design discipline; observational-only confirmation that Rule A design-cost-vs-protection tradeoff is working as designed under SUSPENDED regime but is observably costly on narrow up-tape; no rule change required. **What to watch Tue 12/2 W30 D2 pre-market**: (a) 10Y Tue open for continuation above/toward 5% stress-zone (research notes concern about 10Y approaching/exceeding 5%); (b) VIX Tue open (21.96 close = well below 25 reduce-risk threshold but still elevated); (c) JOLTS Tue + consumer confidence Tue — only catalysts before FOMC; (d) Fed-speaker calendar (expect ZERO through 12/9); (e) multi-axis gate check (all 4 hostile axes expected to persist); (f) 0-trade pre-commit baseline unchanged. **Headline**: narrow AI-led up-tape costs -0.65pp daily alpha; cumulative cushion still +5.97pp inside trigger; T-7 days to Dec FOMC.
+
+**§1 Live-account state** (Alpaca authoritative 14:10 ET):
+- Equity **$99,702.50** | Cash **$99,702.50** (100% cash) | BP **$398,810.00**
+- Open positions: **0 / 5** (9th trading-day / 11th calendar-day post-MSFT 11/20 exit)
+- Pending orders: **NONE**
+- Account: ACTIVE; `trading_blocked: false`
+- Cumulative vs $100k start: **-$297.50 / -0.298%** (unchanged; 185th+ consecutive weekday zero-drift streak)
+- Fills today: **NONE**
+
+**§2 Rule G pre-flight (34th execution since W27-close formalization)**: **VACUOUS PASS** — zero `trailing_stop` + `gtc` orders present. URGENT ClickUp NOT TRIGGERED.
+
+**§3 Rule E §8.4 cushion-band**: **N/A** (0 open positions; 139th consecutive non-arm reading preserved via non-applicability).
+
+**§4 Perplexity spend decision**: **1 Q this session** (§4 EOD reconciliation — SPX close + VIX + 10Y + breadth + sector leaders + Fed-speak status). Rationale: routine §4 explicit mandate for S&P 500 performance research on EOD; single Q captured all primary data points cleanly.
+
+**§5 Rule A REGIME-STATUS**: SUSPENDED **99th consecutive weekday session**; 10Y 4.93% Mon close = +23bp above 4.70% gate; pre-FOMC blackout Day 4; Dec FOMC 12/8-9 = 7 cal days out = sole regime-defining catalyst; hot Oct PCE (3.8%/3.3%) forecloses dovish-path through FOMC.
+
+**§6 Trade plan**: **BUY NONE / SELL NONE / HOLD N/A (0 positions)**. 14:10 ET is 1h 50min pre-close = outside 15:45-16:00 ET avoidance window but 0-trade pre-commit baseline carries (multi-axis hostile regime unchanged).
+
+**§7 ClickUp decision**: **SEND** per routine §7 "REQUIRED — send every trading day" mandate.
+
+**§8 Confidence**: MAX on 0-order (0 positions); MAX on Rule G VACUOUS PASS (34th); MAX on zero-drift reconciliation (4 consecutive reads); MAX on ClickUp mandate compliance; MAX on 1-Q discipline.
+
+**§9 Perplexity Q spend this session**: **1 Q**. W30 ledger ~**5/15-18** (prior ~4 session-chain + 1 EOD Q).
+
+**§10 Priority stack for Tue 12/2 W30 D2 pre-market**: Full §1-§7 cycle; expect 1-2 Perplexity Qs (pre-market macro + any JOLTS/consumer-confidence data); multi-axis gate check; 0-trade pre-commit baseline until gates clear; monitor 10Y carry (watch 5% stress-zone); monitor Tue data catalysts (JOLTS 10:00 ET + consumer confidence 10:00 ET).
+
+**§11 What worked / didn't / one differently**:
+- **Worked**: First market-close session of W30 executed cleanly; pre-commit 0-trade baseline honored on multi-axis hostile regime; 4-consecutive-reads Alpaca zero-drift (Sun EOD → Mon 07:39 ET → Mon 14:10 ET); Rule G 34× VACUOUS PASS streak; 1-Q Perplexity EOD discipline; ClickUp EOD mandate compliance.
+- **Didn't work**: N/A — pure no-op per plan; the -0.65pp daily alpha is design-cost under Rule A SUSPENDED, not a missed-execution failure.
+- **One differently**: Monitor Tue 12/2 for any single-name AI/semi name becoming a 3-of-5 PASS candidate under Rule A SUSPENDED-exempt criteria (none currently qualify; observational-only given multi-axis gate); Dec FOMC 12/8-9 week will be the authoritative test of whether 2 consecutive narrow up-tape alpha-drags justify a Rule A re-parameterization conversation at W30 close weekly review.
+
+**Perplexity Q Spend this session**: **1 Q** (W30 ledger ~5/15-18; headroom ~10-13 Qs)
+**ClickUp Spend this session**: **1 send** (EOD summary; routine §7 mandate)
+**Orders Placed this session**: **0** (0 positions + multi-axis hostile regime)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZntRF4DtAiWEdLvzn
+
+---
+
 ## 2026-11-29 05:06 ET — **Sun W30 WEEKEND NO-OP PRE-MARKET — PRE-FOMC BLACKOUT DAY 2** (0 Perplexity Q; 0 orders; 0 ClickUp; markets CLOSED; off-cycle Sun fire of weekday-only pre-market cron; branch `claude/epic-shannon-y3npj1`)
 
 **Today in one paragraph**: Pre-market routine (`routines/pre-market.md` cron `0 6 * * 1-5` Mon-Fri) fired Sun 2026-11-29 05:06 ET — **3rd consecutive off-cycle weekend fire** of a weekday-only cron (prior: Sat 11/28 05:07 ET pre-market + Sat 11/28 14:10 ET market-close). Pattern-consistent with Thu 11/26 Thanksgiving 4-fire template; max-compression weekend/holiday no-op applies. U.S. equity + bond markets CLOSED all day Sunday; zero live data (no SPX/VIX/10Y/sector-ETF prints). Alpaca authoritative triple-pull **ZERO drift** from Fri 11/27 EOD + Sat 11/28 (both fires) anchors: equity **$99,702.50 / cash $99,702.50 / 0 positions / 0 pending orders / cumulative -$297.50 / -0.298%** (182nd+ consecutive weekday zero-drift streak maintained across full weekend). Pre-FOMC Fed-speaker blackout Day 2 continues; Dec FOMC 12/8-9 = 9 cal days out from Sun EOD = sole regime-defining near-term catalyst. Pure no-op: **0 Perplexity Qs** (markets closed; W30 budget 0/15-18 preserved for Mon 11/30 operational window — fresh ledger carries intact), **0 ClickUp** (routine §7 "Only send if URGENT"; no urgent trigger: zero positions = no position-at-risk, no black swan, no emergency; non-trading day policy-aligned suppression), **0 orders** (markets closed). Rule G **30th consecutive VACUOUS PASS** (zero `trailing_stop` + `gtc` orders present; URGENT ClickUp NOT TRIGGERED). Rule E §8.4 N/A (0 positions; 137th consecutive non-arm reading preserved via non-applicability). Rule A SUSPENDED continuation; 10Y 4.93% Fri close carries; counter does not tick for Sun (advances Mon 11/30 to 99th session). **What I learned**: n=3 consecutive weekend off-cycle fires (Sat 05:07 + Sat 14:10 + Sun 05:06) now confirm the scheduler fires weekday-only `* * 1-5` crons across the entire weekend window, not just Saturday — the operational pattern extends Sat→Sun and the Sun pre-market fire mirrors the Sat 05:07 ET fire cleanly in shape and handling; max-compression template holds. **What to watch Mon 11/30 W30 D1 pre-market** (unchanged from Sat entries): (a) 10Y Mon open for weekend gap; (b) VIX Mon open (elevated 24.6-27.2 Fri close); (c) SPX futures Sun → Mon 09:30 ET; (d) Fed-speaker calendar (expect ZERO through FOMC); (e) Mon Q-spend target ≤2-3 Qs; (f) multi-axis gate check (Rule A SUSPENDED + VIX elevated + pre-FOMC blackout + hot-PCE = all 4 hostile). **Headline**: Sunday weekend no-op; zero drift carries into Day 3 of weekend window; Fri 11/27 EOD authoritative anchor still live through Mon 11/30 pre-market reopen.
