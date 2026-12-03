@@ -4,6 +4,103 @@ _Running log of market research, news, and analysis from each session._
 
 ---
 
+## 2026-12-03 05:06 ET — **Thu W30 D4 PRE-MARKET NO-OP — PRE-FOMC BLACKOUT DAY 6** (2 Perplexity Q; 0 orders; 0 positions; W30 ledger ~10/15-18; SPX futures -0.3 to -0.5% mild risk-off; VIX 18.38 sub-20 first-in-weeks; branch `claude/epic-shannon-vve7hq`)
+
+**Headline**: Thu W30 D4 pre-market — SPX futures -0.3 to -0.5% / NDX futures -0.1% = mild risk-off pullback after Wed 12/2 SPX +0.81% broader up-tape; **VIX compressed to 18.38 (-4.6%) = first sub-20 print in many weeks** = strong tactical-vol relief; NVDA under pressure post Huang congressional testimony on AI-chip exports to China (overnight -1%); Salesforce weakness / Snowflake beat = AI/enterprise rotation; Fed policy 3.75-4.00%; Dec FOMC 12/8-9 25bp hike high-probability to 4.00-4.25%; Oct CPI 0.4% m/m hot; PCE 2.8-3.3% stagflationary; 10Y cash not retrievable Perplexity (Wed close carry ~5.074% = +37bp above 4.70% gate = **above 5% stress-zone**). 0 trades plan unchanged: Rule A SUSPENDED 101st+ consecutive weekday session; pre-FOMC blackout D6; MSFT post-FOMC deferral; AX RETIRED Mon pre-market; no 4-of-5 fit surfaced. Alpaca triple-pull **zero drift**: equity **$99,702.50 / cash $99,702.50 / 0 positions / 0 pending orders / cumulative -$297.50 / -0.298%**; 190th+ consecutive weekday zero-drift streak. Rule G **39th consecutive VACUOUS PASS**; Rule E §8.4 **144th consecutive N/A** reading.
+
+**§1 Live-account state** (Alpaca `account` + `positions` + `orders` 05:06 ET):
+- Equity **$99,702.50** | Cash **$99,702.50** | BP **$398,810** | 0/5 positions | 0 pending | ACTIVE
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged; 190th+ consecutive zero-drift)
+
+**§2 Pre-market Perplexity research (2 Qs: premarket + macro)**:
+
+**Q1 — `--topic premarket`**:
+- SPX e-mini futures **-0.3 to -0.5%**; NDX futures **-0.1%** (modest risk-off; sub-Mon/Tue magnitude)
+- Top pre-market movers: not reliably retrieved (correctly declined fabrication); NVDA indicated **~-1% after-hours** post Huang congressional testimony re AI-chip exports to China
+- Econ releases today: 08:30 ET initial jobless claims + continuing claims; 09:45 ET S&P Global composite PMI Nov; 10:00 ET ISM services PMI + ISM services prices/employment + Oct factory orders; 10:30 ET Challenger job cuts Nov + natural-gas storage; afternoon Treasury-bill auctions
+- Overnight catalysts: NVDA continued pressure (Huang testimony overhang); **25bp Dec hike continues pricing near-certain** (keeps rate-sensitive tech vulnerable); Salesforce fell on weaker bookings/FCF; Snowflake beat-and-raise favorably received; AI/enterprise rotation continues
+- **VIX 18.38 (-4.6%)** = **sub-20 for first time in many weeks** = material tactical-vol relief; however counter-signal to hawkish Fed backdrop
+- Bottom line: mild risk-off from Wed highs; VIX compression continues; multi-axis hostile regime intact
+
+**Q2 — `--topic macro`**:
+- **Fed stance**: policy 3.75-4.00% post-October hold; Dec FOMC 12/8-9 **25bp hike overwhelmingly expected** to 4.00-4.25%; another hike broadly expected early 2027
+- **Oct inflation (re-confirmed)**: CPI +0.4% m/m / Core CPI +0.3%; PCE **2.8%** latest reading with Core PCE **2.9-3.3%** vintage-dependent — all above 2% objective
+- **10Y Treasury**: no reliable Dec 3 spot retrieved (carries Wed close ~5.074%); key swing signal remains whether yields break higher (bearish long-duration) or fall on growth fears (favors defensives)
+- **USD**: no verified DXY spot; hawkish Fed + higher yields = supportive; sustained USD strength pressures commodities/EM/multinational earnings
+- **Recession risk**: late-cycle risk rather than confirmed contraction; flattening curve + tighter borrowing costs = downside growth risk
+- **Swing-trader takeaway**: Favor **financials, defensives, dollar beneficiaries**; cautious on high-duration tech, small caps, REITs, speculative growth; main near-term catalysts = **Dec 8-9 FOMC decision + projections** + **Nov CPI Dec 10**
+
+**§3 Rule A SUSPENDED gate-watch** — **101st+ consecutive weekday session**:
+- 10Y Dec 3 spot not retrieved; Wed close carry ~5.074% = +37bp above 4.70% auto-resume gate; **above 5% stress-zone**
+- 25bp Dec hike near-certain + hot Oct CPI/PCE + stagflationary-lean + USD 20-month-high regime forecloses dovish-path auto-resume absent Dec FOMC dovish-surprise
+- Dec FOMC 5-6 cal days out (3-4 trading days: Thu 12/3 + Fri 12/4 + Mon 12/7 + Tue 12/8 pre-FOMC + Wed 12/9 FOMC day)
+- Pre-FOMC Fed-speaker blackout active (Sat 11/28 through Dec 9 14:00 ET statement); no Fed-speaker signal expected
+- Base case: Rule A remains SUSPENDED through Dec FOMC; post-FOMC regime read Dec 10 determines next evaluation
+
+**§4 Rule G pre-flight**: **39th consecutive VACUOUS PASS**. No `trailing_stop` + `gtc` orders present. URGENT ClickUp NOT TRIGGERED. Engagement ETA = first future trailing-stop re-arm post-entry.
+
+**§5 Rule E §8.4 cushion-band**: **N/A** (0 positions; 144th+ consecutive N/A reading).
+
+**§6 Candidate screens**: **NONE EXECUTED**. Rationale:
+- (a) Mon W30 D1 pre-market closed MSFT 4-of-5 PASS/DEFER (post-FOMC re-entry pre-staging W31 D4+ = 12/10+) + AX Rule C formal RETIRE
+- (b) W30 D1 Mon was sole clean entry-decision day per W29-close priority stack; W30 D2-D5 + W31 D1-D3 enter pre-FOMC no-entry discipline window
+- (c) Pre-FOMC blackout D6 + 25bp Dec hike near-certain + stagflationary regime + 10Y above 5% stress-zone = macro-hostile for new-entry commitment
+- (d) No new 4-of-5 candidate surfaced from overnight tape; NVDA pressure continues (chase-guard intact); Salesforce/Snowflake ambiguous
+- Candidate-screening work reserved for post-Dec-FOMC regime read (W31 D4+ = Thu 12/10+)
+
+**§7 Trade plan for Thu 12/3 W30 D4**:
+- **Buy candidates**: **NONE**.
+  - (a) Rule A SUSPENDED 101st+ session + 10Y ~5.07% above 5% stress-zone + 25bp Dec hike near-certain + hot Oct CPI/PCE = macro-hostile for growth exposure
+  - (b) Pre-FOMC blackout D6 active; W30 D4 = 4th day of 5-day W30+W31 no-entry discipline window through Dec FOMC statement
+  - (c) VIX 18.38 compressed below 20 = material tactical-vol relief BUT Rule A + pre-FOMC still blocking regardless (counter-signal against hawkish-rate tape)
+  - (d) MSFT 4-of-5 PASS/DEFER Mon pre-market (long-duration growth penalized by stagflation + pre-FOMC discipline); post-FOMC W31 D4+ eligible
+  - (e) AX Rule C RETIRED Mon pre-market; no other carry-forward candidates with 4-of-5 pathway
+  - (f) NVDA chase-guard intact (Huang-testimony overhang continues)
+- **Sell candidates**: **NONE** (0 positions)
+- **Hold**: **N/A** (100% cash)
+- **Watchlist carry**: MSFT post-FOMC re-entry pre-staging (W31 D4+ = 12/10+ if regime permits); AX RETIRED; no new candidates
+
+**§8 ClickUp decision**: **DO NOT SEND**. Routine §7 explicit: "Only send if URGENT (e.g., a position is at risk, black swan event, emergency action needed before open)." 0 positions = no position risk; 25bp Dec hike + hot CPI + pre-FOMC blackout = expected regime continuation (not black-swan); VIX sub-20 = constructive risk-on tactical signal, not emergency; NVDA Huang-testimony pressure = idiosyncratic single-name item, not portfolio-wide. Policy-aligned suppression.
+
+**§9 Confidence**:
+- **MAX** on 0-trade (Rule A SUSPENDED 101st+ + pre-FOMC blackout D6 + 25bp Dec hike + no 4-of-5 fit + W30 D1 was sole clean entry-decision day)
+- **MAX** on live-state (Alpaca triple-pull authoritative; 190th+ consecutive weekday zero-drift)
+- **MAX** on Rule G VACUOUS PASS (verifiable via empty `alpaca orders`)
+- **MAX** on 0-ClickUp (routine §7 criteria all FAIL)
+- **HIGH** on macro-regime synthesis (stagflationary + 25bp Dec hike + USD-positive + bearish-duration bias; multi-source Perplexity)
+- **HIGH** on VIX 18.38 sub-20 first-in-weeks compression (verified single-source)
+- **MEDIUM-HIGH** on SPX futures -0.3 to -0.5% / NDX -0.1% (verified morning snapshot)
+- **MEDIUM** on NVDA Huang-testimony pressure (single-source overnight)
+
+**§10 Priority stack for Thu 12/3 W30 D4 market-open + midday + market-close**:
+1. ADP payroll print aftershock reconciliation (continued from Wed MC watch)
+2. 08:30 ET initial jobless claims + 10:00 ET ISM services + 09:45 ET PMI results read-through
+3. 10Y intraday vs ~5.074% Wed close carry (sustained >5% = regime-hostility confirmation; compression <5% = tactical rate-relief; sub-4.80% = material gate-approach)
+4. VIX intraday vs 18.38 pre-market (sustained <20 = material risk-on BUT counter to hawkish-rate tape = continued multi-axis divergence)
+5. NVDA Huang-testimony fallout + any further AI/semi rotation
+6. Watchlist: single-name reaching 3-of-5 PASS under Rule A SUSPENDED-exempt criteria (none currently qualify)
+7. Routine Rule G expected VACUOUS PASS
+8. Routine Rule E §8.4 N/A
+9. ClickUp §7 EOD mandatory daily send
+10. Watchlist carry: MSFT post-FOMC re-entry pre-staging unchanged; AX RETIRED; no new candidates
+11. Cushion-burn watch: W30 D1-D3 running alpha -1.46pp through Tue + any additional Wed +0.5pp down-tape correction (if Wed closed down net) partially offsets; monitor cumulative-from-inception alpha vs -5.5% re-parameterization trigger
+
+**§11 Rule F W30 Q budget**: **~10/15-18** post-pre-market (Mon chain ~5 + Tue chain 3 + Wed chain 1 + Thu pre 2 = ~11; using conservative ~10 anchor from Wed MC log). 5-8 Q headroom over Thu MO + Thu mid + Thu EOD + Fri pre + Fri EOD + Sat weekly review. Clean on-pace inside Rule F band.
+
+**§12 What worked / didn't / one thing to try differently**:
+- **Worked**: Clean 2-Q premarket+macro bundle delivered on first pass without retry; VIX cash-level successfully retrieved (18.38 sub-20); multi-source macro Q confirmed 25bp Dec hike + stagflationary regime + swing-trader takeaway (actionable-data-density high); Alpaca triple-pull zero-drift carry across Wed EOD + Thu pre-market preserved 190th+ consecutive weekday zero-drift streak; Rule G 39th consecutive VACUOUS PASS; architecture dormant-standby state fully clean; candidate-screen work legitimately skipped (Mon closed MSFT + AX carry items; no new surfacing).
+- **Didn't work**: 10Y cash-level NOT retrieved from Perplexity macro Q again (data-coverage gap on 12/3 spot; Wed close ~5.074% carry adequate for current defensive-regime 0-position state but not actionable for new-entry risk-sizing); DXY spot also not verified (same source-coverage gap pattern).
+- **One thing to try differently**: For Thu MC or Fri pre-market, try standalone single-fact anchor Q "What is the current US 10-year Treasury yield right now as of today December 3 2026?" BEFORE the bundled macro Q — this has been deferred since Tue pre-market op-note; Fri pre-market or Thu EOD is good opportunity to test single-fact extraction. If still fails, consider `topic 10y` single-fact dedicated topic addition.
+
+**Perplexity Q Spend this session**: **2 Qs** (W30 ledger ~10/15-18; 5-8 Q headroom over Thu MO + Thu mid + Thu EOD + Fri pre + Fri EOD + Sat weekly review)
+**ClickUp Spend this session**: **0 sends** (routine §7 explicit suppression; no urgent signal)
+**Orders Placed this session**: **0** (0 positions + 0 pending + Rule A SUSPENDED 101st+ + pre-FOMC blackout D6 + MSFT-defer + AX-retire + no 4-of-5 fit)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzYY1C1fENEK6kiZCiY
+
+---
+
 ## 2026-12-02 14:11 ET — **Tue W30 D2 MARKET-CLOSE NO-OP — PRE-FOMC BLACKOUT DAY 5** (1 Perplexity Q; 0 orders; 0 positions; W30 ledger ~8/15-18; SPX +0.81% up-tape; branch `claude/epic-davinci-4vykq9`)
 
 **Today in one paragraph**: Market-close routine (`routines/market-close.md` cron `0 15 * * 1-5`) fired Tue 2026-12-02 14:11 ET (~49 min early vs nominal 15:00 ET; pattern-consistent with all four W30 D2 fires 49-59 min early). 1 Perplexity Q on EOD §4 SPX + VIX + 10Y + breadth + drivers reconciliation executed cleanly. SPX closed **+0.81% at 7,404.20** = 3rd consecutive gain on broader participation than Mon's narrow AI-led rally (mid-caps outperformed; closed above 200-day SMA ~7,357); Industrials +1.76% and Tech +1.66% led; Healthcare -1.46% lagged; VIX compressed to **19.26 (-12.3%)** = 3-week low, sub-25 reduce-risk threshold cleared for 2nd W30 session running. **10Y Treasury pushed BACK ABOVE 5% STRESS-ZONE to ~5.074% (+~11.5bp intraday)** = the counter-signal confirming Rule A SUSPENDED-gate protection remains correctly engaged; +37bp above 4.70% auto-resume gate (vs Mon +23bp and effectively flat). DXY +0.36% to 104.767 continues USD strengthening on Fed-tightening expectations. Oil rising on Middle East tensions / supply concerns adds inflation risk. Fed = pre-FOMC blackout Day 5 (no fresh policy input; Dec FOMC 12/8-9 = 6-7 cal days out). **Bull day P&L $0 / 0.00% (100% cash zero drift); SPX +0.81%; alpha today -0.81pp NEGATIVE cash-sleeve drag**. W30 D1-D2 running alpha -1.46pp (Mon -0.65 + Tue -0.81) = sharpest 2-day negative-alpha compression of W30. Cumulative-from-inception midpoint working **~-0.34%** (Mon ~+0.47% - 0.81pp today); cushion inside -5.5% Rule A re-parameterization trigger compresses to **~5.16pp working** (from ~5.97pp Mon) — still comfortable clearance but 2-day burn rate elevated. Alpaca triple-pull **zero drift** from Tue pre-market + market-open + midday anchors: equity **$99,702.50 / cash $99,702.50 / 0 positions / 0 pending orders / cumulative -$297.50 / -0.298%** (189th+ consecutive weekday zero-drift streak). Rule G **38th consecutive VACUOUS PASS** (zero `trailing_stop` + `gtc` orders). Rule E §8.4 **143rd consecutive non-arm reading** (0 positions; non-applicability). Rule A SUSPENDED **100th consecutive weekday session CENTENNIAL MILESTONE preserved** (counter does not tick within same weekday); regime hostility INTENSIFIED today on 10Y re-crossing 5% stress-zone. ClickUp EOD summary SENT per routine §7 explicit "REQUIRED every trading day" mandate. **What I learned**: the W30 up-tape is self-undermining — tactical AI/semi risk-on is happening AGAINST a hostile rate tape (10Y pushed back above 5%), not on dovish-path re-pricing → Rule A SUSPENDED remains structurally correct; the cushion-burn is the expected sign-symmetric cost of designed defensive positioning under adverse up-tape micro-regime, not a signal to re-parameterize. The VIX softening <25 for 2 consecutive sessions is a tactical-vol relief signal but does NOT alone clear the multi-axis hostile gate (Rule A SUSPENDED + pre-FOMC blackout + hot-PCE remain active). **What to watch Wed W30 D3 pre-market**: (a) ADP private payroll print aftershock (08:15 ET Tue print, reaction lands Wed pre-market); (b) 10Y trajectory through 5% stress-zone (sustained >5% = regime-hostility confirmation; compression <5% = tactical rate-relief); (c) VIX sustainability below 25 or snap-back above; (d) any single-name reaching 3-of-5 PASS under Rule A SUSPENDED-exempt criteria (none currently qualify); (e) 0-trade pre-commit baseline carries into Wed; (f) 3-day cushion-burn watch — if Wed adds another -0.5pp+ negative alpha the cumulative cushion drops toward ~4.5-4.7pp = still clear but trajectory worth monitoring. **Headline**: SPX +0.81% broader up-tape; 10Y back above 5% stress-zone; Rule A SUSPENDED 100th-session cushion compresses to ~5.16pp; T-6/7 cal days to Dec FOMC.
