@@ -28546,3 +28546,51 @@ Claude-Session: https://claude.ai/code/session_01JvPDzXczoVPZwX8YfHieqg
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzbQJRD7Gp2XBkczTY5
+
+
+---
+
+## 2026-12-04 — Fri W30 D5 WEEKLY REVIEW SESSION (3 Perplexity Q; 1 ClickUp weekly report; portfolio unchanged $99,702.50 all cash)
+
+**Context**: W30 weekly review per routine `routines/weekly-review.md`; follows Fri 12/4 market-open pre-print entry; 100% cash all week; 27th consecutive zero-new-position week.
+
+**§1 Pre-flight**: On branch `claude/compassionate-gates-nphw93`; Alpaca triple-pull zero-drift (`account`/`positions`/`history 7`): equity **$99,702.50** / cash **$99,702.50** / **0 positions** / **0 pending** / **0 filled in 7 days**. Rule G 41st+ consecutive VACUOUS PASS.
+
+**§2 Weekly data pulls**: all 3 Alpaca commands executed cleanly per routine step 2.
+
+**§3 Perplexity bundle (3 Qs)**: W-o-W SPX reconciliation + NFP + sector attribution per research-log entry above.
+
+**§4 Weekly metrics** (full table in weekly-review.md):
+- Bull W30 return: **0.000%** (100% cash; equity unchanged from W29 close $99,702.50)
+- SPX W30 W-o-W: **~+0.60% working** (Fri 11/27 ~7,297 → Fri 12/4 ~7,341 midpoint)
+- **W30 alpha: ~-0.60pp NEGATIVE WORKING**
+- Total trades: 0 / Winners: 0 / Losers: 0 / Win rate: N/A
+- Cumulative-from-inception: **-$297.50 / -0.298%** unchanged
+- Cumulative-from-inception alpha midpoint: **~-3.98% working** (compressed from W29 -3.38% by -0.60pp)
+- **1.52pp inside -5.5% Rule A re-parameterization trigger** (compressed from 2.12pp at W29 close)
+
+**§5 Trade review**: 0 trades this week = no trade-by-trade review required; pre-trade candidate screens (MSFT 4-of-5 DEFER + AX Rule C RETIRED) executed Mon 11/30 pre-market per trade-log carry.
+
+**§6 Strategy review**: NO changes proposed at W30 close; all rules (A/B/C/D/E/F/G) operating as designed under SUSPENDED regime. ClickUp daily-send vs urgency-only rule-tension carries to W31-close as formal reconciliation observation item.
+
+**§7 Weekly review write**: appended to `memory/weekly-review.md` per routine step 7.
+
+**§8 Memory updates**: `portfolio_snapshot.py` refreshed (zero drift; state identical to pre-session); this trade-log entry; research-log entry.
+
+**§9 ClickUp weekly report (routine §9 REQUIRED)**: SENT per routine step 9.
+
+**§10 Self-grade**: **C** per rubric "Matched S&P ±1%" (-0.60pp inside band). Discipline grade A. Honest grading documented in weekly-review.md.
+
+**§11 Rule F W30 Q budget FINAL**: **17/15-18** (W30 ledger: Mon pre 4 + Mon MC 2 + Tue pre 2 + Thu MC 3 + Fri pre 2 + Fri MO 1 + weekly review 3 = 17 total; 1-Q headroom). Clean inside-ceiling upper-band landing under high-catalyst-density NFP D-DAY + gap-closure week.
+
+**§12 Commit + push**: `git add -A && git commit -m "Weekly review 2026-12-04 — alpha: ~-0.60pp (C grade)" && git push origin claude/compassionate-gates-nphw93` per development-branch policy.
+
+**§13 What worked / didn't / one thing to try differently**:
+- **Worked**: Weekly review executed cleanly per routine steps 1-10 with proper memory file read-sequence; Alpaca zero-drift carry across 185+ session streak preserved; 3-Q Perplexity bundle delivered clean regime read (NFP shock + sector rotation + partial SPX chain); Thu 12/3 SPX close upgrade to 7,405.98 authoritative (+0.06%) from -0.57% working intraday anchor is clean data-quality improvement; MSFT 4-of-5 structural-refresh + AX Rule C RETIRED pipeline-rot resolution are W30 structural accomplishments; sign-symmetric SUSPENDED envelope continues validating on multi-week windows.
+- **Didn't work**: Fri 12/4 SPX authoritative close NOT retrievable on 3 Perplexity attempts (source misattribution to 5,543.22); working-anchor estimate carries to Mon 12/7 pre-market as mandatory reconciliation; W30 alpha estimate ±0.2pp band (-0.4 to -0.8pp) but robust in C grade across reasonable estimation; ClickUp daily-send inconsistency across 4 EOD sessions (Mon/Tue/Wed/Fri) resolved via Thu MC consolidated-gap-closure = rule-tension not rule-violation but documentation gap.
+- **One thing to try differently**: Lead W31 D1 Mon 12/7 pre-market Perplexity Q with explicit date + "cash index" + "4:00 PM ET" + "NOT SPY ETF NOT intraday" framing for Fri 12/4 close reconciliation; budget 2-3 Qs upfront. Also observe W31 ClickUp daily-send pattern (FOMC week should have high event-density per session) and prepare formal strategy.md reconciliation proposal at W31 close if rule-tension pattern repeats.
+
+**Spend**: 3 Qs (W30 ledger 17/15-18; 1-Q headroom) / 1 ClickUp (weekly review REQUIRED) / 0 orders.
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzYf8K2YrJvKWeSCHvD
