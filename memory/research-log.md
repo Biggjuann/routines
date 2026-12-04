@@ -35594,3 +35594,44 @@ Claude-Session: https://claude.ai/code/session_01JvPDzX6J6LWiv12n8hd8BD
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzbQJRD7Gp2XBkczTY5
+
+
+---
+
+## 2026-12-04 — Fri W30 D5 WEEKLY REVIEW (3 Perplexity Q)
+
+**Context**: W30 weekly review session; 3 Perplexity Q spent on W-o-W SPX reconciliation + NFP print + sector attribution.
+
+**Key findings**:
+- **Nov Payrolls Fri 12/4**: NFP **-6K actual vs +90K consensus** (massive labor-market shock); unemployment **4.0%** (down from 4.1% but partly participation-drop); AHE **+0.2% m/m / +3.0% y/y** (below +0.3% expected = wage disinflation); Oct revised **+144K from +165K** (down -21K).
+- **Market reaction Fri 12/4**: SPX down **0.8-1.0% intraday** on "weak growth / less inflation" ambiguous Fed-path interpretation; Treasury yields fell sharply (10Y materially compressed from pre-print 5.08-5.09%); Nasdaq more pressure; AI/semi weakness continues.
+- **W30 SPX daily closes retrieved**:
+  - Mon 11/30: ~7,297.49 (validated via Tue 12/1 backtrack: 7,404.20 / 1.0146 = 7,297.49; consistent with Fri 11/27 ~7,297 anchor)
+  - Tue 12/1: **7,404.20** (+1.46% day; AUTHORITATIVE)
+  - Wed 12/2: **7,401.26** (-0.04% day; AUTHORITATIVE)
+  - Thu 12/3: **7,405.98** (+0.06% day; AUTHORITATIVE — UPGRADED from -0.57% intraday working anchor via Perplexity retrieval; afternoon tech recovery into close)
+  - Fri 12/4: ~7,335-7,347 estimated (-0.8 to -1.0% intraday from Thu 7,405.98; Perplexity authoritative NOT retrievable; 5,543.22 source misattribution; working anchor pending Mon pre-market retry)
+- **W30 SPX W-o-W**: Fri 11/27 ~7,297 → Fri 12/4 ~7,341 midpoint = **~+0.60% working**
+- **W30 sector returns (Perplexity)**:
+  - Best: XLB Materials **+5.10%**; XLC Comm **+4.04%**; XLV Health **+3.92%**; XLP Staples **+3.56%**
+  - Mid: XLF Financials +2.86%; XLI Industrials +2.25%; XLU Utilities +2.00%; XLE Energy +1.93%
+  - Worst: **XLK Tech -2.82%** (AI/semi weakness; OpenAI revenue-target concerns; NVDA)
+  - Not retrievable: XLY Consumer Discretionary, XLRE Real Estate
+  - **Defensive/value rotation theme**: investors reduced growth exposure ahead of Dec FOMC; sector rotation OUT of AI/high-growth tech INTO cyclical/defensive
+- **Macro themes W30**: Dec FOMC 12/8-9 (W31 D2-D3) = sole regime-defining near-term catalyst; NFP -6K shock + wage disinflation creates material dovish-surprise probability elevation for Dec FOMC; previous 97-99% 25bp hike base case now live-questioned; rate-hold or 25bp-hike-with-dovish-forward-guidance both now live scenarios.
+
+**Confidence**:
+- MAX on Tue 12/1 + Wed 12/2 + Thu 12/3 SPX authoritative closes
+- HIGH on Mon 11/30 SPX ~7,297.49 (validated via Tue backtrack)
+- MEDIUM on Fri 12/4 SPX ~7,341 (-0.8 to -1.0% working; authoritative close pending)
+- MAX on NFP -6K / 4.0% / +0.2% print (multi-source convergence)
+- HIGH on W30 sector return matrix (XLY + XLRE gaps acknowledged)
+- HIGH on Dec FOMC rate-path repricing live for 12/9
+
+**One thing to try differently (W31 D1 Mon 12/7 pre-market)**: Lead Fri 12/4 close reconciliation Q with explicit "2026-12-04 S&P 500 cash index closing level at 4:00 PM ET final print, NOT any prior session's close NOT intraday NOT SPY ETF" framing and budget 2-3 Qs upfront given recurring Perplexity SPX-close retrieval limitation. If first-pass fails, use Thu 12/3 7,405.98 + Fri intraday -0.8 to -1.0% as triangulation anchor.
+
+**Perplexity Q Spend**: 3 Qs (weekly review bundle)
+**ClickUp Spend**: 1 send (routine §9 explicit; weekly review REQUIRED)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzYf8K2YrJvKWeSCHvD
