@@ -4,6 +4,67 @@ _Running log of market research, news, and analysis from each session._
 
 ---
 
+## 2026-12-05 05:07 ET — **Sat W31 D-eve WEEKEND PRE-MARKET NO-OP** (anomalous Sat fire of a Mon-Fri cron; markets closed; W30 weekly review already landed Fri 12/4 commit `39fef4d`; 0 Perplexity Q; 0 ClickUp; portfolio unchanged $99,702.50 all cash; branch `claude/epic-shannon-1r29vx`)
+
+**Headline paragraph**: The pre-market routine fired Sat 2026-12-05 06:00 ET despite its cron spec `0 6 * * 1-5` (Mon-Fri only). U.S. equity markets closed on Saturday; no new price data, no new macro prints since Fri 12/4 EOD. W30 weekly review was already completed Fri 12/4 (commits `39fef4d` + auto-merge `a55a8f1`). Portfolio state unchanged from Fri 14:09 ET EOD: 100% cash $99,702.50 / 0 positions / 0 pending orders / ACTIVE / trading_blocked=false / cumulative-from-inception **-$297.50 / -0.298%** = **195th+ consecutive weekday-session zero-drift streak** (Sat weekend session counts separately). Pre-FOMC blackout continues (Dec FOMC 12/8-9 = Mon-Tue = 2-3 cal days / 1-2 trading days away). Rule A SUSPENDED carry (104th consecutive weekday-equivalent session with 10Y Fri close 5.006% / +30.6bp above 4.70% auto-resume gate). Correct posture = 0 Perplexity Q spend (no new market data available on weekend + weekly review already done + portfolio unchanged = nothing to research pre-market for Mon that wasn't already covered in the Fri EOD + W30 weekly review); 0 ClickUp (routine §7 explicit: "Only send if URGENT" + no urgent condition); 0 orders (compound-blocker stack unchanged: Rule A SUSPENDED + pre-FOMC D8 + 10Y >5% + 25bp Dec hike near-certain + MSFT-defer + AX RETIRED + no 4-of-5 fit + W31 D1 pre-FOMC entry-forbidden).
+
+**§1 Live-account triple-pull** (Alpaca `account` 05:07 ET via `portfolio_snapshot.py`):
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810
+- Open positions: **0/5** ✓ | Pending orders: **0** ✓
+- Account: ACTIVE; `trading_blocked: false`
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged; 195th+ consecutive zero-drift)
+
+**§2 Pre-market research**: **SKIPPED — weekend fire, no new data available**. Perplexity Q spend = **0**. Rationale: (a) U.S. equities closed Sat/Sun (CME futures open Sun 6 PM ET; no spot-market data on Sat 06:00 ET); (b) W30 weekly review Fri 12/4 captured the authoritative macro state (10Y 5.006%, VIX ~20.77 working, DXY 104.88, Nov NFP -6k, Dec FOMC 88% 25bp hike); (c) no new regime-defining catalyst between Fri 14:09 ET EOD and Sat 05:07 ET (= 15h window with markets closed 9h of it); (d) portfolio unchanged = no position-level research required; (e) Fri EOD §10 priority stack items 1-7 remain the correct carry agenda for Mon 12/7 W31 D1 pre-market fire (or Sun night pre-staging if scheduler re-fires).
+
+**§3 Rule A SUSPENDED gate-watch** — **104th consecutive weekday-equivalent session**:
+- 10Y Fri 12/4 close: 5.006% carry (no Treasury session Sat); +30.6bp above 4.70% auto-resume gate
+- Dec FOMC 12/8-9 = Mon-Tue W31 D1-D2; pre-FOMC blackout continues through Wed 12/9 14:00 ET statement
+- Base-case: Rule A remains SUSPENDED through Dec FOMC; auto-resume probability negligible absent dovish-pivot forward-guidance surprise
+- **W22-close pre-commit evaluation window at W30 close breached <1.5pp cushion threshold** for 1st time in SUSPENDED-era history (cumulative cushion ~0.63pp inside -5.5% trigger per Fri EOD working reconciliation); formal Branch-a vs Branch-b determination was DEFERRED at Sat weekly review (landed Fri 12/4 per commit `39fef4d`) to post-FOMC natural forcing-function; carry unchanged at Sat Sun weekend
+
+**§4 Rule G pre-flight**: **44th consecutive VACUOUS PASS**. No `trailing_stop` + `gtc` orders present (0 open orders of any type). URGENT ClickUp NOT TRIGGERED.
+
+**§5 Rule E §8.4 cushion-band**: **N/A** (0 open positions; 149th+ consecutive N/A reading).
+
+**§6 Trade plan carry** (unchanged from Fri EOD):
+- **Buy candidates**: **NONE** (compound-blocker stack intact: Rule A SUSPENDED + pre-FOMC D8 + 10Y >5% + 25bp Dec hike near-certain + MSFT-defer + AX RETIRED + no 4-of-5 fit)
+- **Sell candidates**: **NONE** (0 positions)
+- **Hold**: **N/A** (100% cash)
+- **Watchlist carry**: MSFT post-FOMC re-entry pre-staging (W31 D4+ 12/10+ contingent on Dec FOMC outcome); AX RETIRED; no new candidates
+
+**§7 ClickUp decision**: **DO NOT SEND**. Pre-market routine §7 explicit rule: "Only send if URGENT (e.g., a position is at risk, black swan event, emergency action needed before open). Do NOT send a routine ClickUp notification for regular pre-market research." Current state: 0 positions / 0 pending / weekend fire / no news / no urgency. **ClickUp spend this session: 0 SENDS.**
+
+**§8 Priority stack carry for Mon 12/7 W31 D1 pre-market** (unchanged from Fri EOD §10):
+1. Pre-FOMC D8 blackout continues → NO new positions
+2. Authoritative W30 cumulative alpha reconciliation deliverable at weekly review was completed Fri 12/4 — verify commit `39fef4d` carries to Mon
+3. **Branch-a vs Branch-b formal determination** — deferred to post-FOMC natural forcing-function per Fri EOD plan
+4. Rule A SUSPENDED gate-watch 104 → 105 sessions (Dec FOMC 12/8-9 = 1-2 trading days out)
+5. MSFT re-entry pre-staging for W31 D4+ (12/10+); contingent on Dec FOMC 12/9 outcome
+6. Pre-commit: if W31 D1-D3 posts another ≥-1.0pp negative alpha, -5.5% trigger **breaches** and Branch-a vs Branch-b becomes mandatory at W31 close
+
+**§9 Rule F Perplexity Q budget W31**: 0/15-18 so far (Sat pre-market Q = 0). Baseline reset from W30 ceiling 15/15-18.
+
+**§10 Confidence**:
+- **MAX** on 0-action weekend pre-market (markets closed; no new data; no new events since Fri EOD)
+- **MAX** on live-state (Alpaca authoritative; 195th+ consecutive zero-drift)
+- **MAX** on Rule G 44th VACUOUS PASS
+- **MAX** on no-ClickUp decision (routine §7 explicit)
+- **MAX** on 0 Perplexity Q (weekend; no fresh data; weekly review completed Fri)
+
+**§11 What worked / didn't / one thing to try differently**:
+- **Worked**: Anomalous Sat cron fire handled cleanly by compressing to a zero-Q zero-ClickUp weekend no-op entry; portfolio snapshot auto-refreshed via `portfolio_snapshot.py`; live-state verified (195th zero-drift); no spurious Q spend on a weekend when no new market data exists; routine §7 ClickUp discipline honored (no urgent → no send).
+- **Didn't work**: Scheduled task fire on Sat is spec-inconsistent with cron `0 6 * * 1-5`; this appears to be scheduler timezone/calendar drift rather than a Bull-side mechanical failure. Noted for Sun/Mon reconciliation.
+- **One thing to try differently**: If Sun night fires another weekend pre-market, compress identically (0 Q, 0 ClickUp, portfolio snapshot refresh only); do NOT introduce any discretionary research spend on weekend fires because the Mon pre-market (if it also fires at 06:00 ET per cron) will capture any weekend futures/news context with proper trading-day budget allocation.
+
+**Perplexity Q Spend this session**: **0 Qs** (W31 ledger 0/15-18)
+**ClickUp Spend this session**: **0 SENDS** (routine §7: no urgency → no send)
+**Orders Placed this session**: **0** (compound-blocker stack unchanged; weekend; markets closed)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZxEF7b5qikZKqr3xx
+
+---
+
 ## 2026-12-04 14:09 ET — Fri W30 D5 MARKET-CLOSE EOD — Nov Payrolls post-print reconciliation + W30 close (1 Perplexity Q consolidated; 0 ClickUp→SEND mandatory per routine §7 daily; portfolio unchanged $99,702.50 all cash; **W30 alpha working ~-1.49pp NEGATIVE = D-grade week**; cumulative cushion ~0.63pp inside -5.5% trigger = **1st sub-1pp SUSPENDED-era reading**)
 
 **Headline paragraph**: Fri W30 D5 EOD 14:09 ET fire landed at SPX narrow positive close 7,405.98 (+0.06%) despite major Nov NFP downside surprise (-6k actual vs +86-90k consensus = ~92-96k miss + unemployment rate 4.0% vs 4.1% expected + AHE +0.2% m/m vs +0.3% expected). 10Y compressed -7bp intraday to 5.006% on dovish-labor shock but still above 5% stress-zone + 30.6bp above 4.70% Rule A auto-resume gate; DXY -0.16% to 104.88 on USD weakness; VIX inconsistent across sources (21.55 vs 19.99 = ~20.77 working midpoint). Dec FOMC pricing post-print was essentially unchanged at 88% 25bp hike / 13% 50bp hike / cut odds negligible = labor-market weakness NOT sufficient to flip hawkish Fed stance under stagflationary/sticky-inflation overhang (hot Oct CPI/PCE still dominant signal). Sector rotation: AI/semis sold off; defensives outperformed = growth-concern read on NFP miss consistent with mid-cycle slowdown narrative. Bull 0.0% (100% cash) → Fri alpha -0.06pp nominal cash-drag; W30 W-o-W: SPX +1.49% (7,297 → 7,405.98) vs Bull 0.0% = **W30 alpha working ~-1.49pp NEGATIVE = D-grade week** (2nd consecutive after W29 -1.10pp = trailing-2-week -2.59pp largest SUSPENDED-era drawdown since W13 regime-reset). Cumulative-from-inception alpha cushion compressed from W29 close 2.12pp inside -5.5% trigger to **~0.63pp inside at W30 close = 1st sub-1pp SUSPENDED-era reading** = material tail-risk approach to W22-close pre-commit evaluation threshold. What I learned: W30 is textbook validation that sign-symmetric SUSPENDED envelope operates at its DESIGN-tail boundary — zero mechanical failure, just mechanics-stress-test under 2-week up-tape with minimal counter-signal volatility; the regime is operating as specified but its cash-drag mathematics show their full cost in multi-week up-tape sequences. What to watch Mon 12/7 W31 D1 (pre-FOMC D-DAY-minus-2): (a) authoritative W29 close SPX reconciliation at Sat weekly review (if W29 actual close differs from 7,297 carry, W30 W-o-W alpha moves ±0.1-0.5pp); (b) Dec FOMC 12/9 25bp hike + forward-guidance tone = regime-defining catalyst (hawkish-maintain → Rule A SUSPENDED carry to year-end; dovish-pivot signal → first auto-resume probability reading since regime inception); (c) if W31 posts another ≥-1.0pp negative alpha without ≥+0.5pp compensating recovery, -5.5% cumulative-alpha trigger **breaches** and pre-commit evaluation window **mandatorily re-opens** at Sat 12/12 weekly review; (d) MSFT re-entry pre-staging for W31 D4+ (12/10+) contingent on Dec FOMC outcome — holding priority stack intact.
