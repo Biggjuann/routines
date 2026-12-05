@@ -35797,3 +35797,42 @@ Claude-Session: https://claude.ai/code/session_01JvPDzbQJRD7Gp2XBkczTY5
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzYf8K2YrJvKWeSCHvD
+
+
+---
+
+## 2026-12-05 14:09 ET — Sat NON-TRADING-DAY schedule-fire no-op (0 Perplexity Q)
+
+**Context**: Market-close routine fired Sat 12/5 outside standard cron `0 15 * * 1-5` Mon-Fri window = anomalous weekend schedule-fire. Markets closed; Fri 12/4 W30 D5 EOD + weekly review already executed cleanly; zero research/analysis delta vs Fri close.
+
+**§1 Zero Perplexity spend**: No market-research Q executed (market closed + Fri weekly-review bundle captured W30 close reconciliation + sector attribution + NFP-shock macro read). W31 fresh Rule F budget preserved at 0/15-18 for Mon 12/7 pre-market.
+
+**§2 Carry-forward from Fri 12/4 weekly review**:
+- **W30 alpha**: ~-0.60pp NEGATIVE WORKING (C grade; Fri 12/4 SPX authoritative close pending Mon pre-market Perplexity retry)
+- **Cumulative-from-inception alpha**: ~-3.98% midpoint working (1.52pp inside -5.5% Rule A re-parameterization trigger)
+- **Rule A SUSPENDED**: 103+ consecutive weekday sessions; 10Y Fri intraday compressed from 5.08-5.09% pre-NFP to sub-5% post-print (exact Fri close 10Y level pending Mon reconciliation)
+- **Dec FOMC 12/8-9** (W31 D2-D3 = 2-3 trading days out from Mon open): sole regime-defining near-term catalyst; **base case 25bp hike** pre-NFP (97-99% CME FedWatch) → **live-questioned post-NFP** given -6K actual vs +90K consensus + wage disinflation; rate-hold or 25bp-hike-with-dovish-forward-guidance both now live scenarios
+- **MSFT thesis**: structurally intact per Mon 11/30 4-of-5 DEFER structural refresh; W31 D4 Thu 12/10 earliest post-FOMC re-entry-decision day pending Rule A status
+- **AX Rule C**: RETIRED Mon 11/30 pre-market (pipeline-rot mitigation resolved after 6-week carry)
+- **Sign-symmetric SUSPENDED envelope**: trailing-3-week cumulative alpha -0.70pp NEAR-FLAT (W28 +5.50 + W29 -5.60 + W30 -0.60); trailing-5-week +0.18pp POSITIVE = positive-mean convergence holds on multi-week windows
+
+**§3 Mon 12/7 W31 D1 pre-market research priorities**:
+1. **Fri 12/4 SPX authoritative close retrieval** (explicit multi-caveat framing to counter recurring Perplexity SPY-vs-SPX conflation + 5,543.22 misattribution; triangulate with Thu 12/3 7,405.98 anchor if first-pass fails)
+2. **Weekend macro/geopolitical news digest** (post-NFP-shock + wage-disinflation market digestion read-through)
+3. **10Y weekend / Mon futures open** vs Fri intraday compressed sub-5% carry
+4. **Dec FOMC 12/8-9 rate-path repricing current state** (CME FedWatch post-NFP shift magnitude)
+5. **Pre-FOMC blackout D9-D10 continuation** (Mon-Wed = pre-FOMC no-entry discipline window)
+
+**§4 Confidence**:
+- **MAX** on zero-research-delta vs Fri close (market closed Saturday)
+- **HIGH** on Dec FOMC rate-path live-questioning (NFP shock + wage disinflation both materially-dovish signals in SUSPENDED-era first-occurrence context)
+
+**§5 What worked / didn't / one thing to try differently**:
+- **Worked**: Zero-research-spend discipline on non-trading-day schedule-fire preserves W31 Rule F budget fresh baseline; Fri weekly-review bundle structured to carry cleanly into Mon pre-market without weekend re-work
+- **Didn't work**: N/A
+- **One thing to try differently**: For Mon 12/7 pre-market, budget 2-3 Qs upfront on Fri 12/4 SPX close reconciliation given recurring Perplexity SPX-close retrieval limitation (W30 close weekly-review 3-attempt Fri retrieval failure = lesson codified from W30-close)
+
+**Perplexity Q Spend this session**: **0 Qs** (W31 ledger 0/15-18 fresh baseline)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZbWK5SPc4VskazLuD
