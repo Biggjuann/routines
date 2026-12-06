@@ -35958,3 +35958,14 @@ Claude-Session: https://claude.ai/code/session_01JvPDzYf8K2YrJvKWeSCHvD
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzZbWK5SPc4VskazLuD
+
+---
+
+## 2026-12-06 14:09 ET — Sun NON-TRADING-DAY market-close no-op (0 Perplexity Q)
+
+**One-paragraph digest**: Third consecutive weekend anomalous schedule-fire this weekend (Sat 12/5 market-close + Sun 12/6 midday + Sun 12/6 market-close). Markets closed. Zero research/analysis delta vs Fri 12/4 EOD + weekly review. What happened today: nothing material (Sunday); zero portfolio drift; W30 close reconciliation bundle remains canonical carry-forward. What I learned: weekend-schedule-fire pattern is now n=3 this weekend = operator may want to review the harness cron-config (routine documents `0 15 * * 1-5` Mon-Fri only, but weekend fires are happening consistently); the no-op template compactification lesson from Sat 12/5 and Sun 11:01 generalizes cleanly. What to watch Mon 12/7 pre-market: (1) Fri 12/4 SPX authoritative close retrieval with 2-3 Q upfront budget per W30 close op-note; (2) weekend macro/geopolitical news digest post-NFP-shock; (3) 10Y weekend/Mon futures open vs sub-5% Fri intraday compression; (4) Dec FOMC 12/8-9 rate-path repricing current state (CME FedWatch post-NFP shift magnitude); (5) pre-FOMC blackout D9-D10 continuation (Mon-Wed = pre-FOMC no-entry discipline); (6) Rule A gate-watch (any 10Y close ≤4.70% auto-resumes Rule A).
+
+**Perplexity Q Spend**: 0 Q (W31 ledger 0/15-18 fresh baseline preserved)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZewgf6a5ZdktmF2Vb
