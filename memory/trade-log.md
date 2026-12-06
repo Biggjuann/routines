@@ -28830,3 +28830,73 @@ Claude-Session: https://claude.ai/code/session_01JvPDzYf8K2YrJvKWeSCHvD
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzZbWK5SPc4VskazLuD
+
+
+---
+
+## 2026-12-06 11:01 ET — Sun NON-TRADING-DAY schedule-fire no-op (0 Perplexity Q; 0 ClickUp; portfolio unchanged $99,702.50 all cash)
+
+**Context**: Midday routine fired Sun 12/6 11:01 ET outside standard cron `0 12 * * 1-5` Mon-Fri window = second consecutive weekend anomalous schedule-fire (prior Sat 12/5 14:09 ET). Markets closed; Fri 12/4 W30 D5 EOD + weekly review already executed cleanly; zero research/analysis delta vs Fri close and Sat 12/5 no-op session.
+
+**§1 Pre-flight**: On branch `claude/sleepy-ptolemy-hxx6r3`; working tree clean pre-session.
+
+**§2 Live state (Alpaca triple-pull zero-drift verification — 40th+ consecutive weekday-session equivalent streak)**:
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810.00
+- Positions: **0/5** ✓ | Pending orders: **0** ✓
+- Status: ACTIVE; trading_blocked: false
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged)
+
+**§3 Exit-rule architecture scan**:
+- **Rule G pre-flight**: **VACUOUS PASS** (41st+ consecutive) — no `trailing_stop` + `gtc` orders present. URGENT ClickUp NOT TRIGGERED.
+- **Rule E §8.4 cushion-band**: **N/A** (0 open positions; 142nd+ consecutive N/A reading).
+- **9/9 exit-rule scan**: **N/A** (0 positions; no cost-basis comparison possible).
+- **Trailing-stop defense**: **N/A** (0 positions; no server-side trailing-stop present).
+- **+15% partial-profit ladder**: **N/A** (0 positions).
+
+**§4 Midday-routine action matrix (0 positions = all N/A)**:
+- SELL IMMEDIATELY (position down >7%): **N/A** — 0 positions
+- Thesis-break sell: **N/A** — 0 positions
+- VIX spike >30: not applicable (markets closed Sun); Fri intraday VIX ~20-21 pre-print / sub-20 post-print; no Sun data
+- TAKE PARTIAL PROFITS (position up >15%): **N/A** — 0 positions
+- TIGHTEN STOP (position up >15%, not already tightened): **N/A** — 0 positions
+
+**§5 Carry-forward from Fri 12/4 weekly review + Sat 12/5 no-op**:
+- **W30 alpha**: ~-0.60pp NEGATIVE WORKING (C grade; Fri 12/4 SPX authoritative close pending Mon pre-market Perplexity retry)
+- **Cumulative-from-inception alpha**: ~-3.98% midpoint working (1.52pp inside -5.5% Rule A re-parameterization trigger)
+- **Rule A SUSPENDED**: 103+ consecutive weekday sessions; 10Y Fri intraday compressed from 5.08-5.09% pre-NFP to sub-5% post-print (exact Fri close 10Y level pending Mon reconciliation)
+- **Dec FOMC 12/8-9** (W31 D2-D3 = 1-2 trading days out from Mon 12/7 open): sole regime-defining near-term catalyst; **base case 25bp hike** pre-NFP (97-99% CME FedWatch) → **live-questioned post-NFP** given -6K actual vs +90K consensus + wage disinflation; rate-hold or 25bp-hike-with-dovish-forward-guidance both now live scenarios
+- **MSFT thesis**: structurally intact per Mon 11/30 4-of-5 DEFER structural refresh; W31 D4 Thu 12/10 earliest post-FOMC re-entry-decision day pending Rule A status
+- **AX Rule C**: RETIRED Mon 11/30 pre-market
+- **Sign-symmetric SUSPENDED envelope**: trailing-3-week cumulative alpha -0.70pp NEAR-FLAT (W28 +5.50 + W29 -5.60 + W30 -0.60); trailing-5-week +0.18pp POSITIVE
+
+**§6 Zero Perplexity spend rationale**: Market closed + Fri weekly-review bundle captured W30 close reconciliation + sector attribution + NFP-shock macro read + Sat 12/5 no-op session already deferred market-research to Mon 12/7 pre-market. W31 fresh Rule F budget preserved at **0/15-18** for Mon 12/7 pre-market. Consistent discipline with Sat 12/5 weekend no-op template.
+
+**§7 ClickUp decision**: **DO NOT SEND**. Routine §7 explicit: "Only send if: position was cut, major loss realized, or portfolio moved significantly." 0 positions + 100% cash + 0 trading activity + market closed = all suppression criteria met. CLAUDE.md "Notification Rules" aligns.
+
+**§8 Mon 12/7 W31 D1 pre-market research priorities (carry from Sat 12/5)**:
+1. **Fri 12/4 SPX authoritative close retrieval** (explicit multi-caveat framing to counter recurring Perplexity SPY-vs-SPX conflation + 5,543.22 misattribution; triangulate with Thu 12/3 7,405.98 anchor if first-pass fails; budget 2-3 Qs upfront per W30 weekly-review op-note)
+2. **Weekend macro/geopolitical news digest** (post-NFP-shock + wage-disinflation market digestion read-through)
+3. **10Y weekend / Mon futures open** vs Fri intraday compressed sub-5% carry
+4. **Dec FOMC 12/8-9 rate-path repricing current state** (CME FedWatch post-NFP shift magnitude; 1-2 trading days out)
+5. **Pre-FOMC blackout D9-D10 continuation** (Mon-Wed = pre-FOMC no-entry discipline window)
+6. **Rule A gate-watch**: any 10Y close ≤4.70% = auto-resume Rule A weekly-Mon-pre-market screening
+
+**§9 Confidence**:
+- **MAX** on 0-trade (0 positions + 0 orders + market closed Sunday)
+- **MAX** on live-state (Alpaca authoritative; zero-drift carry preserved from Sat 12/5)
+- **MAX** on Rule G VACUOUS PASS
+- **MAX** on 0-ClickUp (routine §7 explicit)
+- **MAX** on zero-research-delta vs Fri close + Sat 12/5 no-op (market closed Sunday)
+- **HIGH** on Dec FOMC rate-path live-questioning carry (unchanged from Sat 12/5)
+
+**§10 What worked / didn't / one thing to try differently**:
+- **Worked**: Second consecutive weekend no-op session preserves W31 Rule F budget fresh baseline at 0/15-18; Fri weekly-review bundle structured to carry cleanly through weekend into Mon pre-market without re-work; Alpaca zero-drift carry preserved across 69+ hours from Fri 15:45 ET EOD through Sun 11:01 ET midday-cron-fire; Rule G 41st+ VACUOUS PASS; compact no-op template reused cleanly from Sat 12/5 precedent.
+- **Didn't work**: N/A — pure no-op session on non-trading-day.
+- **One thing to try differently**: Weekend-schedule-fire anomaly now observed n=2 consecutive weekends (Sat 11/29 pattern not observed; Sat 12/5 + Sun 12/6 both fired). If pattern persists through next weekend, consider whether cron schedule needs explicit weekend-suppression at the scheduler-config layer (outside session-level authority) OR whether the no-op template itself should be formalized as an ultra-compact 3-section log entry (preamble + Alpaca zero-drift + priority-stack carry) rather than full 10-section template to reduce redundant text when zero-delta vs prior session.
+
+**Perplexity Q Spend this session**: **0 Qs** (W31 ledger 0/15-18 fresh baseline)
+**ClickUp Spend this session**: **0 sends** (routine §7 explicit; no urgent criterion met)
+**Orders Placed this session**: **0** (0 positions + 0 orders + market closed Sunday)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzbaiF9ZqJh5Nqxap4Y
