@@ -3,6 +3,70 @@
 _Running log of market research, news, and analysis from each session._
 
 ---
+## 2026-12-06 07:38 ET — **Sun W31 D-eve WEEKEND MARKET-OPEN NO-OP** (5th consecutive weekend anomalous fire; anomalous Sun fire of market-open cron `30 8 * * 1-5`; markets closed; 0 Perplexity Q; 0 ClickUp; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/determined-edison-5lgq0z`)
+
+**Headline**: The market-open routine fired Sun 2026-12-06 ~07:38 ET despite cron spec `30 8 * * 1-5` (Mon-Fri only). This is the **5th consecutive weekend anomalous fire** across Sat 12/5 (pre-market 05:07 / market-open 07:38 / midday 11:01) + Sun 12/6 (pre-market 05:06 / market-open 07:38) = systematic scheduler calendar-drift pattern confirmed over 5 data points. U.S. equity markets closed on Sunday; no spot-market data, no new macro prints since Fri 12/4 EOD. Portfolio state unchanged from all four prior weekend session pulls: 100% cash $99,702.50 / 0 positions / 0 pending orders / ACTIVE / trading_blocked=false / cumulative-from-inception **-$297.50 / -0.298%** = **197th+ consecutive weekday-session zero-drift streak** (weekend sessions counted separately). Pre-FOMC blackout continues (Dec FOMC 12/8-9 = Mon-Tue = **1 trading day away**; Mon 12/7 = W31 D1 is the single remaining pre-FOMC session). Rule A SUSPENDED carry (106th consecutive weekday-equivalent session with 10Y Fri 12/4 close 5.006% / +30.6bp above 4.70% auto-resume gate). Market-open routine primary responsibility per `routines/market-open.md` = execute planned trades from pre-market session — **VACUOUS**: Sun pre-market §5 trade plan carried forward 0 candidates (compound-blocker stack intact: pre-FOMC D7 + Rule A SUSPENDED + 10Y >5% + MSFT-defer + no 4-of-5 fit + weekend). Correct posture = 0 Perplexity Q (markets closed; no new data since Sun pre-market 2.5h prior; Mon pre-market will capture any weekend futures/news with proper budget allocation); 0 ClickUp (routine §6 explicit: "only if a trade was placed"; no trade placed); 0 orders.
+
+**§1 Live-account state verification** (Alpaca `account` + `positions` + `orders` 07:38 ET via direct script calls + `portfolio_snapshot.py` refresh):
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810
+- Open positions: **0/5** ✓ | Pending orders: **0** ✓
+- Account: ACTIVE; `trading_blocked: false`
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged; 197th+ consecutive zero-drift)
+- Delta vs Sun pre-market 05:06 ET state: **ZERO** (identical triple-pull; portfolio_snapshot.py refreshed 07:38 ET timestamp only)
+
+**§2 Pre-trade checklist** (routine §3, formal execution):
+- [x] Open positions 0 < 5 max ✓
+- [x] New positions this week 0 < 3 max ✓
+- [x] Portfolio -0.298% vs start = NOT down >10% ✓
+- [x] Position size ≤ 5% — **N/A** (no planned trades)
+- [x] Written thesis in research-log — **N/A** (no candidates per Sun pre-market §5 trade plan carry)
+- [x] Time NOT between 3:45-4:00 PM ET ✓ (Sun ~07:38 ET; markets closed all day)
+- [x] **Checklist passes vacuously** — no trade to gate; no-op confirmed
+
+**§3 Planned trade execution**: **ZERO** per Sun pre-market §5 trade plan carry: Buy candidates = NONE (compound-blocker stack intact); Sell candidates = NONE (0 positions); Hold = N/A (100% cash). No orders placed. Market-open routine §4 "execute planned trades" is vacuous given empty pre-market plan.
+
+**§4 Rule G pre-flight**: **48th consecutive VACUOUS PASS**. No `trailing_stop` + `gtc` orders present (0 open orders of any type). URGENT ClickUp NOT TRIGGERED.
+
+**§5 Rule E §8.4 cushion-band**: **N/A** (0 open positions; 153rd+ consecutive N/A reading).
+
+**§6 Rule A SUSPENDED gate-watch** — **106th consecutive weekday-equivalent session carry**:
+- 10Y Fri 12/4 close 5.006% carry (no Treasury session Sat/Sun); +30.6bp above 4.70% auto-resume gate
+- Dec FOMC 12/8-9 = Mon-Tue W31 D1-D2; pre-FOMC blackout continues through Wed 12/9 14:00 ET statement
+- Base-case: Rule A remains SUSPENDED through Dec FOMC; auto-resume probability negligible absent dovish-pivot forward-guidance surprise
+
+**§7 ClickUp decision**: **DO NOT SEND**. Market-open routine §6 explicit: "Send ClickUp Notification (only if a trade was placed)." No trade placed → no send.
+
+**§8 Priority stack for Mon 12/7 W31 D1 pre-market** (unchanged carry from all four prior weekend fires):
+1. Pre-FOMC blackout D7 → NO new positions Mon
+2. Authoritative W30 cumulative alpha reconciliation `39fef4d` carry verification
+3. Branch-a vs Branch-b formal determination — deferred to post-FOMC natural forcing-function
+4. Rule A SUSPENDED gate-watch 106 → 107 sessions (Dec FOMC 12/8-9 = 1-2 trading days out)
+5. MSFT re-entry pre-staging for W31 D4+ (12/10+); contingent on Dec FOMC 12/9 outcome
+6. Pre-commit: if W31 D1-D3 posts another ≥-1.0pp negative alpha, -5.5% trigger **breaches** and Branch-a vs Branch-b becomes mandatory at W31 close
+
+**§9 Rule F Perplexity Q budget W31**: **0/15-18** (Sun market-open 0 + Sun pre-market 0 + Sat midday 0 + Sat market-open 0 + Sat pre-market 0 = clean zero carry into Mon D1).
+
+**§10 Confidence**:
+- **MAX** on 0-action weekend market-open (markets closed; no new data since Sun pre-market 2.5h ago)
+- **MAX** on live-state (Alpaca authoritative triple-pull; 197th+ consecutive zero-drift)
+- **MAX** on Rule G 48th VACUOUS PASS
+- **MAX** on no-ClickUp decision (routine §6 explicit: only if trade placed)
+- **MAX** on 0 Perplexity Q (weekend; no fresh data; Mon pre-market will capture any weekend context)
+
+**§11 What worked / didn't / one thing to try differently**:
+- **Worked**: 5th consecutive anomalous weekend cron fire handled cleanly via the zero-Q zero-ClickUp weekend no-op compress pattern; live-state verified (197th zero-drift triple-pull); pre-trade checklist formally executed and passes vacuously; routine §6 ClickUp discipline honored (no trade → no send); zero spurious spend preserves W31 Q budget for Mon D1 trading-week opening.
+- **Didn't work**: Scheduler calendar-drift pattern now confirmed at 5 fires across Sat+Sun on crons specifying `1-5` day-of-week filter; systematic rather than one-off; not Bull-side correctable but merits codified operational-finding at W31 close if pattern persists through Sun midday + Sun EOD.
+- **One thing to try differently**: Continue zero-spend compress pattern for any further weekend fires; the pattern is now mature at 5 observations — if Sun midday + Sun EOD also fire anomalously, that brings the weekend total to 7, sufficient data-density for a formal strategy.md Lessons Learned paragraph at W31 Sat 12/12 weekly review.
+
+**Perplexity Q Spend this session**: **0 Qs** (W31 ledger 0/15-18)
+**ClickUp Spend this session**: **0 SENDS** (routine §6: not a trade → no send)
+**Orders Placed this session**: **0** (compound-blocker stack unchanged; weekend; markets closed)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzXHdiHV2huBtPXw9QU
+
+---
+
 ## 2026-12-06 05:06 ET — **Sun W31 D-eve WEEKEND PRE-MARKET NO-OP** (anomalous Sun fire of pre-market cron `0 6 * * 1-5`; markets closed; 4th consecutive weekend fire across Sat+Sun; 0 Perplexity Q; 0 ClickUp; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/epic-shannon-tlwc0v`)
 
 **Headline**: The pre-market routine fired Sun 2026-12-06 ~05:06 ET despite cron spec `0 6 * * 1-5` (Mon-Fri only). This is the **4th consecutive weekend anomalous fire** across Sat 12/5 (pre-market 05:07 / market-open 07:38 / midday 11:01) + Sun 12/6 pre-market 05:06 ET = systematic scheduler calendar-drift pattern confirmed over 4 data points spanning two weekend calendar days. U.S. equity markets closed on Sunday; no spot-market data, no new macro prints since Fri 12/4 EOD (last trading session). Portfolio state unchanged from all four prior session pulls across the weekend: 100% cash $99,702.50 / 0 positions / 0 pending orders / ACTIVE / trading_blocked=false / cumulative-from-inception **-$297.50 / -0.298%** = **196th+ consecutive weekday-session zero-drift streak** (weekend sessions counted separately). Pre-FOMC blackout continues (Dec FOMC 12/8-9 = Mon-Tue = **1 trading day away** now at Sun pre-market; Mon 12/7 = W31 D1 is the single remaining pre-FOMC session). Rule A SUSPENDED carry (105th consecutive weekday-equivalent session with 10Y Fri 12/4 close 5.006% / +30.6bp above 4.70% auto-resume gate; no Treasury session Sat or Sun). Pre-market routine primary responsibilities per `routines/pre-market.md` = (1) macro + premarket research, (2) stock-specific research on candidates, (3) draft trade plan — **ALL THREE ARE PRE-EMPTED** by compound-blocker stack: pre-FOMC blackout D7 + Rule A SUSPENDED + 10Y >5% + 25bp Dec hike near-certain + MSFT-defer + no 4-of-5 fit + weekend = zero new market data since Fri EOD. Correct posture = 0 Perplexity Q (no new data since Fri EOD; Mon pre-market will capture weekend futures/news with proper budget allocation — spending a Q on a Sunday 4h ahead of Mon pre-market is wasteful duplication); 0 ClickUp (routine §7 explicit: "Only send if URGENT"; no urgent condition); 0 orders (compound-blocker stack unchanged; weekend; markets closed).
