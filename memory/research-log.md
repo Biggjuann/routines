@@ -36075,3 +36075,77 @@ Claude-Session: https://claude.ai/code/session_01JvPDzZewgf6a5ZdktmF2Vb
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzZ5cDJUAHPjQGpWvRw
+
+---
+
+## 2026-12-07 07:38 ET — Mon W31 D1 MARKET-OPEN no-research session (0 Perplexity Q; 0 ClickUp; portfolio unchanged $99,702.50 all cash)
+
+**Context**: Market-open routine fired Mon 12/7 07:38 ET (~52 min early vs cron `30 8 * * 1-5`; 1h52m before cash open 09:30 ET). Follows 05:06 ET pre-market session on same day (2h32m carry). Pre-market §9 explicit: NONE (6 compounding blockers). Dec FOMC 12/8-9 = D1-D2 out; pre-FOMC blackout D9 of D9-D11 (Mon-Wed) continues.
+
+**§1 Pre-flight**: On branch `claude/determined-edison-qukgt1`; working tree clean pre-session; Alpaca triple-pull zero-drift vs pre-market 05:06 ET carry and Fri 12/4 EOD + weekend 3× no-op carry (72+ hour streak).
+
+**§2 Live state**:
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810.00
+- Positions: 0/5 ✓ | Pending orders: 0 ✓ | Filled today: 0 ✓
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged)
+
+**§3 Macro regime carry (unchanged from 05:06 ET pre-market; 2h32m, no delta expected on pre-FOMC blackout Mon pre-open)**:
+- Fed stance: 3.75-4.00% held Oct 28; Dec FOMC D1-D2 out; 95% implied 25bp hike → 4.00-4.25%
+- 10Y: ~5.0% (+30bp above 4.70% Rule A auto-resume gate)
+- DXY: ~105 (6th consecutive weekly gain intact)
+- VIX: 21.67 pre-market (elevated near 25 normal-line)
+- SPX futures: -0.38% at 7,277.50 (Mon soft-open; vs Fri 7,297.07 anchor)
+- Nasdaq 100 futures: -0.78% at 26,728.8 (AI-complex continuation weakness)
+- Nov Payrolls carry: NFP -6K actual / UR 4.0% / AHE +0.2% m/m (wage disinflation; Oct revised -21K)
+- Regime synthesis: "hawkish-restrictive continues; Dec FOMC hike path 95% intact; AI-complex selloff + VIX escalation + 10Y back near 5.0% + DXY firm 105 = defensive-rates-sensitive mandatory into FOMC"
+
+**§4 Rule A SUSPENDED gate-watch — 104th+ consecutive weekday session (unchanged from pre-market)**:
+- 10Y ~5.0% = +30bp above 4.70% auto-resume gate
+- Dec FOMC 12/8-9 (D1-D2 out) = sole regime-defining near-term catalyst
+- SUSPENDED continues through FOMC window
+
+**§5 Rule G pre-flight**: **46th+ consecutive VACUOUS PASS**. No `trailing_stop` + `gtc` orders present (verified via empty `alpaca orders`). URGENT ClickUp NOT TRIGGERED.
+
+**§6 Rule E §8.4 cushion-band**: **N/A** (0 open positions; 145th+ consecutive N/A).
+
+**§7 Candidate screens**: **NONE EXECUTED**. Rationale carries unchanged from pre-market 05:06 ET §8 (a)-(f); no delta in 2h32m on pre-FOMC blackout Mon pre-open.
+
+**§8 Trade plan execution (unchanged from pre-market §9)**:
+- **Buy candidates**: **NONE** (6 compounding blockers)
+- **Sell candidates**: **NONE** (0 positions)
+- **Hold**: **N/A** (100% cash)
+- **Watchlist carry**: MSFT post-FOMC re-entry pre-staging W31 D4+ (Thu 12/10+ eligible); AX RETIRED; NVDA observational-DEFER
+
+**§9 ClickUp decision**: **DO NOT SEND** (routine §6 explicit: "If NO trades were placed, do NOT send a ClickUp notification"). CLAUDE.md "Notification Rules" aligns.
+
+**§10 Confidence**:
+- **MAX** on 0-trade (6 compounding blockers carry)
+- **MAX** on live-state (45th+ consecutive zero-drift)
+- **MAX** on Rule G VACUOUS PASS
+- **MAX** on 0-ClickUp (routine §6 explicit)
+- **HIGH** carry on pre-market 05:06 ET §11 confidence set (no 2h32m delta expected)
+
+**§11 Priority stack for Mon 12/7 W31 D1 midday (~12:00 ET) / EOD (~15:45 ET)**:
+1. Cash-open 09:30 ET SPX reaction vs Fri 7,297.07 anchor (futures -0.38% = soft-open expected ~7,270-7,280)
+2. Dec FOMC D1 (Tue 12/8) pre-print positioning observation; FOMC statement Wed 12/9 14:00 ET + Powell press 14:30 ET = sole regime-defining near-term catalyst
+3. 10Y intraday (sub-4.70% close = auto-resume Rule A; 5.05%+ = regime continuation hardening)
+4. VIX intraday vs 21.67 pre-market (>25 re-break = risk-off escalation; <18 = relief)
+5. AI-complex selloff continuation watch — NVDA scrutiny, XLK sector-flows
+6. Rule G pre-flight VACUOUS PASS expected across midday + EOD (47th+ / 48th+)
+7. Rule A SUSPENDED continuation absent 10Y close ≤4.70%
+8. Cumulative-from-inception alpha cushion monitoring (2.12pp inside -5.5% trigger)
+9. Pre-FOMC blackout D9 of D9-D11 no-entry discipline mandatory Mon-Wed
+
+**§12 Rule F W31 Q budget**: **3/15-18** (unchanged; market-open zero-spend consolidation). 12-15 Q headroom.
+
+**§13 What worked / didn't / one thing to try differently**:
+- **Worked**: Pre-market 05:06 ET 3-Q bundle covered full macro regime read at 2h32m lookback = market-open zero-additional-spend bundle-consolidation discipline honored; pre-FOMC blackout + 6 compounding blockers hold identically for full pre-open window regardless of 52-min-early schedule-fire; Alpaca zero-drift 45th+ consecutive; Rule G 46th+ VACUOUS PASS.
+- **Didn't work**: N/A — pure no-op per pre-market §9 explicit plan.
+- **One thing to try differently**: For Mon midday ~12:00 ET session, if cash-open 09:30 ET SPX reaction diverges materially from Fri 7,297.07 anchor (±2% intraday swing), lead Perplexity Q with "Mon 12/7 SPX cash-open level + intraday reaction + 10Y / VIX / DXY intraday reads through 11:30 ET + any Dec FOMC pre-print positioning news" explicit framing. Otherwise, standard midday 1-Q bundle on pre-FOMC blackout Mon with 0 positions.
+
+**Perplexity Q Spend this session**: **0 Qs** (W31 ledger 3/15-18; 12-15 Q headroom)
+**ClickUp Spend this session**: **0 sends** (routine §6 explicit; 0 trades)
+**Orders Placed this session**: **0** (6 compounding blockers; pre-FOMC blackout D9 of D9-D11)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZzvDpVSPpvXihZ7X4
