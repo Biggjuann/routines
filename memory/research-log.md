@@ -35969,3 +35969,109 @@ Claude-Session: https://claude.ai/code/session_01JvPDzZbWK5SPc4VskazLuD
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzZewgf6a5ZdktmF2Vb
+
+---
+
+## 2026-12-07 05:06 ET — Mon W31 D1 PRE-MARKET (3 Perplexity Q; 0 ClickUp; portfolio unchanged $99,702.50 all cash)
+
+**Headline**: Mon 12/7 W31 D1 pre-market routine fired 05:06 ET (4h24m before cash open 09:30 ET; Dec FOMC 12/8-9 = D1-D2 out; pre-FOMC blackout Mon-Wed continues). **Fri 12/4 SPX authoritative close retrieved: 7,297.07** (-1.47% day; large downside vs Fri intraday -0.8 to -1.0% working estimate; three-Q upfront budget from W30 weekly-review op-note succeeded first-pass with explicit multi-caveat framing). **W30 alpha materially revises from -0.60pp working to ~0.00pp FLAT** (SPX W-o-W: Fri 11/27 ~7,297 anchor → Fri 12/4 7,297.07 = effectively 0.00%; Bull cash-sleeve W-o-W = 0.00% all cash zero-activity). SPX futures **-0.38% at 7,277.50** (Mon soft-open); Nasdaq 100 futures **-0.78% at 26,728.8** (AI-complex continuation weakness). **VIX 21.67** (+17.39% read; elevated near 25 normal-line). 10Y **~5.0%** (back near pre-NFP pivot from Fri intraday sub-5% compression). DXY **~105** (6th consecutive weekly gain intact). Dec FOMC 95% implied 25bp hike → **4.00-4.25%** (slightly compressed from pre-NFP 97-99% on NFP -6K shock, but hike-path largely intact). Alpaca triple-pull **zero-drift carry**: equity **$99,702.50** / cash **$99,702.50** / 0 pos / 0 pending / 0 filled. **44th+ consecutive weekday-session zero-drift streak**.
+
+**§1 Pre-flight**: On branch `claude/epic-shannon-zsz1kk`; working tree clean pre-session; Alpaca triple-pull zero-drift vs carry from Fri 12/4 EOD + Sat 12/5 + Sun 12/6 weekend no-op sessions (3 no-op fires preserved zero-drift carry across 69+ hours).
+
+**§2 Live state**:
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810.00
+- Positions: 0/5 ✓ | Pending orders: 0 ✓ | Filled today: 0 ✓
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged)
+
+**§3 Macro regime synthesis (2-Q bundle: premarket + macro)**:
+- **Fed stance**: 3.75-4.00% held Oct 28; Dec FOMC 12/8-9 = **D1-D2 out**; 95% market-implied Dec 25bp hike → 4.00-4.25% (slightly compressed from pre-NFP 97-99% on labor-shock dovish-tilt); some forecasts see further hikes in Jan or by mid-2027; pre-FOMC blackout Mon-Wed continues (D9-D11)
+- **10Y**: **~5.0%** (back near pre-NFP level after Fri intraday sub-5% compression; +30bp above 4.70% Rule A auto-resume gate)
+- **DXY**: **~105** (6th consecutive weekly gain intact; firm dollar on higher US yields + hawkish-restrictive regime)
+- **VIX**: **21.67** (+17.39% read; elevated; approaching 25 normal-line from below)
+- **SPX futures**: **-0.38% at 7,277.50** (Mon soft-open; -20 points vs Fri 7,297.07)
+- **Nasdaq 100 futures**: **-0.78% at 26,728.8** (AI-complex continuation weakness)
+- **Overnight catalysts**: Renewed scrutiny of **NVDA / AI-trade** — financial-reporting concerns, board investigations, congressional testimony; US exchanges began expanded overnight trading = liquidity/price-discovery regime-shift
+- **Economic releases Mon**: Chicago Fed Advance Retail Trade Summary; Federal Funds Data 08:00 ET; G.19 Consumer Credit 14:00 ET; Interest on Reserve Balances 15:30 ET; **no major employment/inflation release scheduled Mon**
+- **Nov Payrolls carry-forward (Fri 12/4 print)**: NFP **-6K actual vs +90K consensus** (massive labor-cooling shock); UR **4.0%** (down from 4.1% but partly participation-drop); AHE **+0.2% m/m / +3.0% y/y** (wage disinflation); Oct revised down to +144K from +165K (-21K); recession odds ~12.4% = slowdown-not-recession signal
+- **Regime synthesis**: "hawkish-restrictive continues; Dec FOMC hike path largely intact at 95% despite NFP shock; AI-complex selloff continuation + VIX escalation 21.67 near normal-line + 10Y back near 5.0% + DXY firm 105 = defensive-rates-sensitive posture mandatory into FOMC"
+
+**§4 Fri 12/4 SPX close retrieval (Q3 — W30 weekly-review op-note executed)**:
+- **Explicit multi-caveat framing honored first-pass**: "S&P 500 CASH INDEX ($SPX / ^GSPC) OFFICIAL CLOSING LEVEL on Friday 2026-12-04 at 4:00 PM ET final print, NOT SPY ETF, NOT Thursday 12-03, NOT intraday; Thursday 12-03 closed at 7,405.98; Friday was Nov Payrolls day (NFP -6K vs +90K)"
+- **Result**: **7,297.07** (first-pass authoritative; -108.91 points / **-1.47% day** vs Thu 7,405.98)
+- **Fri was materially more bearish than intraday working estimate**: working -0.8 to -1.0% intraday → actual -1.47% close = **-0.47 to -0.67pp downside skew**; this is directionally consistent with labor-shock + wage-disinflation + growth-defensive-rotation + late-day AI-complex continuation
+- **W30 alpha reconciliation**:
+  - SPX W-o-W: Fri 11/27 **~7,297** anchor → Fri 12/4 **7,297.07** = **~0.00% W-o-W / effectively FLAT**
+  - Bull cash-sleeve W-o-W: **0.00%** (all cash; 0 positions; zero activity)
+  - **W30 alpha: ~0.00pp FLAT** (revises from -0.60pp working to ~0.00pp FLAT = +0.60pp upgrade on authoritative Fri close)
+  - **W30 GRADE REVISES from C-working to C+/B-** on flat-alpha mechanical cash-preservation during pre-FOMC blackout week
+- **Cumulative-from-inception alpha**: ~-3.38% midpoint working (W29 close -3.38% → W30 close ~-3.38% FLAT; **2.12pp inside -5.5% Rule A re-parameterization trigger** = unchanged from W29 close reading)
+- **Lesson validated**: 2-3 Q upfront budget with explicit multi-caveat framing is the correct retrieval template for recurring Fri-close Perplexity SPX-vs-SPY conflation risk; single-Q + explicit caveat succeeded first-pass this week (W30 close required 3-attempt failure)
+
+**§5 Rule A SUSPENDED gate-watch — 104th+ consecutive weekday session**:
+- 10Y ~5.0% = +30bp above 4.70% auto-resume gate (compressed from W29 close 5.14-5.16% and W30 pre-NFP 5.08-5.09% on NFP shock; Fri intraday did breach sub-5% but closed back near 5.0%; **did NOT close ≤4.70%** = auto-resume NOT triggered)
+- NFP -6K + wage disinflation = dovish-tilt bond market partial response but not full gate-breach
+- Dec FOMC 12/8-9 (D1-D2 out) = sole regime-defining near-term catalyst; dovish-surprise forward guidance could compress 10Y toward 4.70% gate but 30bp gap is still structurally distant absent major shock
+- SUSPENDED continues through FOMC window
+
+**§6 Rule G pre-flight**: **45th+ consecutive VACUOUS PASS**. No `trailing_stop` + `gtc` orders present. URGENT ClickUp NOT TRIGGERED. Engagement ETA = first future trailing-stop re-arm post-entry.
+
+**§7 Rule E §8.4 cushion-band**: **N/A** (0 open positions; 144th+ consecutive N/A readings).
+
+**§8 Candidate screens**: **NONE EXECUTED** this session. Rationale:
+- (a) Rule A SUSPENDED 104th + 10Y ~5.0% = macro-gate blocker
+- (b) **Pre-FOMC blackout D9-D11 (Mon-Wed)**; D1 of 3-day pre-FOMC no-entry window
+- (c) VIX 21.67 elevated near normal-line = pre-FOMC risk-off tilt reinforces no-entry discipline
+- (d) AI-complex selloff continuation + NVDA scrutiny = growth sector hostile
+- (e) MSFT 4-of-5 PASS/DEFER structural (post-FOMC re-entry pre-staging W31 D4+ Thu 12/10+); AX Rule C RETIRED Mon 11/30
+- (f) Nov Payrolls -6K labor-shock + wage disinflation = recession-slowdown signal environment
+
+**§9 Trade plan for Mon 12/7 09:30 ET open and intraday**:
+- **Buy candidates**: **NONE** (6 compounding blockers: Rule A SUSPENDED + pre-FOMC blackout D9 of D9-D11 + VIX 21.67 elevated + AI-complex hostile + MSFT-defer + no 4-of-5 fit)
+- **Sell candidates**: **NONE** (0 positions)
+- **Hold**: **N/A** (100% cash)
+- **Watchlist carry**: MSFT post-FOMC re-entry pre-staging W31 D4+ (Thu 12/10+ eligible; thesis structurally intact); AX RETIRED; no new candidates surfaced; **NVDA on observational-DEFER** given active financial-reporting / board-investigation / congressional-testimony scrutiny catalysts (not a BUY-review signal — these are SELL-REVIEW-category catalysts per strategy.md §5.4-5.5)
+
+**§10 ClickUp decision**: **DO NOT SEND**. Routine §7 explicit "Only send if URGENT (e.g., a position is at risk, black swan event, emergency action needed before open)." No urgent criterion met:
+- 0 positions = no position-at-risk
+- VIX 21.67 = elevated but below 25 "normal-line" and below 30 risk-off escalation threshold
+- Fri NFP -6K shock = not new (Fri 12/4 EOD + weekend already digested)
+- Dec FOMC D1-D2 out = known-and-scheduled, not emergency
+- 100% cash mechanical defensive posture = no human review required
+- CLAUDE.md "Notification Rules" aligns: "Pre-market: Do NOT send ClickUp notification unless something urgent requires human review."
+
+**§11 Confidence**:
+- **MAX** on 0-trade (6 compounding blockers)
+- **MAX** on live-state (Alpaca authoritative; 44th+ consecutive zero-drift)
+- **MAX** on Rule G VACUOUS PASS
+- **MAX** on 0-ClickUp (routine §7 explicit + CLAUDE.md aligned)
+- **MAX** on Fri 12/4 SPX authoritative close 7,297.07 (first-pass retrieval with explicit multi-caveat framing)
+- **MAX** on W30 alpha revision to ~0.00pp FLAT (reconciles from -0.60pp working)
+- **HIGH** on Dec FOMC 95% implied 25bp hike (slight compression from pre-NFP 97-99%)
+- **HIGH** on 10Y ~5.0% / DXY ~105 / VIX 21.67 / SPX futures -0.38% / Nasdaq futures -0.78%
+- **HIGH** on Nov Payrolls -6K / UR 4.0% / AHE +0.2% carry-forward
+
+**§12 Priority stack for Mon 12/7 W31 D1 market-open (~09:30 ET) / midday (~12:00 ET) / EOD (~15:45 ET)**:
+1. **Dec FOMC 12/8-9 rate-path repricing live state** at each session (CME FedWatch post-NFP shift tracking; 95% → further compression possible on hawkish-leaning macro data Mon-Tue)
+2. **10Y intraday reaction** (sub-4.70% close = auto-resume Rule A trigger; 5.05%+ expansion = regime continuation hardening)
+3. **VIX intraday vs 21.67 pre-market** (any >25 re-break = risk-off escalation; sub-18 compression = relief)
+4. **SPX intraday direction** + authoritative close for Mon lock vs Fri 7,297.07 anchor
+5. **AI-complex selloff continuation watch** — NVDA scrutiny intensification, XLK sector-flows, semi-complex breadth
+6. **Rule G pre-flight VACUOUS PASS** expected across market-open + midday + EOD (45th+ consecutive)
+7. **Rule A SUSPENDED continuation** absent 10Y close ≤4.70%
+8. **Cumulative-from-inception alpha cushion monitoring** (W30 close ~-3.38% midpoint working; 2.12pp inside -5.5% trigger)
+9. **Pre-FOMC blackout D9 of D9-D11** no-entry discipline mandatory Mon-Wed
+10. **MSFT 4-of-5 structural refresh** at Mon pre-market (if Rule A retains SUSPENDED; mega-cap-ex-semi observational check)
+
+**§13 Rule F W31 Q budget**: **3/15-18** (W31 ledger: Mon pre 3 total = premarket + macro + Fri 12/4 SPX close retrieval). **12-15 Q headroom** for Mon-Fri session floor (10-12 Qs) + weekly-review (2-3 Qs) + discretionary (2-4 Qs). Clean inside-ceiling trajectory; op-note upfront budget of 2-3 Qs for Fri close succeeded at 1 Q with explicit framing = 1-2 Q under-run savings.
+
+**§14 What worked / didn't / one thing to try differently**:
+- **Worked**: Explicit multi-caveat Fri-close framing retrieved 7,297.07 first-pass (vs W30 close 3-attempt failure) = **W30 weekly-review op-note validated empirically**; 3-Q bundle (premarket + macro + Fri close) delivered comprehensive regime read; zero-drift Alpaca carry preserved across 69+ hours of weekend; Rule G 45th+ VACUOUS PASS; max-compression template honored for 100%-cash pre-FOMC-blackout session.
+- **Didn't work**: Fri intraday working estimate (-0.8 to -1.0%) materially underestimated actual close -1.47% by -0.47 to -0.67pp = **intraday-working-estimate systematic underskew risk documented** on labor-shock days; future labor-shock-day intraday estimates should include ±0.5pp uncertainty band pending authoritative close.
+- **One thing to try differently**: For Tue 12/8 W31 D2 pre-market (Dec FOMC D1 = print day), lead Perplexity Q with "Dec FOMC statement + Powell press conference scheduled 14:00 ET + 14:30 ET on 2026-12-09; pre-print consensus 25bp hike to 4.00-4.25%; CME FedWatch current implied probability; any hawkish/dovish forward-guidance language expected" explicit framing to capture pre-FOMC positioning cleanly.
+
+**Perplexity Q Spend this session**: **3 Qs** (W31 ledger 3/15-18; 12-15 Q headroom)
+**ClickUp Spend this session**: **0 sends** (routine §7 explicit; no urgent criterion met)
+**Orders Placed this session**: **0** (6 compounding blockers; pre-FOMC blackout D9 of D9-D11)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZ5cDJUAHPjQGpWvRw
