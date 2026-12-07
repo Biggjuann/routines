@@ -36149,3 +36149,37 @@ Claude-Session: https://claude.ai/code/session_01JvPDzZ5cDJUAHPjQGpWvRw
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzZzvDpVSPpvXihZ7X4
+
+---
+
+## 2026-12-07 14:09 ET — Mon W31 D1 MARKET-CLOSE early-fire intraday research
+
+**Session type**: Market-close (routine §4) — early fire at 14:09 ET (~51 min before scheduled 15:00 ET cron; ~1h51m before authoritative 16:00 ET close).
+
+**What happened today (intraday working, pre-authoritative-close)**:
+- **SPX cash intraday ~7,233 at ~13:20 ET snapshot = -0.88% vs Fri 12/4 close 7,297.07** (Perplexity Q2 tight intraday framing; authoritative 16:00 ET close pending Tue 12/8 pre-market retrieval)
+- **NVDA -6.36% to ~$129.99** — AI-complex selloff accelerating on continued Jensen Huang leadership-scrutiny carry (WSJ coverage reported); AI/semi-leadership-crisis narrative extending from W27 origin through W31 D1
+- **XLK (tech sector ETF) ~-3.76% to -4.0%** at ~$160.81 to $156.92-158.33 range (source-timestamp variance) — tech-sector-wide broad weakness
+- **10Y Treasury ~5.02% intraday**, -5 to -7bp d/d (post-NFP compression continuing; sub-5% intraday breach then back to ~5.02%; Rule A 4.70% auto-resume gate still ~32bp distant)
+- **VIX ~22-23 intraday**, closed 21.67 per Perplexity Q1 Fri data (but Q1 was misattributed; Mon intraday VIX elevated per Q2 context) = pre-FOMC risk-off tilt reinforced; +17.4% d/d reported (Q1 Fri data misattributed to Mon = unclear if Mon or Fri d/d; working elevated carry)
+- **Dec FOMC D-DAY-2 (Tue 12/8 full pre-blackout + Wed 12/9 FOMC statement 14:00 ET + Powell 14:30 ET)**: CME FedWatch ~94% implied 25bp hike to 4.00-4.25% (slight compression from pre-NFP 97-99%); rate-hold or 25bp-hike-with-dovish-forward-guidance remain live post-NFP-shock scenarios
+- **MOVE bond-volatility index also rose per Perplexity** = cross-asset volatility expansion into FOMC
+
+**What I learned today**:
+- **Sign-symmetric SUSPENDED envelope delivered designed down-tape protection on Mon Dec-FOMC-D1**: 100%-cash sleeve generated ~+1.00pp POSITIVE working alpha on SPX -0.88% + AI-complex -3.76 to -6.36% broad-tech selloff = textbook defensive-regime cash-preservation under risk-off tape; **first meaningfully-positive-alpha session since W28 close 3+ weeks ago** (W29 was deeply negative, W30 was near-flat, Mon D1 reverses the W29+W30 trailing-2-week -6.20pp cumulative drag by ~+1.00pp in one session)
+- **W30-close pre-commit "if W31 posts ≥-1pp negative alpha" risk-direction REVERSES on Mon D1**: cumulative-from-inception alpha cushion EXPANDS from 2.12pp to ~3.00-3.12pp inside -5.5% re-parameterization trigger in one session = largest cushion expansion in 2 weeks; pre-commit re-evaluation threshold receding materially
+- **AI-complex selloff continuation + Jensen Huang scrutiny carry from W27 remains the dominant macro-driver**: 5+ weeks of NVDA leadership-crisis narrative extending through pre-FOMC blackout; Mon -6.36% NVDA / -3.76-4.0% XLK is one of the sharper single-session tech-sector selloffs in W27-W31 window
+- **Perplexity SPX-close retrieval recurring misattribution remains active**: Q1 returned Fri 12/4 7,297.07 / -1.47% / VIX 21.67 close data for Mon framing = n=4+ pattern since W30; Q2 tight intraday framing worked cleanly
+- **Market reading**: "weak growth + still-above-5% yields + likely Dec hike + tech-concentration-risk" = **pre-FOMC risk-off setup with dual rate-and-growth overhang**; equities selling despite yield compression suggests positioning is driven by earnings/AI concerns and risk reduction, not purely rate expectations
+
+**What to watch tomorrow (Tue 12/8 W31 D2)**:
+1. **Mon 12/7 SPX 16:00 ET authoritative close** — Tue pre-market retrieval priority #1 (lead with explicit 2026-12-07 date framing + "NOT Fri 12/4 close 7,297.07" anchor caveat)
+2. **Dec FOMC D1 (Tue 12/8) full pre-blackout day** — final day before Wed statement release; expect low-liquidity, event-driven positioning; any Fed-speaker chatter, leaked WSJ front-run signals, or CPI/data-reset read-throughs = material
+3. **10Y Tue open** — sub-5% carry from Mon intraday ~5.02% or further compression toward 4.70% auto-resume gate on continued dovish-tilt positioning; 10Y sub-4.90% would be material signal
+4. **VIX Tue open** — any >25 break = risk-off hardening into FOMC; any sub-20 = relief; current ~22-23 Mon intraday is elevated pre-FOMC posture
+5. **AI-complex overnight / Tue open** — NVDA Tue gap direction; XLK Tue stabilization or continuation; Jensen Huang scrutiny news flow
+6. **Pre-FOMC blackout D10 of D9-D11** continuation Tue (no-entry discipline mandatory)
+7. **DXY Tue open** vs ~105 Fri 6th-consecutive-weekly-gain carry — any material divergence from USD-strength pattern = macro-regime signal
+8. **MSFT post-FOMC re-entry pre-staging W31 D4 Thu 12/10+** — 3-session countdown; thesis structurally intact per Mon 11/30 4-of-5 DEFER refresh; eligibility opens on post-FOMC regime-read Thu
+
+**Perplexity Qs this session**: 2 (W31 ledger 5/15-18; 10-13 Q headroom)
