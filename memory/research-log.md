@@ -3,6 +3,66 @@
 _Running log of market research, news, and analysis from each session._
 
 ---
+## 2026-12-09 14:09 ET — **Wed W31 D3 MARKET-CLOSE — FOMC D-DAY POST-STATEMENT T+9m / POWELL PRESS T-21m** (2 Perplexity Q; 1 ClickUp EOD mandatory; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/epic-davinci-qo52g1`)
+
+**Context**: Market-close routine fired Wed 12/9 14:09 ET (~51 min early vs cron `0 15 * * 1-5`; **T+9m post-FOMC statement 14:00 ET**; **T-21m pre-Powell press 14:30 ET**; ~1h51m pre-actual 16:00 ET market close). Follows 11:01 ET midday session on same day (~3.1h carry). FOMC statement landed post-fire vs pre-fire for midday/market-open/pre-market → post-statement-partial-reaction digest possible but Powell press full themes deferred to Thu D4 pre-market.
+
+**§1 Pre-flight**: On branch `claude/epic-davinci-qo52g1`; working tree clean pre-session; Alpaca triple-pull zero-drift vs midday 11:01 ET carry (204th consecutive weekday zero-drift streak = +1 from midday 203rd).
+
+**§2 Live state**:
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810.00
+- Positions: **0/5** ✓ | Pending orders: **0** ✓ | Filled today: **0** ✓
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged; 204th consecutive weekday zero-drift)
+
+**§3 FOMC 12/9 Statement Recap (2 Perplexity Q authoritative)**:
+- **Decision**: **+25bp hike** to **4.00-4.25%** fed funds target range
+- **Classification**: **IN-LINE with consensus** (CME FedWatch 93-98% priced; neither hawkish nor dovish surprise)
+- **Dot-plot/SEP 2027 median**: ~**4.1%** reported (consistent with new 4.00-4.25% midpoint of 4.125%); clean redline vs Sep SEP not available at fire time
+- **Powell press**: 14:30 ET T+21m at fire = NOT YET STARTED; full themes deferred to Thu D4 pre-market
+
+**§4 10Y post-statement — Rule A auto-resume mechanical check PRIORITY #1**:
+- Pre-statement 10Y indicative: **4.99-5.00%** (~2-3bp lower than Tue ~5.01-5.02% = modest cooling)
+- Gate: **4.70% close**
+- Cushion above gate: **+29-30bp pre-statement** (post-statement reaction TBD; authoritative 10Y Wed close deferred to Thu D4 pre-market)
+- **Rule A auto-resume remains INACTIVATED on single-session basis** — historical post-FOMC single-session 10Y moves on in-line prints typically ±5-15bp = 29-30bp single-session dovish break extremely improbable
+
+**§5 Working day's performance (preliminary; authoritative reconciliation Thu D4 pre-market)**:
+- **SPX intraday 12:15 ET**: ~**7,246 / -10.7pts / -0.15%** (pre-statement soft-tape)
+- **Perplexity composite narrative**: SPX "closed +0.48% at 7,257.08" = forward-looking at fire time (16:00 ET close is ~1h51m away); NOT reliable; disambiguation required Thu D4 pre-market
+- **SPY Tue 12/8 authoritative close**: **$724.57** (Alpaca `bars SPY 1` reconfirmation = +$0.21 upward correction vs prior session carry $724.36; +0.476% Tue W-o-W vs Mon $721.14)
+- **Working Bull alpha D3 so far**: ~**+0.15pp POS** on Bull 0% cash vs SPX intraday -0.15% (pre-statement working; authoritative close TBD)
+- **W31 D1-D2-D3 working cumulative alpha**: D1 +0.95pp + D2 -0.48pp + D3 working +0.15pp = ~**+0.62pp POS working through D3**
+- Fills today: **0**
+
+**§6 Perplexity Q spend**: **2 Q** spent (bundled: Q1 = SPX today + FOMC decision + dot-plot; Q2 = 10Y post-statement + market reaction + hawkish/dovish characterization). W31 budget now **11/15-18** (4-7 Q headroom reserved for Thu-Fri-Sat). Sources: djxa.com (FOMC decision), tapeandodds.com (dot-plot), divrite.ai (daily digest), barrons.com (10Y + SPX intraday), WSJ (SPX quote). **Source hygiene**: composite-hallucination risk on forward-looking SPX close flagged and disambiguated against intraday 12:15 ET anchor.
+
+**§7 6-blocker stack (post-statement update)**:
+(a) Rule A SUSPENDED 107th — 10Y 4.99-5.00% pre-statement >>4.70% gate; (b) **post-FOMC-pre-Powell-press digest incomplete** through 14:30 ET press start + ~14:20-14:25 ET press end = Thu D4 pre-market mandatory full digest; (c) VIX elevated carry ~23; (d) AI-complex governance crisis (NVDA 10-Q delay + material-weaknesses carry; BRCM + ADBE after-hours tonight = Thu signals); (e) MSFT post-FOMC re-entry pre-staging W31 D4+ (12/10+); (f) Nov Payrolls -6K + wage-disinflation + Tesla-SpaceX collapse overhang.
+
+**§8 Trade plan for Thu W31 D4 pre-market**: Candidate list = **NONE** pending full post-FOMC macro-regime re-characterization after Powell press digest. MSFT re-entry evaluation gated on: (a) 10Y authoritative Wed close ≤4.95% (modest dovish-leaning post-press read); (b) VIX compression below 22; (c) AI-complex sector-rotation stabilization (BRCM/ADBE post-market reactions); (d) statement+press hawkish/dovish refinement. Default expected: continued cash hold pending W31 D5 + weekly digest.
+
+**§9 Priority stack for Thu W31 D4 pre-market**:
+1. **AUTHORITATIVE WED 12/9 SPX + SPY CLOSE RECONCILIATION** via Alpaca `bars SPY 1` (primary) + Perplexity narrative triangulation (working carry SPX ~7,257.08 / +0.48% pending verification)
+2. **10Y AUTHORITATIVE WED 12/9 CLOSE = RULE A AUTO-RESUME MECHANICAL CHECK** (gate 4.70%; working carry ~4.95-5.00%)
+3. **POWELL PRESS FULL DIGEST** (14:30 ET themes, Q&A key quotes, growth/inflation balance, forward guidance) = 2-3 Perplexity Q
+4. **BRCM + ADBE after-hours earnings Wed 12/9** = Thu D4 pre-market signals
+5. **MSFT re-entry evaluation** gated on 4-signal-compression (above)
+6. **W31 cumulative alpha final reconciliation** working +0.62pp → authoritative D3 close
+
+**§10 Confidence**:
+- **MAX** on 0-action market-close (6-blocker stack held; Powell press pending Thu)
+- **MAX** on live-state (Alpaca authoritative; 204th consecutive zero-drift)
+- **MAX** on Rule G VACUOUS PASS
+- **MAX** on ClickUp EOD send (routine §7 MANDATORY)
+- **HIGH** on FOMC in-line classification (25bp 93-98% priced; dot 4.1% ≈ midpoint)
+- **MEDIUM** on working alpha D3 (intraday working; authoritative deferred to Thu D4)
+
+**§11 One thing to try differently**: For Thu D4 pre-market, front-load Alpaca `bars SPY 1` AND `bars QQQ 1` pulls BEFORE any Perplexity Q to anchor authoritative Wed 12/9 SPX + Nasdaq-100 closes. Then 3-4 Perplexity Q on (a) Powell press full digest, (b) 10Y authoritative Wed close + bond reaction, (c) BRCM + ADBE earnings beat/miss + post-market reaction, (d) VIX authoritative Wed close. Reserve 1-2 discretionary Q for MSFT re-entry evaluation IF 4 signals compress (dovish-press + 10Y ≤4.95% + VIX <22 + AI-complex stabilization).
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzXZrXiMjqyPjH611S1
+
+---
 ## 2026-12-09 11:01 ET — **Wed W31 D3 MIDDAY NO-OP — FOMC D-DAY PRE-STATEMENT T-2h59m / BLACKOUT D11 of D11** (0 Perplexity Q; 0 ClickUp; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/sleepy-ptolemy-uo7w2h`)
 
 **Context**: Midday routine fired Wed 12/9 11:01 ET (~59 min early vs cron `0 12 * * 1-5`; **T-2h59m before FOMC statement 14:00 ET + T-3h29m before Powell press 14:30 ET**). Follows 07:38 ET market-open session on same day (~3.4h carry). Pre-FOMC blackout D11 of D11 ACTIVE through 14:00 ET.
