@@ -3,6 +3,48 @@
 _Running log of market research, news, and analysis from each session._
 
 ---
+## 2026-12-10 07:38 ET — **Thu W31 D4 MARKET-OPEN — POST-FOMC T+17h32m / HAWKISH-DOT-PLOT CARRY** (0 Perplexity Q; 0 ClickUp; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/determined-edison-x44omi`)
+
+**Context**: Market-open routine fired Thu 12/10 07:38 ET (~52 min early vs cron `30 8 * * 1-5`; **T-1h52m pre-market-open 09:30 ET**; T+17h32m post-FOMC statement 14:00 ET Wed + T+17h08m post-Powell press 14:30 ET Wed). Follows Thu 05:06 ET pre-market session (~2h32m carry). Pre-market plan carried **NONE** candidate; fire is in pre-open gap window (no fills possible until 09:30 ET regardless).
+
+**§1 Pre-flight**: On branch `claude/determined-edison-x44omi`; working tree clean pre-session; Alpaca triple-pull zero-drift vs pre-market 05:06 ET carry (**206th consecutive weekday zero-drift streak**).
+
+**§2 Live state**:
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810.00
+- Positions: **0/5** ✓ | Pending orders: **0** ✓ | Filled today: **0** ✓ | Status ACTIVE / trading_blocked=false
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged; 206th consecutive weekday zero-drift)
+
+**§3 Pre-trade checklist (routine §3 vacuous)**: All items pass vacuously — 0/5 positions ✓, 0/3 new this week ✓, -0.298% vs -10% guardrail ✓, position size N/A, written thesis N/A, time 07:38 ET not in 15:45-16:00 blackout ✓.
+
+**§4 Planned trade execution**: **ZERO**. Pre-market §11 candidate list = **NONE** carried forward (MSFT 4-gate 2/4 fails: (a) 10Y 4.937% MET / (b) VIX 20.73 MET / (c) AI-complex MIXED AVGO+/ADBE-- / (d) Powell press HAWKISH-DOT FAILS). No other 4-of-5 screen passes under Rule A SUSPENDED. Fire window (07:38 ET pre-open) is additionally inside the routine's "wait 5-10 min after open before placing orders" guard vs 09:30 ET open = 1h52m+5-10m = ~1h57-2h02m to next-eligible-order window regardless of thesis state.
+
+**§5 Rule G pre-flight**: **57th consecutive VACUOUS PASS** (0 `trailing_stop`+`gtc` orders; verified via `alpaca orders` empty). URGENT ClickUp NOT TRIGGERED.
+
+**§6 Rule E §8.4 cushion-band**: **N/A** (162nd+ consecutive N/A; 0 open positions).
+
+**§7 Rule A SUSPENDED gate-watch — 108th consecutive weekday session (tied with Thu pre-market carry; advances to 109th on authoritative Thu close)**: 10Y auth Wed close 4.937% = +23.7bp above 4.70% auto-resume gate; no intraday authoritative 10Y pull at market-open fire window; carry remains SUSPENDED.
+
+**§8 Perplexity Q spend**: **0 Q** spent (no pre-open thesis-change signal to triangulate; Rule F discretionary headroom preserved for Thu midday / close / Fri). W31 cumulative Q spend holds at 13/15-18 (2-5 Q headroom).
+
+**§9 Confidence**:
+- **MAX** on 0-action market-open (6-blocker stack held unchanged from pre-market; MSFT 4-gate 2/4 fails; fire-time pre-open = no execution window regardless)
+- **MAX** on live-state (Alpaca triple-pull authoritative; 206th consecutive zero-drift)
+- **MAX** on Rule G VACUOUS PASS
+- **MAX** on no-ClickUp (routine §6 explicit "only if a trade was placed"; no trade placed)
+
+**§10 Priority stack for Thu W31 D4 midday (~11:00 ET nominal)**:
+1. **Authoritative Thu AM session open + first 90min read** (SPY/QQQ actual open; AVGO/ADBE pre-market → regular-hours tape continuation; AI-complex rotation confirmation)
+2. **10Y intraday authoritative reading** (compression continuation toward 4.80-4.85% → MSFT gate (a) widens / re-expansion >4.95% → gate (a) fails)
+3. **VIX intraday** (sub-20 breach = decisive risk-on signal; vs 22+ re-elevation)
+4. **NVDA 10-Q governance crisis status** (Thu session is first full post-FOMC trading window)
+5. **MSFT 4-gate re-check** if (a)/(c) materially shifts intraday
+
+**§11 One thing to try differently**: Pre-open market-open fires (fire-time before 09:30 ET) should mandate an explicit note that **no order-placement window exists in this session** — the `wait 5-10 min after open` routine rule combined with early-drift fire makes market-open session functionally a pre-pre-market state check when cron fires 52+ min early. Consider: classify sub-09:30 ET market-open fires as "pre-open state-verify only" to make the no-action decision formally codified vs discretionary.
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzYQ6vpk4KdjwRr44mS
+
+---
 ## 2026-12-10 05:06 ET — **Thu W31 D4 PRE-MARKET — POST-FOMC T+15h / HAWKISH-DOT-PLOT DIGEST** (2 Perplexity Q; 0 ClickUp; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/epic-shannon-l0lb14`)
 
 **Context**: Pre-market routine fired Thu 12/10 05:06 ET (~55 min early vs cron `0 6 * * 1-5`; T+15h post-FOMC statement 14:00 ET Wed + T+14h30m post-Powell press 14:30 ET Wed). Follows Wed 14:09 ET market-close session (~15h carry; post-statement pre-press partial digest only). Mandatory full Powell press + 10Y authoritative Wed close reconciliation at this fire.
