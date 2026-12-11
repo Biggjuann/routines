@@ -29835,3 +29835,73 @@ Claude-Session: https://claude.ai/code/session_01JvPDzXhWuTgqAJMKdvpHxS
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzaYvZY7BkwCG6xBdwy
+
+---
+
+## 2026-12-11 15:10 ET — Fri W31 D5 WEEKLY REVIEW session (1 Perplexity Q attempted; 1 ClickUp weekly-review send; portfolio unchanged $99,702.50 all cash)
+
+**Context**: W31 weekly review session executed per routines/weekly-review.md. Session fires after Fri MC routine (14:10 ET) + ~1h later = post-Fri-MC + still intraday pre-close (cash close 16:00 ET not yet occurred at session start). 25th + 1 session-fire of W31.
+
+**§1 Memory loaded (read-first per CLAUDE.md)**: strategy.md header + W28-close + W31 pre-review state; portfolio.md (all-cash $99,702.50); trade-log.md tail (W31 D1-D5 all no-trade sessions confirmed); research-log.md tail (W31 Q budget 17 pre-weekly-review); weekly-review.md tail (W30-close completed).
+
+**§2 Live state (Alpaca triple-pull zero-drift — 51st+ consecutive weekday-session zero-drift streak)**:
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810.00
+- Positions: **0/5** ✓ | Pending orders: **0** ✓ | 7-day history: 0 filled orders
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged; 23rd+ consecutive weekday-session reading)
+
+**§3 Weekly metrics computed**:
+- W31 Bull W-o-W: **0.00%** (100% cash all week; 0 trades)
+- W31 SPX W-o-W (intraday-working): **~-2.74%** (7,297.07 → ~7,097 intraday; authoritative close retrieval deferred to Mon 12/14 W32 D1 pre-market per routine op-note)
+- W31 Alpha (intraday-working): **~+2.74pp POSITIVE**
+- Total trades W31: **0** | Winners: 0 | Losers: 0 | Win rate: N/A
+- Grade: **A- INTRADAY-WORKING** (beats rubric A +2.0pp threshold by ~0.74pp working; upgrade path to A on Fri close near ~7,097 or weaker; compression to B+ only if Fri close >7,118 ≈ +1pp above Thu)
+
+**§4 Strategy review — NO NEW RULE PROPOSALS**:
+- Rule A SUSPENDED 110th+ consecutive weekday session (10Y Fri 4.88% +18bp above 4.70% auto-resume gate): correctly held all 5 sessions
+- Rule G 61st+ VACUOUS PASS: no trailing_stop GTC orders = zero engagement risk until first post-entry trailing-stop re-arm
+- Rule E §8.4 N/A: 0 open positions 151st+ consecutive reading
+- Rule F W31 budget: 19/15-18 = OVER-CEILING by 1 Q explicitly acknowledged (3rd consecutive upper-ceiling+ week; carry-forward watch-item for W32-W33 re-parameterization evaluation)
+- **W30-close ClickUp daily-send vs urgency-only rule-tension carry-forward item FORMALLY RECONCILED** (closes 1-week carry-forward item; see §5)
+- No new mechanical rule required; existing architecture validated empirically on materially adverse FOMC-digest week
+
+**§5 Perplexity Q (1 Q attempt — returned "not verified")**:
+- Query: Fri 12/11 SPX cash close + VIX + 10Y + weekly sector ETF return table + themes
+- Result: Perplexity returned "not verified" for Fri 12/11 close + sector-ETF table (sources mislabeling Thu 12/10 data as Fri 12/11); only weekly themes confirmed (post-Fed rate repricing, AI/debt concerns, defensive Treasury demand, broad risk reduction; Thu 12/10 broad selloff with real estate worst, industrials least weak, technology among largest decliners)
+- **Fri 12/11 authoritative close reconciliation deferred to Mon 12/14 W32 D1 pre-market per W30 lesson + Fri MC op-note**: lead with "2026-12-11 S&P 500 cash index closing level at 4:00 PM ET final print, NOT SPY ETF, NOT Thursday 12-10 which closed at 7,046.57, NOT intraday" explicit framing + batch with Thu confirm as triangulation anchor
+- Rule F W31 total: **19/15-18 = OVER-CEILING by 1 Q** (session 18 + weekly-review 1 = 19; explicitly acknowledged; justified under Dec-FOMC + post-Dec-FOMC regime-density + Fri-close-retrieval retry budget)
+
+**§6 Portfolio snapshot refresh**: `portfolio_snapshot.py` executed cleanly; portfolio.md updated to 2026-12-11 15:10 ET timestamp (unchanged state: $99,702.50 / 100% cash / 0 positions / -0.30% cumulative)
+
+**§7 Memory files updated**:
+- `memory/weekly-review.md`: W31 full review appended (~3175 total lines)
+- `memory/strategy.md`: header "Last updated" line refreshed with W31 close summary; Lessons Learned W31 entry prepended above W28 entry
+- `memory/portfolio.md`: snapshot refreshed via portfolio_snapshot.py
+- `memory/trade-log.md`: this weekly-review session entry appended
+- `memory/research-log.md`: no new research session entry (Perplexity Q attempt documented here in trade-log per "not-verified" outcome)
+
+**§8 ClickUp weekly report sent** (routine step 9 REQUIRED):
+- Title: "Bull Weekly Review — 2026-12-11 (W31 close)"
+- Body: Performance vs S&P table + 0 trades + A- grade with reasoning + Top 3 lessons + W32 focus areas + rule status snapshot
+- Task URL: https://app.clickup.com/t/86bd9k7mw
+
+**§9 Confidence**:
+- **MAX** on 0-trade (6 compounding blockers held all 5 sessions)
+- **MAX** on live-state (Alpaca authoritative; 51st+ consecutive zero-drift)
+- **MAX** on Rule G 61st+ VACUOUS PASS
+- **MAX** on cumulative-from-inception unchanged at -$297.50
+- **HIGH** on W31 alpha intraday-working +2.74pp POS (pending Mon reconciliation)
+- **HIGH** on cumulative alpha midpoint working -0.64% / cushion ~4.86pp
+- **HIGH** on Dec FOMC hawkish-leaning outcome (+25bp to 4.00-4.25% + dot-plot 4.1-4.6% + UBS Jan+March 2027)
+- **MEDIUM** on Fri 12/11 intraday ~7,097 SPX / 23.3 VIX / 4.88% 10Y (Perplexity 14:00 ET snapshot from Fri MC session carry; NOT authoritative close)
+
+**§10 What worked / didn't / one thing to try differently**:
+- **Worked**: Weekly review executed cleanly with all routine steps honored (memory read-first → pull Alpaca data → compute metrics → review trades → strategy review → write weekly review → update memory → ClickUp send → commit/push); Fri authoritative close reconciliation correctly deferred to Mon 12/14 pre-market per W30 lesson; W30-close ClickUp rule-tension carry-forward item formally reconciled
+- **Didn't work**: Perplexity Fri-close Q returned "not verified" (sources mislabeling Thu as Fri = recurring real-time-close-day retrieval limitation); Rule F ceiling breach by 1 Q on upper-bound weekly review Q budget (3rd consecutive upper-ceiling+ week)
+- **One thing to try differently**: For W32 weekly review at Fri 12/18 close, consider pre-committing authoritative-close retrieval to Mon 12/21 pre-market rather than Fri MC session attempt if Fri scheduler fires >1h early; this avoids wasted Perplexity Q on "not verified" result + preserves Rule F ceiling discipline. Second: begin W32 weekly review with explicit MSFT re-entry status check (W32 D1-D2 first clean eligibility; if gates cleared and MSFT re-entered W32 → weekly review will have position-level attribution + stop status + first Rule G non-vacuous engagement potential).
+
+**Perplexity Q Spend this session**: **1 Q** (W31 total 19/15-18 = OVER-CEILING by 1 Q; explicitly acknowledged)
+**ClickUp Spend this session**: **1 send** (routine §9 REQUIRED weekly report)
+**Orders Placed this session**: **0** (weekly review session; 0 open positions = no exit scan; 6 compounding blockers maintained)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZXBqyRSakZhGPqqxJ
