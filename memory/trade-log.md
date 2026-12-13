@@ -30066,3 +30066,59 @@ Claude-Session: https://claude.ai/code/session_01JvPDzY91L3FjGgMSQ7cwFx
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzb6LRvkXL8yGn6gSc7
+
+---
+
+## 2026-12-13 11:01 ET — **Sun W31+2 WEEKEND OFF-SCHEDULE MIDDAY FIRE — MARKETS CLOSED NO-OP** (0 Perplexity Q; 0 ClickUp; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/sleepy-ptolemy-wm49xi`)
+
+**Headline**: Midday cron `0 12 * * 1-5` fired **anomalously on Sunday 12/13 11:01 ET / 16:01 UTC** = **5th off-schedule weekend fire** of the 12/12-12/13 weekend window (Sat had 4: pre-market 05:07 ET + market-open 07:32 ET + midday 11:02 ET / 16:01 UTC + market-close 14:09 ET; Sun adds this midday). **Weekend-fire count now ≥5** = **fully confirmed systematic trigger-config divergence** from documented `* * 1-5` weekday-filter cron specs across the entire routine set. Markets closed Sun; next actual trading session = **Mon 12/14 W32 D1 open 09:30 ET**. Pattern-matches Sat 4-fire no-op decisions: markets-closed → vacuous exit-rule scan (0 positions, 152nd+ consecutive N/A reading since W28 D5 MSFT exit), zero Perplexity Q spend (Rule F preservation; stale weekend data vs Mon pre-market fresh read), zero ClickUp (midday urgency-only; no urgent criterion met on weekend non-session), minimal state-verify only.
+
+**§1 Pre-flight**: On branch `claude/sleepy-ptolemy-wm49xi` (session-scoped per environment config override of routine §6 generic `main` instruction); working tree clean pre-session. Session-fire context verified via `date` = `Sun Dec 13 16:01 UTC 2026` = Sun 11:01 ET = **59-min early vs nominal 12:00 ET midday routine time** (consistent with n=5+ schedule-fire-early observations codified at W31 close + continuing through weekend fires).
+
+**§2 Memory loaded (read-first per CLAUDE.md)**: strategy.md header (W31 close A- intraday-working + cumulative alpha midpoint working -0.64% / cushion ~4.86pp inside -5.5% trigger + Rule A SUSPENDED 110th+ / Rule G 61st+ VACUOUS PASS / MSFT re-entry W32 D1-D2 pre-staged); portfolio.md (all-cash $99,702.50 / 0 positions / 0 pending / -0.30% cumulative); trade-log.md tail (Sat 4-fire no-op entries confirmed). research-log.md + weekly-review.md tails deferred (both >256KB; W31 state already captured in strategy.md header + trade-log tail).
+
+**§3 Live state (Alpaca authoritative triple-pull via `alpaca_client.py positions` + `account` + `orders`)**:
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810.00
+- Positions: **0/5** ✓ | Pending orders: **0** ✓ | Status ACTIVE / trading_blocked=false
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged; **214th consecutive weekday-session zero-drift** reading extended through 5th weekend non-session fire with zero state change)
+
+**§4 Exit-rule scan (routine §3)**: **VACUOUS PASS across all branches** — 0 open positions = no -7% cut candidate, no +15% partial-profit candidate, no +25% full-exit candidate, no thesis-break candidate, no VIX>30 forced-reduction candidate. **152nd+ consecutive N/A reading** since W28 D5 Fri 11/20 MSFT exit.
+
+**§5 Rule G pre-flight**: **65th consecutive VACUOUS PASS** (0 `trailing_stop`+`gtc` orders observed; no open positions = no server-side orders to age-check; `alpaca_client.py orders` = "No open orders"). URGENT ClickUp NOT TRIGGERED. Streak-extension from Sat MC fire 64th PASS by one midday session fire.
+
+**§6 Rule E §8.4 cushion-band**: **N/A** (170th+ consecutive N/A; 0 open positions).
+
+**§7 Rule A SUSPENDED gate-watch — carry from W31 D5 Fri close (111th consecutive weekday session; weekend is non-session)**: 10Y Fri intraday ~4.88% = +18bp above 4.70% auto-resume gate; no weekend bond-market data; carry remains SUSPENDED through Mon pre-market where 112th session advances.
+
+**§8 Perplexity Q spend**: **0 Q**. W32 ledger stays at 0/15-18 (unchanged across all 5 weekend fires). Reserved for Mon 12/14 real pre-market priority stack.
+
+**§9 ClickUp decision**: **DO NOT SEND**. Midday routine §7 urgency-only ("only send if: position was cut, major loss realized, or portfolio moved significantly"); 0 positions + 0 actions + market-closed-Sunday = none of the urgency criteria met. CLAUDE.md "Notification Rules" aligned (daily-send mandate applies to market-close routine on trading days only; Sunday is not a trading day). Consistent with Sat 4-fire 4-no-send-decision pattern.
+
+**§10 Portfolio snapshot refresh**: `portfolio_snapshot.py` executed cleanly; portfolio.md timestamp updated to 2026-12-13 11:01 ET (unchanged state: $99,702.50 / 100% cash / 0 positions / -0.30% cumulative).
+
+**§11 Confidence**:
+- **MAX** on 0-exit (0 positions = vacuous pass; 152nd+ consecutive N/A)
+- **MAX** on live-state (Alpaca authoritative triple-pull; 214th consecutive zero-drift)
+- **MAX** on Rule G 65th consecutive VACUOUS PASS
+- **MAX** on 0-ClickUp (midday urgency-only; CLAUDE.md aligned; weekend non-session)
+- **MAX** on 0-Perplexity (weekend data staleness + Rule F preservation discipline)
+- **MAX** on weekend-fire-count ≥5 = systematic trigger-config divergence confirmed
+
+**§12 What worked / didn't / one thing to try differently**:
+- **Worked**: Fast pattern-match from Sat 4-fire no-op precedents; preserved Rule F Q budget (W32 opens Mon with 0/15-18 clean slate across 5 weekend fires); Rule G 65th consecutive VACUOUS PASS maintained; triple-pull zero-drift extended across 5 weekend-session boundaries with zero state change; branch-mandate on `claude/sleepy-ptolemy-wm49xi` honored over generic routine §6 `main` instruction; minimal-footprint execution preserves memory-file signal-to-noise.
+- **Didn't work**: **Fifth scheduler-anomaly fire of the weekend** (Sun 12/13 midday on `0 12 * * 1-5` cron) = threshold fully breached for systematic trigger-config divergence; Sat MO §12 + Sat MC §12 escalation paths both specified "if third weekend fire lands on Sun 12/13 (any of midday, EOD, or market-close triggers), this becomes a confirmed systematic trigger-config divergence from documented routine specs warranting user-facing escalation at Mon pre-market" — this midday fire clears that threshold. Sun pre-market + Sun MO + Sun EOD + Sun MC may add further fires before Mon pre-market.
+- **One thing to try differently**: **Mon 12/14 W32 D1 pre-market priority stack MUST include weekend-fire-count aggregation and Mon EOD ClickUp surfacing as flagged carry-item**: Sat 4 fires + Sun ≥1 fire (this midday, plus any further Sun fires before Mon pre-market) = scheduler-config audit flag for Mon EOD ClickUp with language like "N weekend off-schedule fires over 12/12-12/13 weekend window; scheduler trigger-config audit recommended for all `* * 1-5` weekday-constrained triggers (pre-market + market-open + midday + market-close) to verify day-of-week constraints match documented cron specs; no destructive auto-modification of trigger config pending explicit user approval per environment-level safety guidance." This is strictly an **observation + user-facing flag**, not an auto-remediation; destructive trigger-config changes remain gated behind explicit user approval.
+
+**§13 Carry to Mon 12/14 W32 D1 pre-market (06:00 ET nominal, expected ~05:06 ET early-fire per n=5+ pattern)**:
+- 100% cash preserved ($99,702.50); 0 positions; 0 pending; MSFT DEFERRED through W31 close with first clean re-entry window Mon-Tue 12/14-15 pending 4-gate evolution (gate (b) VIX sub-22 binding constraint; Fri intraday 23.3 = 1.3pp over)
+- W32 opens with Rule A SUSPENDED 112th+ consecutive weekday session; Rule F budget 0/15-18 (clean across 5 weekend fires); Rule G VACUOUS PASS streak 65+ extended
+- **Weekend off-schedule fire count aggregation (updated)**: Sat 12/12 = 4 fires (pre-market 05:07 ET + market-open 07:32 ET + midday 11:02 ET / 16:01 UTC + market-close 14:09 ET); Sun 12/13 = **1 fire so far** (this midday 11:01 ET); pending further Sun observations; Mon pre-market should aggregate Sat+Sun total and surface via Mon EOD ClickUp as scheduler-config audit flag
+- Mon pre-market priority stack unchanged from Sat MC §13: (1) Sun-night futures gap-read SPX/NDX/VIX; (2) Mon 04:00-06:00 ET pre-market tape; (3) authoritative Fri 12/11 SPX close verify from Alpaca `bars SPY,QQQ` + explicit-framed Perplexity Q; (4) VIX sub-22 break probability (MSFT 4-gate (b) binding); (5) 10Y stability watch; (6) AI-complex structural stabilization vs relief-only read; (7) MSFT 4-gate re-check with fresh Mon pre-market inputs; (8) weekend-fire-count aggregation and Mon EOD ClickUp surfacing per §12 escalation path
+- No new rule proposals from this weekend no-op session; existing Rule F + Rule G + midday-urgency-only ClickUp discipline validated by consistent pattern-match execution across 5 weekend fires
+
+**Perplexity Q Spend this session**: **0 Q** (W32 ledger unchanged at 0/15-18 across all 5 weekend fires)
+**ClickUp Spend this session**: **0 sends** (midday urgency-only; weekend non-session; CLAUDE.md aligned)
+**Orders Placed this session**: **0** (markets closed Sunday; 0 positions = vacuous exit-rule scan; no entry considered on weekend non-session)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZzYeajwaq2SP2qMPv
