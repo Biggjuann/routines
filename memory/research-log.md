@@ -3,6 +3,90 @@
 _Running log of market research, news, and analysis from each session._
 
 ---
+## 2026-12-13 05:06 ET — **Sun W32 D1-eve PRE-MARKET — W31 CLOSE AUTHORITATIVE RECONCILIATION + MON 12/14 OPEN PREP** (2 Perplexity Q; 0 ClickUp; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/epic-shannon-agnpjb`)
+
+**Context**: Pre-market routine fired Sun 12/13 05:06 ET (off-cycle vs cron `0 6 * * 1-5`; scheduler delivered on non-trading weekend day; treated as Mon 12/14 W32 D1 pre-market prep + W31 close authoritative reconciliation deferred from Fri MC 14:10 ET session). Follows Fri 12/11 07:38 ET market-open no-op session (~45h carry including full 2-day weekend). Market closed Sat 12/12 and Sun 12/13; next open Mon 12/14 09:30 ET.
+
+**§1 Pre-flight**: On branch `claude/epic-shannon-agnpjb`; working tree clean pre-session; Alpaca triple-pull zero-drift vs Fri pre-market/MO carry (**212th+ consecutive weekday-session zero-drift streak**; weekend sessions excluded from count).
+
+**§2 Live state**:
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810.00
+- Positions: **0/5** ✓ | Pending orders: **0** ✓ | Status ACTIVE / trading_blocked=false
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged)
+
+**§3 W31 close AUTHORITATIVE reconciliation (Alpaca `bars` primary; W31-close FINAL)**:
+- **SPY**: Fri 12/4 close $728.16 → Fri 12/11 close **$705.35** = **-$22.81 / -3.13% W-o-W**; Fri D5 intraday $705.35 vs Thu D4 $703.47 = +0.267% day (small positive-D5 recovery after Thu D4 -2.97% hawkish-digest drop; intraday range h $711.37 / l $701.865)
+- **QQQ**: Fri 12/4 $654.57 → Fri 12/11 **$640.19** = **-$14.38 / -2.20% W-o-W**; Fri D5 intraday $640.19 vs Thu D4 $632.21 = +1.26% day (AI-complex selective recovery, AVGO-led)
+- **VIX Fri 12/11 close: 23.25** (down -2.98 / -11.4% vs Thu 26.23; **compressed sub-25 but holds above 22 normal-line**; MSFT gate (b) still fails by +1.25pp)
+- **10Y Fri 12/11 close: ~4.88%** (down -5bp vs Thu 4.93%; stealth-dovish bond safe-haven bid continues but +18bp above 4.70% Rule A auto-resume gate)
+- **Bull W31 W-o-W: 0.00%** (all-cash; unchanged $99,702.50)
+- **W31 AUTHORITATIVE ALPHA: +3.13pp POSITIVE** = **A grade confirmed** (W31 working intraday estimate was ~+2.74pp @ Fri MC 14:10 ET; +3.13pp authoritative = **upgrade from A- INTRADAY-WORKING to A AUTHORITATIVE**; Fri D5 SPY small positive-recovery +0.267% slightly reduced from Thu D4 EOD working carry +3.43pp but net stays strongly positive)
+
+**§4 Cumulative-from-inception alpha update (authoritative)**:
+- W30 close carry: -3.98% midpoint (1.52pp cushion inside -5.5% trigger)
+- W31 authoritative: +3.13pp → **cumulative-from-inception alpha ~-0.85% midpoint** = **4.65pp cushion inside -5.5% Rule A re-parameterization trigger**
+- **Single-week cushion expansion**: +3.13pp (from 1.52pp to 4.65pp) = **largest single-week cushion expansion since W28 close +5.50pp** (confirms strategy.md working-estimate; authoritative value slightly below +3.34pp working estimate due to Fri D5 SPY small positive offset)
+- Trailing-7-week cumulative alpha: ~+3.5pp POSITIVE (updated from working +3.123pp with Fri authoritative) = **LARGEST TRAILING-7-WEEK POSITIVE READING IN SUSPENDED-REGIME HISTORY** (confirmed)
+- Cumulative absolute return: **-$297.50 / -0.298%** unchanged (closed-ledger; 212th+ consecutive weekday zero-drift)
+
+**§5 Perplexity Q1 — Weekend macro + Fri auth close + Mon setup (1 Q)**:
+- **Fri 12/11 auth close**: VIX **23.25** (-2.98 day); 10Y **~4.88%** (vs Thu 4.93%; -5bp day)
+- **Weekend 12/12-13**: NO major shocks identified. Backdrop = oil down ~6% Fri (demand-concern commodity signal), bonds supported by lower yields. Dow futures Sunday **lower** on NVDA 10-Q filing + Broadcom strength.
+- **Mon 12/14 setup**: No US CPI confirmed Mon. Bowman (Fed VC-Supervision) prerecorded remarks scheduled (timing TBV). Canadian CPI only (not market-material for US).
+- **NVDA**: 10-Q filed (delayed; missed original deadline). Cites internal-control weaknesses. **Discloses SEC + DOJ + Commerce Department investigations** (governance crisis deepens via confirmed regulatory exposure). No financial restatement. **= OBSERVATIONAL-DEFER maintained with elevated governance overhang**.
+- **AVGO**: Adj EPS $3.91 beat, Rev $35.4B beat (+97% YoY), AI-chip rev +245% YoY; **strong AI-chip guide** = positive read-through for custom AI accelerators + networking; **constructive for Azure capex thesis = MSFT-tailwind indirect**.
+- **ADBE**: Beat FY Q4 but **weak FY2027 guide** = shares -6% post-earnings. AI-adoption-vs-monetization bifurcation confirmed. **SELL-REVIEW classification held**.
+
+**§6 Perplexity Q2 — CPI calendar + MSFT weekend + volatility read + sector detail (1 Q)**:
+- **CPI calendar CONFIRMED**: Next US CPI **Jan 13, 2027** (December CPI); NO CPI this week W32 or next week W33. **November PPI Tue 12/15** is the material inflation print this week.
+- **MSFT weekend news**: **Azure EU DMA (Digital Markets Act) gatekeeper designation** = EU regulatory compliance overhang; not a thesis-break but adds structural regulatory tax to European Azure operations. Commentary also flagged legal scrutiny around advanced-AI practices. **No major product launch or analyst-rating actions** weekend. **Classification**: new minor regulatory headwind; monitor for H2-2027 revenue drag quantification but immaterial to Mon 12/14 re-entry decision.
+- **VIX futures Sunday**: No reliable quote available. Fri 23.25 is the authoritative read; weekend risk-off signals balanced (bonds supported + oil demand-concern).
+- **AVGO→MSFT-Azure read-through**: **CONSTRUCTIVE** (custom-AI-chip demand = Azure capex supportive); counter-balanced by NVDA-specific governance/export-control/China-diversion risk which is less directly applicable to MSFT. **Net for MSFT**: positive demand read + AI-infra tailwind - sector-multiple-and-policy risk elevated.
+
+**§7 MSFT 4-gate re-check for Mon 12/14 W32 D1 open**:
+| Gate | Required | Fri 12/11 auth close | Status |
+|------|----------|---------------------|--------|
+| (a) 10Y close ≤4.95% | ≤4.95% | **4.88%** | ✓ **MET** (7bp inside; compressed -5bp Fri) |
+| (b) VIX <22 | <22 | **23.25** | ✗ **FAILS** (+1.25pp over cap; compressed -2.98 Fri but still over 22) |
+| (c) AI-complex stabilization | Clean | NVDA SEC/DOJ/Commerce; ADBE weak FY2027 guide; AVGO constructive | ✗ **FAILS** (NVDA governance deepens; mixed bifurcation remains) |
+| (d) Powell press hawkish/dovish | Dovish-leaning | Hawkish dot-plot 2027 median 4.6% + UBS Jan+March 2027 hikes | ✗ **FAILS** (structural post-FOMC-week carry) |
+
+**Verdict**: **1/4 MET only** (gate (a) MET; (b)(c)(d) FAIL). **MSFT re-entry DEFERRED through W32 D1 Mon 12/14**. Pre-staged W32 D1-D2 Mon-Tue 12/14-15 window **remains OPEN** but requires gate (b) sub-22 VIX breach + gate (c) NVDA governance clarification + gate (d) dovish Fed-speaker rebalance to all MET before re-entry eligible. Current trajectory: gate (b) VIX compressing (Thu 26.23 → Fri 23.25 = -11% day) is the tactical-near-term watch-item.
+
+**§8 Mon 12/14 W32 D1 TRADE PLAN**:
+- **Buy candidates**: **NONE**. MSFT 4-gate 1/4 MET DEFERRED. No other 4-of-5 screen candidates under Rule A SUSPENDED. AX RETIRED; NVDA OBSERVATIONAL-DEFER with confirmed SEC/DOJ/Commerce investigations; ADBE SELL-REVIEW with FY2027 weak guide; AVGO constructive but single-signal only pending multi-signal confirmation.
+- **Sell candidates**: **N/A** (0 open positions)
+- **Hold**: **N/A** (0 open positions)
+- **Action**: **ZERO new positions**. Continue 100% all-cash regime. Rule A SUSPENDED carry. Watch Tue 12/15 PPI + MSFT gate-evolution.
+- **Confidence**: **MAX** on no-action Mon 12/14 (6-blocker stack held; MSFT 4-gate 1/4 MET DEFERRED; no 4-of-5 passes under SUSPENDED regime).
+
+**§9 Rule A SUSPENDED gate-watch — 110th consecutive weekday session (Fri 12/11 auth close)**: 10Y 4.88% = +18bp above 4.70% auto-resume gate (compressed -5bp Fri vs Thu 4.93% on stealth-dovish bond bid); auto-resume **NOT triggered** on single-session basis. Carry SUSPENDED → 111th at Mon 12/14 auth close. Next regime-defining catalyst = **Jan 13, 2027 CPI** (~4 weeks out) + Jan FOMC ~Jan 27-28 2027 (~6 weeks out).
+
+**§10 Rule G pre-flight**: **62nd consecutive VACUOUS PASS** (0 `trailing_stop`+`gtc` orders; verified via empty `alpaca orders`). URGENT ClickUp NOT TRIGGERED. Engagement ETA = first future trailing-stop re-arm post-entry (first candidate: MSFT if W32 gate evolution clears).
+
+**§11 Rule E §8.4 cushion-band**: **N/A** (167th+ consecutive N/A; 0 open positions).
+
+**§12 Perplexity Q spend**: **2 Q** this session = W32 pre-market §4 baseline (2 Q × 1 session) MET exactly. **W32 Q ledger: 2/15-18** (13-16 Q headroom for remainder of W32). W31 closed 19/15-18 OVER-CEILING by 1 Q = **third consecutive upper-ceiling+ week** carries forward as W32-W33 Rule F re-parameterization-threshold watch-item (if W32-W33 rolling average 16+/15-18, consider formal ceiling re-parameterization proposal at W33 close per strategy.md header note).
+
+**§13 6-blocker stack for Mon 12/14 W32 D1**:
+(a) Rule A SUSPENDED 110th — 10Y 4.88% >>4.70% gate (-5bp Fri; stealth-dovish compression but structurally distant); (b) **VIX 23.25 ABOVE 22 normal-line** by +1.25pp (compressed from Thu 26.23 by 11%; tactical-watch for sub-22 breach Mon); (c) **AI-complex governance/software bifurcation** — NVDA 10-Q SEC/DOJ/Commerce investigations confirmed; ADBE -6% on FY2027 weak guide; AVGO constructive partial offset; (d) **Hawkish-dot-plot 2027 median 4.6%** + UBS Jan+March 2027 hike path structurally fails gate (d); (e) **MSFT 4-gate 1/4 MET** DEFERRED through W32 D1; (f) **No fresh 4-of-5 screen candidates** under Rule A SUSPENDED regime; AX RETIRED; NVDA OBSERVATIONAL-DEFER + governance crisis; ADBE SELL-REVIEW; AVGO single-signal only.
+
+**§14 ClickUp**: **DO NOT SEND** — routine §7 explicit "Only send if URGENT". No urgent signal: 0 positions (no position at risk); no black swan event; no emergency action required before open. Portfolio stable at $99,702.50 all cash. **SKIP**.
+
+**§15 Priority stack for Mon 12/14 W32 D1 (sequential by trading-day session)**:
+1. **Mon 12/14 market-open fire** (nominal 08:30 ET; expect ~52-min early at 07:38 ET per n=5+ W31 observation pattern): verify Alpaca state zero-drift, re-check 4-gate on intraday open ticks
+2. **Mon 12/14 midday fire** (~11:00 ET): VIX intraday direction (sub-22 breach = decisive MSFT gate (b) MET), 10Y intraday reaction, AI-complex Mon reaction to NVDA 10-Q filing
+3. **Mon 12/14 market-close fire** (~14:10 ET expected; nominal 15:00 ET): Mon authoritative close reconciliation, W32 D1 alpha read, PPI pre-print macro-digest
+4. **Tue 12/15 PPI print** (W32 D2 08:30 ET): HOT = 10Y back toward 5%+ / cool = bond rally + VIX compression tailwind → MSFT gate (b) and (d) sensitivity
+5. **Tue 12/15 Bowman speech**: hawkish/dovish tilt material for 10Y intraday + rate-path repricing
+6. **MSFT 4-gate re-check each session**: if Mon close shows (b) VIX sub-22 + (c) NVDA governance clarification + (d) dovish Fed-speaker → consider re-entry Tue 12/15 (pre-staged W32 D1-D2 window holds)
+
+**§16 One thing to try differently**: **Sunday pre-market fires are a new observation**. Cron spec is `0 6 * * 1-5` (Mon-Fri). Sun 12/13 fire at 10:05 UTC / 05:06 ET is **off-schedule relative to cron spec**. This is either a scheduler-side override, a manual trigger, or a scheduler-side 1-day drift. The fire delivered useful outcomes (W31 authoritative close reconciliation + Mon prep), so operationally no harm; but worth flagging as a non-canonical scheduler behavior for forward tracking. If W32 continues to fire Sun 12/20 and Sun 12/27 pre-market, treat as new scheduler normal. If isolated to W32 D-1 only, treat as one-off weekend-prep boost post-FOMC-week.
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZddYct8nqcVaeFEgf
+
+---
 ## 2026-12-11 07:38 ET — **Fri W31 D5 MARKET-OPEN NO-OP — POST-FOMC T+41h / VIX 26.23 RISK-OFF ESCALATION CARRY** (0 Perplexity Q; 0 ClickUp; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/determined-edison-boick5`)
 
 **Context**: Market-open routine fired Fri 12/11 07:38 ET (~52 min early vs cron `30 8 * * 1-5`; **T-1h52m pre-market-open 09:30 ET**; T+41h38m post-FOMC statement 14:00 ET Wed + T+41h08m post-Powell press 14:30 ET Wed; T+15h29m post-Thu EOD routine 14:09 ET). Follows Fri 05:06 ET pre-market session (~2h32m carry). Pre-market plan carried **NONE** candidate; fire is in pre-open gap window (no fills possible until 09:30 ET regardless).
