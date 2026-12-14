@@ -37278,3 +37278,145 @@ Claude-Session: https://claude.ai/code/session_01JvPDzZ2pHpkXFjKAbEEh7e
 ## 2026-12-13 14:08 ET — Sun W31+2 Market-Close Weekend Off-Schedule Fire (no-op)
 
 6th off-schedule weekend fire of the 12/12–12/13 window (Sat 4 + Sun midday + this Sun MC); scheduler weekday-filter divergence systematic across all four `* * 1-5` triggers. Markets closed; no Fri 12/11 close reconciliation possible beyond what Mon 12/14 pre-market will retrieve authoritatively; no Sun-futures data available at 14:08 ET (Sunday electronic session opens 18:00 ET). Zero Perplexity Q spend preserves W32 budget 0/15-18 across all 6 weekend fires; zero ClickUp per trading-day-conditional rule. Portfolio unchanged $99,702.50 all cash / 0 positions / 215th consecutive zero-drift reading. Learned: 6-fire weekend pattern now sufficient sample to confirm scheduler config divergence is structural across the entire weekday-constrained routine set, not one-off; no destructive auto-remediation — flag for Mon EOD ClickUp user-facing escalation as previously scoped. Watch tomorrow (Mon 12/14 W32 D1 pre-market): (1) Sun-night futures gap-read; (2) Fri 12/11 SPX authoritative close reconciliation with explicit "cash index closing level NOT SPY NOT Thursday 7,046.57 NOT intraday" framing; (3) VIX sub-22 break probability as MSFT 4-gate (b) binding constraint (Fri intraday 23.3 = 1.3pp over); (4) 10Y stability vs 4.70% auto-resume gate (Fri 4.88% = +18bp above); (5) AI-complex structural stabilization confirmation vs relief-only read; (6) MSFT 4-gate re-check — first clean re-entry eligibility window = W32 D1-D2 Mon-Tue 12/14-15.
+
+## 2026-12-14 05:06 ET — Mon W32 D1 PRE-MARKET (post-Dec-FOMC T+3; AI-COMPLEX SELECTIVE-STABILIZATION; W31 AUTHORITATIVE A-GRADE RECONCILIATION)
+
+**Headline**: Mon W32 D1 pre-market fires **54-min early** (05:06 ET vs 06:00 ET cron) on `claude/epic-shannon-zchxum` branch — n=6+ schedule-fire-early observations continue. **Fri 12/11 W31 cash close RECONCILED authoritative**: SPX **7,066.00** / VIX **23.25** / 10Y **4.88%** (Alpaca SPY $705.35 + Perplexity multi-source triangulated; WSJ + Tickmill + Kalshi + LiqMap cross-referenced). W31 W-o-W: 7,297.07 → 7,066.00 = **-3.167% DOWN-TAPE**; Bull 0.00% all-cash → **W31 alpha +3.17pp POSITIVE AUTHORITATIVE** (upgraded from intraday-working +2.74pp by +0.43pp on Fri authoritative-vs-intraday reconciliation) = **A-GRADE PER RUBRIC "Beat S&P by >2%"** (surpasses A-threshold by +1.17pp). This upgrades the W31 self-grade from A- WORKING → **A AUTHORITATIVE**. Cumulative-from-inception alpha midpoint: W30 close -3.38% + W31 +3.17pp AUTH = **~-0.21% cumulative** = **5.29pp cushion inside -5.5% Rule A re-parameterization trigger** = +3.77pp single-week cushion expansion vs W30 close 1.52pp carry (improved from working 4.86pp estimate at Fri MC by +0.43pp on the authoritative upgrade). Mon pre-market: **ES futures +0.3-0.6% risk-on bias** into busy global central-bank week (ECB + BoE + BoJ + Nov PPI Tue + Nov Retail Sales Wed); **VIX 23.25 remains ABOVE 22** = MSFT 4-gate (b) still FAILS; **10Y 4.89-4.90% tick up +1-2bp from Fri 4.88%** = +19-20bp above 4.70% Rule A auto-resume gate; **AI-complex selective stabilization NOT broad confirmation** — Meta +5.9% premarket leading but Alphabet -1.2% + ServiceNow -5.5% + Cloudflare -6.5% = fragile/selective rally. Rule A SUSPENDED **112th consecutive weekday session**. MSFT 4-gate re-check: **1 MET + 3 FAILS = DEFERRED continues** unchanged from W31 close; **re-entry attempt #2 pre-staged to Tue W32 D2 12/15** pending VIX sub-22 break (binding constraint) + AI-complex structural stabilization confirmation.
+
+**§1 Pre-flight**: On branch `claude/epic-shannon-zchxum` (session-scoped per environment config override of routine §6 generic `main` instruction); working tree clean pre-session; `date` = `Mon Dec 14 10:06 UTC 2026` = Mon 05:06 ET = **54-min early vs nominal 06:00 ET pre-market routine time**. **Weekend off-schedule fire count**: Sat 12/12 = 4 fires + Sun 12/13 = 2 fires = **6 total weekend fires** (Sat: pre-market 05:07 ET + MO 07:32 ET + midday 11:02 ET + MC 14:09 ET; Sun: midday 11:01 ET + MC 14:08 ET). Mon pre-market fires 54-min early (not off-schedule, intended weekday fire) = scheduler weekday-filter correctly honored Mon; 6 weekend fires surface at Mon EOD ClickUp as flagged scheduler-config audit item per Sat MC §12 + Sun MC §12 escalation paths.
+
+**§2 Memory loaded (read-first per CLAUDE.md)**: strategy.md header (W31 close A- intraday-working + cumulative alpha midpoint working -0.64% / cushion ~4.86pp inside -5.5% trigger + Rule A SUSPENDED 110th+ / Rule G 61st+ VACUOUS PASS / MSFT re-entry W32 D1-D2 pre-staged); portfolio.md (all-cash $99,702.50 / 0 positions / 0 pending / -0.30% cumulative); trade-log.md tail (6 weekend-fire no-op entries confirmed through Sun 14:08 ET MC); weekly-review.md tail (W31 A- intraday-working self-grade with A upgrade path pending Mon reconciliation; this session delivers the upgrade). research-log.md tail (W31 D5 pre-market + MC entries with detailed MSFT 4-gate + Fri-close-retrieval workflow pre-commits).
+
+**§3 Live state (Alpaca authoritative triple-pull via `portfolio_snapshot.py` + `orders`)**:
+- Equity: **$99,702.50** | Cash: **$99,702.50** | Buying Power: $398,810.00
+- Positions: **0/5** ✓ | Pending orders: **0** ✓ | Status ACTIVE / trading_blocked=false
+- Cumulative-from-inception: **-$297.50 / -0.298%** (unchanged; **216th consecutive weekday-session zero-drift** reading extended across 6-fire weekend into Mon W32 D1 pre-market with zero state change; portfolio.md timestamp refreshed to 2026-12-14 05:06 ET)
+- Alpaca `bars SPY 5`: Fri 12/11 close **$705.35** (+0.267% vs Thu $703.47 authoritative; reconciles cleanly with Perplexity SPX 7,066.00 implying SPY ≈ $705.33 within $0.02 noise)
+- Alpaca `bars QQQ 5`: Fri 12/11 close **$640.19** (consistent with AI-complex selective-rally from Thu sell)
+- Alpaca `bars VXX 5`: Fri 12/11 close **$22.29** (VXX is short-term VIX futures ETN, not spot VIX; spot VIX authoritative 23.25 per Perplexity)
+
+**§4 Fri 12/11 W31 authoritative-close reconciliation (W31-close weekly-review op-note executed Mon pre-market)**:
+- **SPX**: **7,066.00** (Perplexity multi-source triangulation with WSJ + Tickmill + Kalshi + LiqMap cross-ref; Alpaca SPY $705.35 × 10.02 implied conversion = $7,067.6 reconciles within 0.02% noise = **MAX confidence lock**)
+- **VIX**: **23.25** (Perplexity authoritative; -11.36% day vs Thu 26.23 = relief-compression from risk-off escalation threshold 25; remains above 22 MSFT 4-gate (b) requirement)
+- **10Y Treasury**: **4.88%** (WSJ + LiqMap + Kalshi; -5bp vs Thu 4.93% = modest safe-haven bid stealth-dovish; +18bp above 4.70% Rule A auto-resume gate)
+- **Sector ETFs XLK/XLF/XLE/XLV/XLY**: NOT retrievable this attempt (Perplexity sources did not surface Fri 12/11 sector-ETF closes); sector-attribution deferred to W32 weekly review if material to W32 analysis
+- **Reconciliation**: W31 D5 intraday-working estimates (SPX ~7,097 / VIX ~23.3 / 10Y ~4.88% per Fri MC log entry) all land within ~0.44% / +0.05pp / 0bp of authoritative values = W31 intraday-working session execution was high-fidelity; authoritative-vs-intraday reconciliation drift is the ~0.44% SPX gap (authoritative 7,066 vs intraday-working 7,097) = late-day Fri closing dip -31pt into the bell (0.44%) that intraday-working at 14:00 ET missed
+
+**§5 W31 W-o-W + daily-chain authoritative reconciliation**:
+| Day | Bull % | SPX close | SPX day % | SPX W-o-W cumulative | Alpha pp |
+|---|---|---|---|---|---|
+| Fri 12/4 (W30 close) | — | 7,297.07 (auth) | — | 0.00% (anchor) | — |
+| Mon 12/7 (D1) | 0.00% | ~7,227 (implied -0.95%) | -0.95% | -0.95% | +0.95 POS |
+| Tue 12/8 (D2) | 0.00% | ~7,262 (implied +0.48%) | +0.48% | -0.48% | -0.48 NEG |
+| Wed 12/9 (D3) | 0.00% | ~7,262 (implied +0.006%) | +0.006% | -0.47% | -0.01 NEG |
+| Thu 12/10 (D4) | 0.00% | 7,046.57 (auth) | -2.97% | -3.43% | **+2.97 POS** |
+| Fri 12/11 (D5) | 0.00% | **7,066.00 (auth)** | **+0.276%** | **-3.167%** | **-0.28 NEG** |
+| **W31 TOTAL** | **0.00%** | **7,297.07 → 7,066.00** | — | **-3.167%** | **+3.17pp POS AUTH** |
+
+- **Thu D4 remains structural win**: +2.97pp POS single-session = 93.7% of W31's total alpha generation; mechanical by 100%-cash design on -2.97% hawkish-repricing selloff
+- **Fri D5 modest drag -0.28pp** on relief bounce (lighter than intraday-working estimate -0.72pp due to late-day Fri selling capping relief);  upgrades W31 total alpha +0.43pp vs intraday-working +2.74pp estimate
+- **Daily-sum reconciliation**: +0.95 + -0.48 + -0.01 + +2.97 + -0.28 = **+3.15pp daily-sum** (reconciles cleanly with W-o-W +3.17pp AUTH within 0.02pp rounding)
+
+**§6 Cumulative-from-inception alpha (W31 authoritative)**:
+- W28 close +2.22% + W29 close -3.38% + W30 close -3.38% (W30 ~FLAT vs W29) + W31 close +3.17pp AUTH = **-0.21% cumulative midpoint** (crossed back POSITIVE-approach from W30 -3.38% = +3.17pp single-week recovery)
+- **Cushion inside -5.5% Rule A re-parameterization trigger**: **5.29pp inside** = **MATERIAL cushion** (expanded +3.77pp vs W30 close 1.52pp carry; +0.43pp vs Fri intraday-working 4.86pp estimate on authoritative upgrade)
+- **Trailing-7-week cumulative alpha W25-W31**: -0.027 + +3.11 + -2.6 + +5.50 + -5.60 + ~0.00 + **+3.17 AUTH** = **+3.553pp POSITIVE** (improved from Fri intraday-working +3.123pp by +0.43pp; **LARGEST TRAILING-7-WEEK POSITIVE READING IN SUSPENDED-REGIME HISTORY**, now surpassing prior Fri intraday-working +3.123pp mark)
+- **Portfolio absolute return**: **-0.298% cumulative** (-$297.50 unchanged since W28 D5 MSFT exit; 216th consecutive weekday-session zero-drift; W28 D5 Fri 11/20 MSFT -$102.95 realized + closed-ledger reconciliation W4 AVGO +$140.42 + W19 AMZN -$334.80 + W28 MSFT -$102.95 = -$297.33 ≈ -$297.50 within $0.17 rounding noise)
+- **W31 grade authoritative upgrade: A- WORKING → A AUTHORITATIVE** per rubric "Beat S&P by >2%" ✓
+
+**§7 Mon 12/14 pre-market macro read**:
+- **S&P 500 futures (ES)**: **+0.3-0.6% risk-on** vs Fri close (one report +0.5%; another report Nasdaq-100 futures +1.3%) = pre-market relief-bounce continuation into busy global-CB week
+- **VIX**: **23.25** (last Fri close value; -11.36% from Thu 26.23); **remains ABOVE 22** MSFT 4-gate (b) threshold = **BINDING CONSTRAINT** for Mon re-entry attempt; 1.25pp over cap
+- **10Y Treasury**: **4.89-4.90%** (modest +1-2bp tick up from Fri 4.88%; 19-20bp above 4.70% Rule A auto-resume gate)
+- **Pre-market movers**: Meta **+5.9%** (clear mega-cap leader); Alphabet **-1.2%** (lagger); ServiceNow **-5.5%** + Cloudflare **-6.5%** (software weakness continues); no reliable MSFT/NVDA/AAPL/AMZN pre-market data this attempt
+- **AI-complex read**: **Partial/SELECTIVE stabilization — NOT broad confirmation** (Meta leading but Alphabet lagging + software bleeding = fragile selective rally, not durable AI-complex recovery)
+- **Global CB week**: ECB + BoE + BoJ decisions scheduled this week + Nov PPI Tue + Nov Retail Sales Wed = macro-event density HIGH into post-Dec-FOMC digest continuation
+- **Fed rate-path**: Dec +25bp to 4.00-4.25% delivered; 2027 dot-plot median 4.1-4.6% hawkish; UBS Jan + March 2027 additional-hike path forecast; dollar near 21-mo high reflects hawkish repricing
+- **Mon 12/14 US economic data**: NY Fed 3-year inflation expectations survey at **11:00 ET** (prior 3.3%) — minor release, not market-moving at scale
+- **Commodities**: Oil **+0.8%** (Brent ~$85.42 after 7.5% weekly decline); Gold **-0.5%** ($3,724.80 pressured by strong dollar); Dollar index flat-to-slightly-lower near 105.5-105.7 but still at 21-mo high
+
+**§8 Rule G pre-flight**: **67th consecutive VACUOUS PASS**. 0 `trailing_stop` + `gtc` orders present (verified via `alpaca_client.py orders` = "No open orders"). URGENT ClickUp NOT TRIGGERED. Streak-extension from Sun MC fire 66th PASS by one Mon pre-market session fire. Engagement ETA = first future post-entry trailing-stop re-arm.
+
+**§9 Rule E §8.4 cushion-band**: **N/A** (172nd+ consecutive N/A; 0 open positions).
+
+**§10 Rule A SUSPENDED gate-watch — 112th consecutive weekday session**:
+- 10Y Mon pre-market 4.89-4.90% = +19-20bp above 4.70% auto-resume gate
+- Dec FOMC completed hawkish-leaning; next regime-defining macro catalyst = **Jan FOMC** (~5-6 weeks out) or **Dec CPI print** (date TBD)
+- Modest Fri -5bp compression carried into Mon with +1-2bp give-back = no gate-approach signal
+- SUSPENDED continues through Mon W32 D1 with no auto-resume trigger in sight absent major dovish surprise
+
+**§11 MSFT 4-gate re-check (Mon W32 D1 pre-market — first clean re-entry eligibility window)**:
+| Gate | Required | Mon pre-market reading | Status |
+|------|----------|---------------|--------|
+| (a) 10Y close ≤4.95% | ≤4.95% | 4.89-4.90% | ✓ **MET** (5-6bp inside) |
+| (b) VIX <22 | <22 | **23.25 (Fri close carrying; no fresh pre-market VIX)** | ✗ **FAILS** (+1.25pp over) |
+| (c) AI-complex stabilization | Clean structural | **Partial/SELECTIVE** (Meta +5.9% but Alphabet -1.2%, software -5-6%) | ✗ **FAILS** (selective ≠ structural) |
+| (d) Powell press hawkish/dovish | Dovish-leaning | **Hawkish** dot-plot 4.1-4.6% + UBS Jan + March 2027 additional-hike path | ✗ **FAILS** |
+
+- **Result**: **1 MET + 3 FAILS = DEFERRED continues** unchanged from W31 close + Fri intraday-working
+- **Decision**: MSFT re-entry **DEFERRED through Mon 12/14 W32 D1 close**; re-entry attempt #2 pre-staged to **Tue W32 D2 12/15** pending: (a) VIX compression sub-22 on Mon trading-session relief-bounce continuation OR a confirmed structural AI-complex stabilization signal; (b) 10Y stability ≤4.95% (currently clean at 4.89-4.90%); (c) Powell's hawkish stance is persistent through Jan FOMC absent fresh dovish signal, so gate (d) is structurally-unlikely-to-flip near-term and gate (b) is the operationally-binding constraint
+- **Watch intraday Mon**: if VIX compresses sub-22 during Mon trading session + AI-complex structurally stabilizes (not Meta-only), Mon MC may surface a Tue 12/15 re-entry window pre-staging
+
+**§12 Candidate screens**: **NONE EXECUTED beyond MSFT re-check**. Rationale:
+- (a) Rule A SUSPENDED 112th session + 10Y 4.89-4.90% = macro-gate blocker for mega-cap-ex-semi cohort
+- (b) VIX 23.25 above 22 = risk-off elevated posture discipline
+- (c) AI-complex selective-not-structural = growth-sector-hostile for AI-adjacent screens
+- (d) Hawkish Dec FOMC + UBS additional-hike expectations = rate-sensitive risk-off dominant
+- (e) MSFT 4-gate 1/4 MET DEFERRED = primary candidate cycle continues
+- (f) No fresh 4-of-5 screen candidates surfaced in Perplexity premarket scan; NVDA observational-DEFER (governance crisis); AX RETIRED; ADBE SELL-REVIEW (FY2027 rev guide below consensus; not BUY)
+- (g) Meta +5.9% is a pre-market mover but Meta is not currently on the Bull 4-of-5 pipeline + pre-market gap chase violates §3 Step 4 "Never chase a stock that has already moved >3% on the day before entry"
+
+**§13 Trade plan for Mon 12/14 W32 D1 09:30 ET open and intraday**:
+- **Buy candidates**: **NONE** (compounding blockers: Rule A SUSPENDED 112th + VIX 23.25 above 22 + AI-complex selective-fragile + hawkish-regime continuation + MSFT 4-gate 1/4 MET DEFERRED + no 4-of-5 fit)
+- **Sell candidates**: **NONE** (0 positions)
+- **Hold**: **N/A** (100% cash)
+- **Watchlist carry**: MSFT re-entry attempt #2 Tue 12/15 pending VIX sub-22 + AI structural stabilization; AX RETIRED; NVDA observational-DEFER (governance crisis); ADBE SELL-REVIEW; Meta +5.9% premarket pop is out-of-pipeline + gap-chase blocker
+
+**§14 ClickUp decision**: **DO NOT SEND** (pre-market urgency-only). Routine §7 explicit "Only send if URGENT (e.g., a position is at risk, black swan event, emergency action needed before open)." No urgent criterion met:
+- 0 positions = no position-at-risk
+- VIX 23.25 above 22 but no exposure = cash-sleeve is protective; no human review required
+- ES futures +0.3-0.6% risk-on = no emergency
+- 100% cash mechanical defensive posture unchanged
+- CLAUDE.md "Notification Rules" aligns: "Pre-market: Do NOT send ClickUp notification unless something urgent requires human review."
+- **Weekend-fire-count surfacing (6 off-schedule fires over 12/12-12/13) is NOT pre-market-urgent**; surfaces at Mon EOD ClickUp per Sat MC §12 + Sun MC §12 escalation paths (daily-EOD mandate for MC trading-day sessions + scheduler-config audit flag informational-only, not pre-market-urgent)
+
+**§15 Confidence**:
+- **MAX** on 0-trade (6 compounding blockers; MSFT 4-gate 1/4 MET unchanged = structural DEFER continues)
+- **MAX** on live-state (Alpaca authoritative triple-pull; 216th consecutive zero-drift)
+- **MAX** on Rule G 67th consecutive VACUOUS PASS
+- **MAX** on 0-ClickUp (routine §7 explicit; CLAUDE.md aligned; weekend-fire surfacing is EOD-not-pre-market item)
+- **MAX** on Fri 12/11 SPX authoritative close 7,066.00 (Perplexity multi-source WSJ-cited + Alpaca SPY $705.35 cross-reference within 0.02% noise = MAX lock; replaces intraday-working ~7,097 estimate)
+- **MAX** on VIX 23.25 Fri close + 10Y 4.88% Fri close (Perplexity multi-source authoritative)
+- **MAX** on W31 alpha +3.17pp POSITIVE AUTHORITATIVE A-grade upgrade (replaces A- intraday-working with +0.43pp authoritative margin expansion)
+- **HIGH** on Mon pre-market macro read (Perplexity single-Q bundle; sector ETF Fri closes not retrievable = minor data-gap but not Mon-critical)
+- **HIGH** on MSFT 4-gate 1/4 MET DEFER (stable reading; gate (b) VIX 23.25 binding constraint confirmed)
+- **MEDIUM** on Mon intraday VIX evolution (no fresh pre-market VIX; carry Fri 23.25 close; Mon trading-session may compress or expand)
+
+**§16 Priority stack for Mon 12/14 W32 D1 market-open (~09:30 ET) / midday (~12:00 ET) / EOD (~15:45 ET)**:
+1. **Mon 09:30 ET open behavior**: Thu/Fri-compressed relief-bounce continuation vs rotation-back-to-defensive; watch VIX intraday for sub-22 break probability
+2. **AI-complex structural signal**: NVDA + AVGO intraday; Meta +5.9% premarket pop sustainability vs software weakness (ServiceNow/Cloudflare) resolution
+3. **10Y intraday**: sub-4.85% compression = stealth-dovish bond read (Rule A gate-approach modest) vs 4.95%+ hawkish-carry hardening
+4. **NY Fed 3Y inflation expectations 11:00 ET**: minor release; if hot >3.3% = hawkish-reinforcing / cool <3.3% = dovish-nudge
+5. **ECB + BoJ + BoE week**: global-CB regime synchronization read; dovish-surprise elsewhere could spill into US rate expectations
+6. **Nov PPI Tue 12/15**: next material US macro release; cool = dovish-reinforcing / hot = hawkish-reinforcing + CPI-confirmation
+7. **Rule G pre-flight VACUOUS PASS** expected across market-open + midday + EOD (68th / 69th / 70th)
+8. **Rule A SUSPENDED continuation** absent 10Y close ≤4.70% (19-20bp away = not single-session plausible absent major dovish shock)
+9. **MSFT 4-gate Mon MC re-check for Tue W32 D2 12/15 re-entry window pre-staging** (gate (b) VIX sub-22 is binding; if Mon trading-session compresses VIX below 22 on sustained risk-on, Tue re-entry becomes eligibility candidate)
+10. **Weekend-fire-count (6) Mon EOD ClickUp surfacing** per Sat MC §12 + Sun MC §12 escalation paths (daily EOD trading-day mandate + scheduler-config audit flag as informational-only user-facing observation)
+11. **Rule F W32 Q budget tracking**: Mon pre-market 2 Q consumed (Fri-close reconciliation + macro bundle); W32 ledger 2/15-18 = healthy headroom; expected total 15-17 under standard regime absent MSFT re-entry workflow
+
+**§17 Rule F W32 Q budget**: **2/15-18** (W32 ledger opens Mon pre-market with 2 Qs: Q1 Fri-close reconciliation + Q2 macro+premarket+MSFT-4-gate bundle). Clean upper-range headroom for Mon MC EOD + Tue through Fri session workload + weekly review 2-3 Q. W32 projected baseline ~15-17 Qs if no MSFT re-entry workflow fires; +2-3 Qs headroom if MSFT re-entry Tue requires formal 4-of-5 screen Q + entry-decision Q + post-fill verification Q.
+
+**§18 What worked / didn't / one thing to try differently**:
+- **Worked**: Alpaca `bars SPY` as primary Fri close data source delivered $705.35 immediately (zero latency; reconciles to Perplexity SPX 7,066.00 within 0.02% noise = cross-validation MAX lock); Perplexity Q1 explicit-framed Fri-close triangulation returned authoritative SPX + VIX + 10Y in single Q (3 datapoints, 1 Q = Rule F efficiency); Perplexity Q2 macro+premarket+MSFT-4-gate bundle covered full regime read (futures bias + VIX + 10Y + movers + macro backdrop + AI-complex read + economic calendar + Fed path + commodities) in single Q (9 topics, 1 Q); W31-close op-note methodology executed cleanly ("lead with explicit 2026-12-11 closing level framing + batch with Thu 7,046.57 anchor + sector ETF closes"); W31 alpha +3.17pp POSITIVE AUTHORITATIVE A-grade upgrade from A- intraday-working validates W31 close pre-commit "upgrade path to A if Fri close holds near ~7,097 or weakens" (Fri auth 7,066 was -31pt / -0.44% below intraday-working estimate = squarely in the weakens-further band).
+- **Didn't work**: Sector ETFs XLK/XLF/XLE/XLV/XLY Fri 12/11 closes NOT retrievable via Perplexity (sources did not surface sector-level data); workaround = accept data gap for W32 D1 pre-market (not Mon-critical; carry to W32 weekly review if material to W32 analysis). No specific mega-cap pre-market quotes for MSFT/NVDA/AAPL/AMZN this attempt (Perplexity sources covered Meta/Alphabet/software but not full mega-cap breadth); workaround = Meta +5.9% + Alphabet -1.2% is sufficient for MSFT 4-gate (c) AI-complex structural read (partial/selective ≠ structural).
+- **One thing to try differently**: For Mon MC EOD session, lead with Alpaca `bars SPY,QQQ,XLK` triple-pull (Alpaca bars endpoint rejects comma-separated multi-symbol per `invalid symbol: SPY,QQQ` error observed this session = must call individually or in sequence; test single-symbol loop with timing); pre-commit op-note: Mon MC session should execute MSFT 4-gate re-check with Mon intraday VIX authoritative + 10Y intraday + AI-complex EOD structural read to pre-stage Tue 12/15 re-entry decision cleanly. **Also carry-forward**: When Perplexity SPX-chain explicit-framing is required at Fri-close or Mon-pre-market reconciliation session, build in 2-Q upfront budget allowance (Q1 primary + Q2 retry with sector ETF focus) rather than single-Q attempt — the recurring Perplexity SPY-vs-SPX conflation + sector-ETF-sources-gap limitation justifies pre-commit 2-Q allocation.
+
+**Perplexity Q Spend this session**: **2 Qs** (W32 ledger 2/15-18; healthy headroom)
+**ClickUp Spend this session**: **0 sends** (routine §7 explicit; no urgent criterion met; weekend-fire surfacing is EOD-not-pre-market)
+**Orders Placed this session**: **0** (6 compounding blockers; MSFT 4-gate 1/4 MET DEFERRED through Mon 12/14 W32 D1)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzYLSAe8F5ppJSGycW1
+
+---
