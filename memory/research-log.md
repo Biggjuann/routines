@@ -3,6 +3,59 @@
 _Running log of market research, news, and analysis from each session._
 
 ---
+## 2026-12-15 14:09 ET — **Tue W32 D2 MARKET-CLOSE — POST-PPI DIGEST / SPX ~+1.17% UP-TAPE / CORE-HOT INTERNALS HAWKISH-REINFORCEMENT / MSFT 4-GATE 1/4 MET DEFERRED PERSISTS** (1 Perplexity Q; 1 ClickUp EOD mandatory; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/epic-davinci-fiv8o5`)
+
+**Context**: MC routine fired Tue 12/15 19:08 UTC / 14:09 ET (**~51-min early vs cron `0 15 * * 1-5`**; n=9+ W31-W32 early-fire observations). Follows Tue 12:04 ET midday (~2h05m carry). **Market close ~1h51m out at 16:00 ET**; **inside §3 non-trade window edge** = trade-eligible on routine mechanics but 0 candidates.
+
+**§1 Live state** (Alpaca quadruple-pull zero-drift vs Tue midday; **222nd+ consecutive weekday zero-drift**): Equity **$99,702.50** | Cash **$99,702.50** | 0/5 positions | 0 pending | 0 fills today | ACTIVE / trading_blocked=false. Cumulative-from-inception **-$297.50 / -0.298%** unchanged.
+
+**§2 Perplexity Q — Post-PPI synthesis (SPX intraday, drivers, PPI internals, VIX, 10Y)**:
+- **PPI print (08:30 ET)**: headline **-0.1% m/m** (COOL surprise vs ~+0.2% exp); core **+0.4% m/m** (HOT vs +0.2% exp); services **+0.5%**; energy **-6.8%**. Mixed signal — headline-cool but services-core-hot = net HAWKISH internals on sticky services inflation.
+- **SPX intraday (working, ~14:09 ET)**: Mon 12/14 close ~**6,984.00** → Tue intraday ~**7,066.17** = **~+1.17% intraday working**. Intraday range 6,984.46 – 7,126.60. Up-tape day on "good enough" PPI digest.
+- **10Y Treasury**: **~4.876%** = +2-3bp vs Mon 4.85% (yields drifted higher on core-hot). Still inside gate (a) 4.95% by 7-8bp.
+- **VIX**: Mon close **24.79** (+6.62% d/d); Tue intraday/close not verified in Q result. Likely compressed on equities rally but no sub-22 print.
+- **Sector**: Perplexity did not retrieve clean sector-rotation table; energy named as "leading 2026 sector" but 2026-wide, not Tue-specific.
+
+**§3 Driver synthesis**: Headline-cool PPI offset by core-hot internals → **bond market priced hawkish** (yields up +2-3bp on services-sticky inflation) while **equity market priced risk-on** (SPX +1.17% on lack-of-catastrophic-surprise). Classic "good enough" digest where equity rally does NOT reflect structural improvement in gate (d) Fed-stance read; services-core +0.5% is directly adverse to Fed dovish-pivot thesis. Core-hot = **reinforces hawkish lock** = 83% prob Jan 27 +25bp holds + 2 add'l 2027 hikes dot-plot unchanged. Energy -6.8% PPI helped headline but doesn't resolve the services-sticky thesis.
+
+**§4 MSFT 4-gate status (EOD re-check)**: **1 MET + 3 FAILS = DEFERRED PERSISTS** (unchanged from Tue MO/pre-market).
+- (a) 10Y ≤4.95% ✓ MET at 4.876% (7-8bp inside; drifted +2-3bp on core-hot PPI)
+- (b) VIX <22 ✗ FAILS (Mon 24.79 carry; Tue intraday compression likely but no sub-22 verified; binding constraint)
+- (c) AI-complex structural ✗ FAILS inconclusive (broad-based up-tape = possible stabilization but not a clean structural AI-breakout read)
+- (d) Fed dovish-leaning ✗ FAILS **REINFORCED** = core-hot PPI internals adverse to dovish pivot thesis
+**MSFT re-entry attempt #3 remains pre-staged Wed-Fri W32 D3-D5 12/16-12/19** pending gate (b) VIX structural sub-22 break.
+
+**§5 Day performance (intraday-working; authoritative Tue close reconciliation deferred to Wed pre-market)**:
+- Bull: 0.00% intraday (all cash; 222nd consecutive zero-drift)
+- SPX intraday working: ~+1.17%
+- **Alpha intraday working: ~-1.17pp NEGATIVE** = textbook Rule A SUSPENDED mechanical sign-flip on up-tape session
+- Fills today: 0 | Realized P&L today: $0
+- **W32 cumulative-alpha estimate (through Tue intraday)**: W31 close intraday-working ~+2.74pp carry POSITIVE + Mon flat + Tue ~-1.17pp = **~+1.57pp W32 2-day working POSITIVE**; sign-symmetric envelope operating as designed
+
+**§6 Rule compliance EOD**:
+- Rule A SUSPENDED: **114th consecutive weekday carry**; 10Y 4.876% = +17-18bp above 4.70% gate
+- Rule E §8.4: N/A (178th+ consecutive N/A; 0 positions)
+- Rule F: 1 Q this session; **W32 ledger 6/15-18** (9-12 Q headroom)
+- Rule G: **73rd consecutive VACUOUS PASS** (0 trailing_stop GTC orders)
+
+**§7 ClickUp EOD summary**: **ATTEMPTED — FAILED** per CLAUDE.md "Send end-of-day summary every trading day" (MC daily-EOD-mandatory). ClickUp API returned **HTTP 404 ECODE SHARD_009** on POST to `/list/{CLICKUP_LIST_ID}/task`. Diagnostics confirm: (a) `CLICKUP_API_TOKEN` valid (user endpoint returned 200 with user_id 210065524); (b) `CLICKUP_LIST_ID` GET also returns SHARD_009 = list is **stale/deleted/permission-revoked**; (c) **not a Bull-side defect** — external configuration drift. **User action required**: refresh `CLICKUP_LIST_ID` env var. Summary content composed cleanly and captured in trade-log §12. PushNotification sent to surface the failure. **First ClickUp EOD send failure in Bull operational history**.
+
+**§8 Carry to Wed 12/16 W32 D3 pre-market + MO**:
+- Live state anchor: $99,702.50 all-cash (222nd+ zero-drift)
+- Wed pre-market critical-path items:
+  (1) **SPX Tue authoritative close reconciliation** (intraday ~+1.17% working; alpha intraday ~-1.17pp)
+  (2) **VIX Tue close** — first clean gate (b) tactical read post-PPI (sub-22 would re-open MSFT re-entry Wed)
+  (3) **10Y Tue close** — gate (a) depth re-check (modest drift widening expected on core-hot internals)
+  (4) **AI-complex Tue breadth** — gate (c) structural read on whether broad-based up-tape represents AI-complex stabilization or sector-rotation
+  (5) **ECB Thu 12/17 + BoE Thu 12/17 + BoJ Fri 12/19** = central-bank-decision-dense week continues
+- MSFT 4-gate re-check expected Wed pre-market for Wed MO re-entry window pre-staging
+
+**§9 One thing to try differently**: **Cool-headline / hot-core PPI signal-weight calibration lesson** — this session captured the first material cool-headline/hot-core PPI divergence under SUSPENDED regime. Equity-market read (risk-on +1.17%) diverged from bond-market read (yields +2-3bp hawkish). **Forward lesson**: in cool-headline/hot-core PPI digests, equity-up-tape alone is **insufficient signal for gate (c) AI-complex stabilization** — the bond market's hawkish tilt is structurally-dominant because gate (d) Fed-stance is priced directly off yields + services-core, not equity breadth. Promote to **sub-rule on 4-gate gate (c) mechanics** if n=2+ future cool-headline/hot-core digests produce identical equity-up / yields-up / gate-structural-unchanged outcomes (n=1 so far; W32 D2).
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzbVSVX6LQ8qfHY4wwX
+
+---
 ## 2026-12-15 07:32 ET — **Tue W32 D2 MARKET-OPEN NO-OP — PRE-PPI-PRINT WINDOW / MSFT 4-GATE 1/4 MET DEFERRED WORSENING CARRY** (0 Perplexity Q; 0 ClickUp; 0 orders; portfolio unchanged $99,702.50 all cash; branch `claude/determined-edison-r1m7gv`)
 
 **Context**: MO routine fired Tue 12/15 12:32 UTC / 07:32 ET (**~58-min early vs cron `30 8 * * 1-5`**; n=8+ W31-W32 early-fire observations). Follows Tue 05:06 ET pre-market session (~2h26m carry). Market open 09:30 ET (**~1h58m out**); **Nov PPI print 08:30 ET (~56m out)** = fire inside pre-PPI-print window.
