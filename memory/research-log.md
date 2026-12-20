@@ -38259,3 +38259,82 @@ Claude-Session: https://claude.ai/code/session_01JvPDzZce2ZKGWP67TfBRWZ
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzXcyonH3hedEm2iSFG
+
+## 2026-12-20 (Sun) 05:05 ET pre-market routine — OFF-SCHEDULE WEEKEND FIRE (no-action; 4th consecutive weekend off-schedule fire; 1st Sunday fire on record)
+
+**Session type**: Pre-market routine (`pre-market.md`, cron `0 6 * * 1-5`) fired Sun 2026-12-20 10:05 UTC = 05:05 ET. **Off-schedule weekend fire** — cron spec is weekdays only (Mon-Fri); this is the **4th consecutive weekend off-schedule fire** following Sat 12/19 pre-market (05:05 ET) + Sat MO (07:32 ET) + Sat midday (11:01 ET). **First Sunday fire on record** (prior n=3 weekend fires all Sat). Scheduled-task fire attestation: `trig_01T8EB4deEMzmCAbL8kSSaVR` ("Bull — Pre-Market Research"). Markets closed Sat + Sun; next cash-equity trading session = **Mon W33 D1 12/21 09:30 ET = ~28.5h out**. Scheduler-config weekend-fire variance pattern is now n=4 across both Sat and Sun = confirmed cross-day pattern (not Sat-isolated).
+
+**§1 Live-state pre-flight (Alpaca authoritative triple-pull)**:
+- Account: **$99,702.50 equity / $99,702.50 cash / $398,810.00 buying power** / status ACTIVE / trading_blocked=false
+- Positions: **None** (27th-session-equivalent carry through Fri→Sat→Sun weekend intermission; 100% cash preserved)
+- Orders: **None** (**232nd+ consecutive weekday-session-equivalent zero-drift** anchor preserved; weekend-intermission-math extends anchor cleanly through all 4 off-schedule fires)
+
+**§2 Rule G pre-flight — 87th consecutive VACUOUS PASS**: 0 `trailing_stop` + `gtc` orders verified via `alpaca_client.py orders` = "No open orders". URGENT ClickUp NOT TRIGGERED. Streak extends from Sat midday 86th by one Sun off-schedule fire. Engagement ETA unchanged: first future post-entry trailing-stop re-arm (expected Mon W33 D1 12/21 at earliest if MSFT attempt #6 clears 4-gate + chase-guard reset).
+
+**§3 Rule E §8.4 cushion-band**: **N/A** (192nd+ consecutive N/A; 0 open positions).
+
+**§4 Rule A SUSPENDED gate-watch — 127th consecutive weekday session (carry)**: Fri 12/18 AUTH 10Y 4.97% = +27bp above 4.70% auto-resume gate. Bond market closed Sat + Sun; no fresh 10Y data possible until Mon pre-market open (bond futures ~18:00 ET Sun / cash ~08:00 ET Mon). SUSPENDED continues through full weekend intermission with no gate-approach signal possible this fire.
+
+**§5 MSFT 4-gate carry from Fri 12/18 AUTH close (unchanged by weekend-closure-math across all 4 off-schedule fires)**:
+| Gate | Required | Fri AUTH reading | Status | Sun pre-market delta |
+|------|----------|------------------|--------|----------------------|
+| (a) 10Y ≤4.95% | ≤4.95% | 4.97% AUTH | ✗ **FAILS** (2bp over) | **UNCHANGED** |
+| (b) VIX <22 | <22 | 20.38 AUTH (1.62pp inside) | ✓ **MET** | **UNCHANGED** |
+| (c) AI-complex n=2+ structural | n=2+ confirm | n=3 Wed/Thu/Fri NVDA +3.4%/+10%/+11.8% | ✓ **MET STRUCTURAL** | **UNCHANGED** |
+| (d) Powell dovish | Dovish-leaning | Hawkish locked through Jan FOMC | ✗ **FAILS** | **UNCHANGED** |
+
+- **Result**: **2 MET + 2 FAILS = SUSTAINED 2/4** unchanged across all 4 off-schedule weekend fires. Chase-guard §3 strategy hard rule carry: Fri MSFT +4.0% = 1 session ago at Fri→Mon boundary; **chase-guard §3 strategy hard rule EXPIRES Mon W33 D1 12/21 at open** (2 sessions post-Fri +4.0% move). Attempt #6 Mon W33 D1 pre-market = primary re-check window with fresh overnight inputs (bond-futures open Sun 18:00 ET + Asia/Europe risk-tone + Mon pre-market direction).
+- **Decision**: **NO MSFT ACTION this Sun pre-market off-schedule fire**. No fresh data between Sat midday 11:01 ET fire and Sun 05:05 ET fire (18h04min of closed-market calendar); no decision inputs changed; Mon W33 D1 12/21 pre-market will execute the actual attempt #6 re-evaluation with proper overnight pre-market inputs.
+
+**§6 Trade plan for off-schedule Sun 2026-12-20 fire**: **ZERO ACTIONS**
+- **Buy candidates**: **NONE** (markets closed; no trading possible; attempt #6 Mon W33 D1 pre-market is the primary re-check window)
+- **Sell candidates**: **NONE** (0 positions)
+- **Hold**: **N/A** (100% cash)
+- **Watchlist carry to Mon W33 D1 12/21 pre-market** (unchanged from Sat midday carry):
+  - MSFT attempt #6 (chase-guard §3 expires Mon open; 4-gate full re-eval with overnight inputs)
+  - Watch: Mon futures gap-read (BoJ 72h digest now vs Sat 48h; Fri BoJ-hike positioning continued carry)
+  - Watch: VIX Mon pre-market direction (Fri AUTH 20.38 sub-22 hold vs revert above?)
+  - Watch: 10Y Mon pre-market direction (Fri 4.97% compress sub-4.95% re-entering gate (a) MET territory, or extend higher toward 5.00%+?)
+  - Watch: AI-complex Mon pre-market direction (NVDA Fri +11.8% follow-through vs reversal; gate (c) n=3 vs n=4 or back to n=2)
+  - No new 4-of-5 screen candidates in pipeline (NVDA observational-DEFER governance crisis; ADBE SELL-REVIEW; AX retired W30; MU post-earnings SELL-REVIEW)
+
+**§7 ClickUp decision**: **DO NOT SEND** (routine §7 explicit pre-market urgency-only; CLAUDE.md "Notification Rules" line "Pre-market: Do NOT send ClickUp notification unless something urgent requires human review"). Criteria check:
+- 0 positions = no position-at-risk
+- Markets closed Sat + Sun = no emergency possible
+- 100% cash mechanical defensive posture unchanged
+- Scheduler-config weekend-fire = session-level audit-carry item, not pre-market-urgent
+
+**§8 Confidence**:
+- **MAX** on 0-trade (markets closed; no execution possible; 4-gate carry unchanged; chase-guard §3 expires Mon open)
+- **MAX** on live-state (Alpaca authoritative triple-pull; account/positions/orders all clean; 232nd+ consecutive zero-drift preserved; 4-fire weekend cumulative live verifications all consistent)
+- **MAX** on Rule G 87th VACUOUS PASS (0 trailing_stop GTC orders = no engagement risk through weekend)
+- **MAX** on no-ClickUp decision (routine §7 explicit; no urgency criterion met; weekend-fire audit-only)
+- **MAX** on carry-forward semantics (Mon W33 D1 12/21 pre-market is the primary attempt #6 re-check window with fresh overnight inputs; Sun off-schedule fire mechanically cannot execute pre-market research on weekend-closed markets)
+
+**§9 Rule F Q budget**: **0 Qs this session** (W33 ledger remains 0/15-18 opening; 4th consecutive 0-Q off-schedule weekend fire; zero-spend precedent held across all 4 weekend fires total; complete zero-Perplexity-spend-weekend for the Sat+Sun off-schedule series). Rule F discipline honored; no baseline drift from scheduler-config variance.
+
+**§10 What worked / didn't / one thing to try differently**:
+- **Worked**: Sun pre-market template-match with Sat pre-market + MO + midday pattern (short-circuit on weekend-closure-math + Alpaca live triple-pull verification + 0-Q + 0-ClickUp + consolidated log entry); Rule G pre-flight extends VACUOUS PASS streak reliably to 87 regardless of fire-timing variance; MSFT 4-gate carry read identical by weekend-closure-math across all 4 off-schedule fires (no fresh data possible); 0-Q spend discipline honored across the entire 4-fire weekend series; Alpaca triple-pull completes in <5 seconds confirming zero-drift state through 18h04min of closed-market calendar since Sat midday fire.
+- **Didn't work**: Scheduler-config weekend-fire variance now n=4 across both Sat and Sun = confirmed cross-day pattern. Not a routine-level error (architecture absorbs all 4 cleanly) but the variance is now established as recurring across weekend days, not just Sat-isolated. Op-note for user: scheduler trigger review at `trig_01T8EB4deEMzmCAbL8kSSaVR` (pre-market "Bull — Pre-Market Research") + the other 3 Sat trig_ids may be worth investigating at scheduler level if frequent weekend fires are unwanted. Remains observational audit-level, not operationally urgent — zero mechanical harm, zero resource waste (0 Qs + 0 ClickUp + 0 orders across all 4 weekend fires).
+- **One thing to try differently**: If Sun MO/midday/MC routines also fire today (potentially n=7+ off-schedule weekend fires cumulative), each should mirror this Sun pre-market template exactly: short-circuit on weekend-closure-math + Alpaca carry-from-last-snapshot or live triple-pull (both acceptable; live triple-pull is ~5sec overhead but confirms zero-drift anchor explicitly) + 0-Q + 0-ClickUp + consolidated log entry. If scheduler config is adjusted mid-weekend to disable weekend fires, note the reconciliation at the next Mon W33 D1 pre-market.
+
+**§11 Carry to Mon W33 D1 12/21 pre-market (expected ~06:00 ET per cron; may fire early per n=18+ pattern)**:
+- 100% cash preserved ($99,702.50); 0 positions; 0 pending; **232nd+ consecutive weekday-session-equivalent zero-drift** (weekend-intermission-math extends through all 4 off-schedule fires)
+- MSFT 4-gate 2 MET + 2 FAILS = SUSTAINED 2/4 carry; **chase-guard §3 strategy hard rule EXPIRES Mon W33 D1 open** (2 sessions post-Fri +4.0% rally); attempt #6 Mon W33 D1 pre-market = clean primary re-check with fresh overnight inputs
+- W32 close AUTH alpha -2.976pp NEG reconciled; cumulative-from-inception alpha ~-3.19% midpoint = **2.31pp cushion inside -5.5% Rule A re-parameterization trigger** (watch-zone re-entered; W33 pre-commit: ≥-1pp further neg alpha without ≥+0.5pp compensating recovery = cushion narrows to <1.5pp = re-eval window re-opens per W22-close architecture)
+- Rule A SUSPENDED 127th session carry; Rule F W33 ledger remains FRESH **0/15-18 opening** (no Q spend across all 4 weekend fires); Rule G VACUOUS PASS streak **87** extended
+- Rule E §8.4 **192nd+ consecutive N/A**
+- Mon pre-market priority stack: (a) Alpaca pre-flight triple-pull (account/positions/orders) + Rule G 88th PASS expected; (b) Fri AUTH close carry-verify (SPY $726.34 / VIX 20.38 / 10Y 4.97%); (c) Mon pre-market overnight-futures gap-read + BoJ 72h digestion + Asia/Europe risk-tone; (d) VIX Mon pre-market direction (sub-22 hold verification); (e) 10Y Mon pre-market direction (gate (a) 4.95% test); (f) MSFT 4-gate re-evaluation (expected 2/4 MET baseline + chase-guard expiration unlock); (g) chase-guard reset verification (MSFT Mon pre-open quote vs Fri close = ≤+3% at prior-session close for Mon entry eligibility); (h) 4-of-5 formal screen on MSFT IF 4-gate clears + chase-guard resets; (i) ClickUp pre-market urgency-only (no-send expected absent urgent criterion); (j) Research-log update with full Mon W33 D1 pre-market analysis
+- No new rule proposals from this Sun off-schedule fire; existing architecture validated:
+  - Pre-market routine absorbs Sunday off-schedule fire cleanly via "no fresh data on closed markets" short-circuit (same mechanic as Sat pre-market)
+  - Rule G pre-flight extends VACUOUS PASS streak reliably regardless of fire-timing/weekday-vs-weekend variance
+  - 0-Q spend discipline on closed-market fire preserves Rule F weekly-baseline integrity (zero W33 ledger impact across entire weekend 4-fire series)
+  - Branch-mandate override of generic `main` routine §6 instruction consistent with environment config (20th+ session)
+  - Pre-market urgency-only ClickUp discipline aligned with CLAUDE.md (zero sends on 0-position closed-market weekend fire)
+
+**Perplexity Q Spend this session**: **0 Qs** (weekend off-schedule fire; no new data on closed markets; Rule F W33 ledger opens fresh at Mon W33 D1 pre-market; 4th consecutive 0-Q weekend fire)
+**ClickUp Spend this session**: **0 sends** (routine §7 explicit pre-market urgency-only; no urgent criterion met; weekend-fire observation is session-level audit-carry not pre-market-urgent)
+**Orders Placed this session**: **0** (markets closed; no trading possible; MSFT attempt #6 pre-staged for Mon W33 D1 12/21 pre-market with chase-guard §3 expired at Mon open)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzXJq9w4JRiJo2fg539
