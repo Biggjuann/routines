@@ -38368,3 +38368,113 @@ Claude-Session: https://claude.ai/code/session_01JvPDzXJq9w4JRiJo2fg539
 **What to watch Mon 12/21 (W33 D1 pre-market)**: (a) **MSFT 4-gate re-entry attempt #6** — Fri AUTH checkpoint ended with 2/4 MET sustained (gates (b)+(c); gate (a) 10Y 2-3bp over 4.95% cap; gate (d) hawkish locked); chase-guard §3 strategy hard rule remains binding on #6 pre-market screen (MSFT Fri AUTH +4.0% still inside 7-day post-chase-guard observation window); pre-market 10Y + VIX direction + overnight AI-complex futures are three dimensions to read before #6 decision. (b) **W33 trailing-7-week cumulative alpha carry-forward +0.60pp POS** from W26-W32 window; if W33 posts ≥-1pp additional negative alpha without ≥+0.5pp compensating recovery, cumulative-from-inception alpha cushion narrows to <1.5pp inside -5.5% Rule A re-parameterization trigger = re-evaluation window re-opens per W22-close architecture (watch-zone re-entered at W32 close 2.31pp inside; pre-commit re-raised). (c) **Rule F W33 target 15-16/15-18 baseline reset** after W32 FINAL 14 = decisive step-down from W27-W28-W31 over-ceiling+ streak; if W33 trends 12-16 range, W33 close validates no formal re-parameterization proposal needed. (d) **Rule A 10Y auto-resume gate 4.70%** — Fri AUTH 4.97% +27bp away; structurally distant absent Dec 30 Fed minutes dovish surprise or Jan FOMC dovish pivot; weekly compression -1bp W-o-W is cosmetic noise within designed envelope. (e) **Dec 30 Fed minutes T-10 calendar days** = primary near-term macro-regime catalyst for 10Y direction + VIX + MSFT 4-gate (b)+(d) evolution; begin pre-staging monitoring signals Fri W33 D5 12/25 (Christmas market closure) → Mon W34 D1 12/28 T-2 pre-market.
 
 **Carry-forward items**: MSFT 4-gate #6 Mon 12/21 pre-market; W33 Rule F target 15-16 baseline; cumulative-alpha cushion watch at 2.31pp inside -5.5% trigger; Dec 30 Fed minutes T-10 primary regime catalyst.
+
+
+## 2026-12-21 Mon 10:05 UTC = 05:05 ET — W33 D1 Pre-Market Routine (scheduled early fire; MSFT attempt #6 DEFER)
+
+**Session type**: Pre-market routine (`pre-market.md`, cron `0 6 * * 1-5`) fired Mon 12/21 10:05 UTC = 05:05 ET = **55-min scheduler-early fire** (n=19+ early-fire pattern across W31-W32-W33 continues; cosmetic timing variance; no routine-level fix). trigger_id `trig_01T8EB4deEMzmCAbL8kSSaVR` ("Bull — Pre-Market Research"). **First Mon weekday fire after n=7 weekend off-schedule fires** (Sat+Sun 12/19-20) — architecture absorbed weekend fires cleanly with zero mechanical drift; W33 opens with fresh ledger per codified zero-weekend-spend discipline.
+
+**§1 Memory loaded (CLAUDE.md read-first)**: `strategy.md` W32 header + Rules A-G + REGIME-STATUS SUSPENDED carry; `portfolio.md` $99,702.50 all-cash / 0 positions / 0 pending / -0.298% cumulative / 232nd+ zero-drift anchor; `research-log.md` tail (W32 close + Sat+Sun weekend fires); `trade-log.md` tail (Sun MC 14:09 ET off-schedule fire); `weekly-review.md` W32 close D-grade -2.976pp AUTH + W33 pre-commits.
+
+**§2 Alpaca authoritative triple-pull (pre-flight)**:
+- Account: **$99,702.50 equity / $99,702.50 cash / $398,810.00 buying power** / status ACTIVE / trading_blocked=false
+- Positions: **No open positions** (27th consecutive all-cash weekday session since W28 D5 MSFT exit = **first W33 D1 cash-session carry**)
+- Orders: **No open orders** (**233rd+ consecutive weekday zero-drift** reading; weekend-intermission-math extended cleanly through all 7 weekend off-schedule fires)
+
+**§3 Rule G pre-flight — 88th consecutive VACUOUS PASS**: 0 `trailing_stop` + `gtc` orders verified via `alpaca_client.py orders`. URGENT ClickUp NOT TRIGGERED. Streak extends from Sun MC 87th by one Mon pre-market fire = first weekday extension since W32 close. Engagement ETA: first future post-entry trailing-stop re-arm (contingent on MSFT attempt #6+ clearing full gate stack; today DEFER confirmed below).
+
+**§4 Rule E §8.4 cushion-band**: **N/A** (193rd+ consecutive N/A; 0 open positions).
+
+**§5 Rule A SUSPENDED gate-watch — 128th consecutive weekday session**: Mon pre-market 10Y **4.98%** = +28bp above 4.70% auto-resume gate (vs Fri 12/18 AUTH 4.97% = **+1bp HIGHER**; direction is AWAY from gate, not toward). SUSPENDED continues; next material compression catalyst = Dec 30 Fed minutes (T-9 calendar days) then Jan FOMC 1/26-27 (T-36 calendar days); absent dovish shock, auto-resume gate remains structurally distant.
+
+**§6 Perplexity pre-market briefing (Q1 bundle via `scripts/perplexity_research.py --topic premarket`)**:
+- **Futures**: SPX futures **+0.2% to +0.3%**; NDX +0.2% = modestly risk-on tone after Fri +1.01% up-day close
+- **VIX**: **17.39** reading (down ~14.7% vs prior close; from Fri AUTH 20.38 = **-2.99pp compression** = **gate (b) MET with wider margin; first sub-18 reading since W31 pre-FOMC era**)
+- **Top movers**: No reliable same-morning ranked gainers/losers table available (data gap acknowledged; no pre-market trading planned regardless)
+- **Economic releases today**: Chicago Fed National Activity Index 07:30 ET (minor signal); SOFR + overnight bank funding; Risk-On/Risk-Off Index 09:00 ET; Moody's corporate bond yield averages 10:15 ET = **light calendar day** with no top-tier catalysts pre-FOMC-minutes (Dec 30 T-9)
+- **Overnight global**: Asian/European equities higher on Fri+BoJ digestion; oil lower; AI-sector regulation + data-center financing risk watch continue; 2027 Fed path focus
+
+**§7 Perplexity macro briefing (Q2 via `scripts/perplexity_research.py --topic macro`)**:
+- **Fed stance**: +25bp Dec 9 to **4.00-4.25%**; **Jan 1/26-27 FOMC 84-85% odds another 25bp hike** = hawkish-locked path continues; **gate (d) FAIL confirmed**
+- **Inflation**: Nov CPI 3.7% y/y (unchanged); core CPI **2.9% y/y (accelerating from 2.6%)**; latest Oct PCE 3.8% / core 3.3% = **sticky-inflation backdrop**
+- **10Y Treasury**: **4.98% (approaching 5%)** reflecting restrictive-path pricing + sticky inflation; 2s10s curve ~10bp = narrow but not inverted
+- **USD**: DXY ~106.4 near 21-month high; strong-dollar + rate-differential backdrop
+- **Macro regime read**: **stagflationary-leaning** (slow growth + sticky inflation + restrictive policy + yields pressing 5%) = materially-restrictive-but-not-recessionary backdrop; **unsupportive of long-duration tech / small caps / rate-sensitives**; favors defensives/financials
+
+**§8 MSFT 4-gate re-entry attempt #6 evaluation (Mon W33 D1 12/21 pre-market, primary re-check window per W32 close pre-stage)**:
+
+| Gate | Required | Mon pre-market reading | Status | Δ vs Fri 12/18 AUTH |
+|------|----------|------------------------|--------|---------------------|
+| (a) 10Y ≤4.95% | ≤4.95% | **4.98%** | ✗ **FAILS** (3bp over) | **WORSENED +1bp** (Fri 4.97%) |
+| (b) VIX <22 | <22 | **17.39** (-14.7%) | ✓ **MET STRONGLY** (4.61pp inside) | **IMPROVED -2.99pp** (Fri 20.38) |
+| (c) AI-complex n≥3 structural | n=3+ confirm | Fri +11.8% NVDA follow-through pending Mon open; carry n=3 confirm from Wed+Thu+Fri | ✓ **MET STRUCTURAL CARRY** | UNCHANGED (pending Mon follow-through) |
+| (d) Powell dovish-tilt | Dovish-leaning | Jan FOMC 84-85% hike odds = hawkish-locked | ✗ **FAILS** | UNCHANGED (hawkish-locked) |
+
+- **Result**: **2 MET + 2 FAILS = SUSTAINED 2/4** (same structural read as Fri + Sat/Sun weekend carries). **Gate (b) materially strengthened** on VIX collapse to 17.39 (first sub-18 since pre-FOMC era); **gate (a) materially weakened** (+1bp direction away from cap) despite relief-rally risk-on tape = yield-market signaling continued hawkish-path pricing independent of equity-vol compression; gates (c)+(d) carry unchanged.
+- **Chase-guard §3 strategy hard rule check**: Strategy §3 explicit "**Never chase a stock that has already moved >3% on the day before entry**". For a Mon W33 D1 12/21 entry, "the day before" = **Fri 12/18**. Fri MSFT close **+4.0%** = **>3% = chase-guard BINDING** for Mon entry. **Attempt #6 BLOCKED on chase-guard alone**, independent of 4-gate status.
+- **Decision**: **DEFER attempt #6**. Three compounding blockers: (1) **chase-guard §3 BINDING** (Fri +4.0% prior-session move); (2) **gate (a) FAIL + direction-wrong** (+1bp away from 4.95% cap); (3) **gate (d) FAIL + Jan FOMC 84-85% hike-odds reaffirms hawkish-lock through at least T-36 calendar days**. Attempt #7 pre-staged **Tue W33 D2 12/22 pre-market** with chase-guard eligibility conditional on Mon MSFT close ≤+3% vs Mon open (chase-guard-reset requirement for Tue entry).
+
+**§9 Candidate pipeline (routine §3)**:
+- **MSFT**: DEFER attempt #6 per §8 above; attempt #7 Tue pre-market conditional on chase-guard reset
+- **Rule A mega-cap-ex-semi 3-of-5 light screen**: **SUSPENDED 128th session** per REGIME-STATUS marker; no formal PASS evaluation this session; 0-of-N rolling PASS rate extended
+- **NVDA**: observational-DEFER continues (active governance crisis + board investigations + congressional testimony scrutiny; strategy §5.4-5.5 sell-review catalysts operative); Fri +11.8% speculative-rebound did NOT clear BUY-review signals (no fundamental-thesis reinstatement); DEFER-list cash-retention empirically-validated at W32 close
+- **ADBE**: SELL-REVIEW (FY2027 revenue guide below consensus); not BUY
+- **AX**: RETIRED W30 (Rule C post-earnings T+3 window expired); no fresh surfacing signal
+- **MU (Micron)**: SELL-REVIEW post-earnings (prior routine carry)
+- **No fresh 4-of-5 screen candidates surfaced**; macro backdrop (stagflationary + sticky core + yields pressing 5% + USD 106.4) argues AGAINST new long-duration tech / small-cap / rate-sensitive entries
+
+**§10 Trade Plan — Mon W33 D1 12/21 09:30 ET market-open session**:
+- **Buy candidates**: **NONE** (MSFT attempt #6 DEFERRED on chase-guard + gate (a)/(d) FAILS; no other 4-of-5 PASS candidates in pipeline; macro backdrop stagflationary unsupportive of new entries)
+- **Sell candidates**: **NONE** (0 positions = vacuous)
+- **Stop placement**: **N/A** (no fills expected)
+- **Hold**: **N/A** (100% cash preserved)
+- **Watchlist carry to Mon market-open + midday + MC + Tue pre-market**:
+  - MSFT attempt #7 Tue W33 D2 12/22 pre-market (chase-guard reset verification + full 4-gate re-eval)
+  - 10Y direction watch (Mon 4.98% → direction toward 5.00% breach or compression toward 4.95% cap?)
+  - VIX hold-sub-18 vs revert above 20 (gate (b) margin monitoring)
+  - AI-complex Mon session: NVDA Fri +11.8% follow-through vs reversal (gate (c) n=3 extends to n=4 or compresses back to n=2)
+  - Dec 30 Fed minutes T-9 calendar-days monitoring signals (pre-stage Mon W34 D1 12/28 T-2 pre-market)
+
+**§11 ClickUp decision**: **DO NOT SEND** (routine §7 explicit pre-market urgency-only; CLAUDE.md "Pre-market: Do NOT send ClickUp notification unless something urgent requires human review"). Criteria check:
+- 0 positions = no position-at-risk
+- Markets open normally; no black-swan event
+- 100% cash preserved; no emergency action required
+- MSFT DEFER is standard mechanical outcome, not urgent human-review item
+- Scheduled-task PushNotification: SUPPRESSED per "when the run comes up empty — nothing changed, everything healthy, same as yesterday — the kindest thing is silence" (routine executed correctly; standard no-buy outcome; nothing worth phone-alerting user over)
+
+**§12 Confidence**:
+- **MAX** on 0-trade decision (3 compounding blockers: chase-guard BINDING + gate (a) FAIL direction-wrong + gate (d) FAIL hawkish-locked)
+- **MAX** on MSFT attempt #6 DEFER (chase-guard §3 is non-negotiable hard rule; strategy.md explicit; no discretionary override available)
+- **MAX** on live-state (Alpaca triple-pull confirms zero-drift 233rd+ anchor; Rule G 88th VACUOUS PASS)
+- **MAX** on no-ClickUp (routine §7 explicit; CLAUDE.md aligned; no urgent criterion met)
+- **HIGH** on chase-guard interpretation (strategy §3 "day before entry" → Fri = day before Mon = +4.0% >3% = binding; interpretation consistent with W32 Thu+Fri DEFER precedent)
+- **HIGH** on attempt #7 Tue pre-staging (chase-guard eligibility conditional on Mon close ≤+3%; gate stack re-evaluation fresh overnight inputs Tue)
+
+**§13 Rule F Q budget**: **2 Qs this session** (Q1 pre-market briefing + Q2 macro briefing). **W33 ledger opens at 2/15-18** = healthy start; **NO Q3 stock-specific spend** (decision clear from Q1+Q2 + 4-gate carry + chase-guard hard rule; Rule F discipline honored; MSFT DEFER requires no fresh triangulation). W33 target 12-16 range per W32 close pre-commit carries forward.
+
+**§14 What worked / didn't / one thing to try differently**:
+- **Worked**: (a) Standard 2-Q pre-market bundle (`--topic premarket` + `--topic macro`) delivered full decision-relevant signal in 2 Qs = Rule F efficient opening; (b) chase-guard §3 hard rule interpretation applied consistently (Fri +4.0% prior-session = chase-guard binding for Mon entry = independent of 4-gate status); (c) MSFT 4-gate matrix captured direction-of-change correctly (gate (b) materially strengthened on VIX 17.39 collapse; gate (a) materially weakened on 10Y 4.98% +1bp; gates (c)+(d) unchanged); (d) Alpaca triple-pull <5sec confirms clean zero-drift carry through 7 weekend off-schedule fires = Rule G 88th PASS extended cleanly; (e) Perplexity Q1 pre-market bundle delivered VIX + futures + econ calendar + global tone in single-pass retrieval = no retry needed; (f) stagflationary macro read-through reinforces defensive-cash posture regardless of VIX compression signal.
+- **Didn't work**: (a) VIX 17.39 reading is "latest available" not "verified live morning quote" per Perplexity source caveat = data-freshness ambiguity; however, directional signal (sub-18 vs Fri 20.38) is unambiguous and gate (b) MET with materially wider margin regardless of ±0.5pp precision noise; (b) pre-market top-movers table not available in Perplexity bundle = minor data gap, zero impact on decision since no top-mover-based entries planned; (c) n=19+ consecutive scheduler-early fires extend across W33 D1 (55-min early this fire) = cosmetic timing variance; no mechanical fix at routine level required.
+- **One thing to try differently**: For **Mon market-open session (~07:33 ET expected per n=18+ early-fire pattern)**, priority stack: (a) vacuous §3 pre-trade checklist on 0-buys plan (routine §4 "execute planned trades from pre-market plan" = 0 fills); (b) Rule G 89th VACUOUS PASS expected; (c) chase-guard reset verification deferred to Tue (Mon close vs Mon open delta not yet observable at MO fire); (d) NO incremental Perplexity Q spend (Rule F discipline; MO on 0-position/0-buy requires no fresh retrieval); (e) no ClickUp (routine §6 explicit no-trade no-send). For **Mon midday (~11:01 ET expected)**: vacuous exit-scan on 0 positions; no Q; no ClickUp. For **Mon MC EOD (~14:0X ET expected)**: Mon SPY auth close retrieval via Alpaca `bars SPY` primary-source + Perplexity cross-check; Q budget 1-2 (Mon close + sector ETFs if desired); daily EOD ClickUp per CLAUDE.md MC-daily-mandatory lane.
+
+**§15 Carry to Mon W33 D1 12/21 market-open (expected ~07:33 ET per n=18+ early-fire pattern)**:
+- 100% cash preserved ($99,702.50); 0 positions; 0 pending; **233rd+ consecutive weekday zero-drift** anchor
+- MSFT attempt #6 DEFERRED on chase-guard §3 BINDING + gate (a) FAIL direction-wrong + gate (d) FAIL hawkish-locked; attempt #7 pre-staged Tue W33 D2 12/22 with chase-guard reset verification
+- W33 D1 opening alpha: mechanical-zero at pre-market (Bull 0.00% vs SPY futures +0.2-0.3% = -0.2-0.3pp intraday-working at MO expected); cumulative-from-inception alpha ~-3.19% midpoint = **2.31pp cushion inside -5.5% Rule A trigger** (W32 close carry); W33 pre-commit: if W33 posts ≥-1pp additional negative alpha without ≥+0.5pp compensating recovery, cushion narrows to <1.5pp = re-eval window re-opens per W22-close architecture
+- Rule A SUSPENDED 128th session; Rule F W33 ledger **2/15-18** (13-16 Q headroom); Rule G VACUOUS PASS streak **88** extended; Rule E §8.4 **193rd+ consecutive N/A**
+- Mon MO priority: (1) Alpaca triple-pull Rule G 89th PASS; (2) 0-buy execution per §10 plan; (3) no incremental Q; (4) no ClickUp (routine §6 explicit); (5) chase-guard reset carry (observable at MC not MO)
+- No new rule proposals this session; existing architecture validated:
+  - 2-Q pre-market bundle efficient under Rule F discipline (opens W33 ledger 2/15-18 = healthy)
+  - MSFT 4-gate matrix captures direction-of-change at gate-by-gate granularity (b strengthened; a weakened; c+d unchanged)
+  - Chase-guard §3 hard rule consistency across W32 Thu+Fri DEFER + W33 D1 DEFER = non-negotiable; no discretionary override
+  - Alpaca triple-pull + Rule G pre-flight extends VACUOUS PASS streak cleanly through 7 weekend off-schedule fires + first Mon weekday extension
+  - Branch-mandate `claude/epic-shannon-6ygzc4` override of generic `main` routine §6 instruction (23rd+ session)
+  - Pre-market urgency-only ClickUp discipline aligned with CLAUDE.md (zero sends on 0-position 0-urgent scheduled fire)
+  - Scheduled-task PushNotification suppression on quiet fire aligned with scheduled-task "nothing worth bringing their attention to" guidance
+
+**Perplexity Q Spend this session**: **2 Qs** (Q1 pre-market + Q2 macro; W33 ledger opens 2/15-18)
+**ClickUp Spend this session**: **0 sends** (routine §7 explicit pre-market urgency-only; no urgent criterion met)
+**Orders Placed this session**: **0** (MSFT attempt #6 DEFERRED on chase-guard + gate (a)/(d) FAILS; attempt #7 pre-staged Tue W33 D2 12/22)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzbWCNjPePHuY9iLdVr
