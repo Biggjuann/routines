@@ -32079,3 +32079,76 @@ Claude-Session: https://claude.ai/code/session_01JvPDzaiyYWfdwg9d2SxmuG
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzZWyhCuVjQaeHkmc8u
+
+---
+
+## 2026-12-22 (Tue W33 D2) — Midday Routine (`midday.md`, cron `0 12 * * 1-5`)
+
+**Session type**: Midday check. trigger_id `trig_01HmMPwu9giBm2vXPZ4hYFYU` ("Bull — Midday Check"); fired 2026-12-22 16:01 UTC = **11:01 ET** = ~59-min scheduler-early fire (extends n=22+ early-fire pattern across W31-W32-W33 into W33 D2).
+
+**§1 Live-state pre-flight (Alpaca authoritative triple-pull)**:
+- Account: **$99,702.50 equity / $99,702.50 cash / $398,810.00 buying power** / status ACTIVE / trading_blocked=false
+- Positions: **None** (28th consecutive all-cash weekday session since W28 D5 MSFT exit 2026-11-20; 100% cash preserved)
+- Orders: **None** (zero pending)
+- 1-day history: **No filled orders in this period** (zero-drift continuation; 237th+ consecutive weekday-session zero-drift reading; cumulative absolute return holds -$297.50 / -0.298%)
+
+**§2 Rule G pre-flight — 92nd consecutive VACUOUS PASS**: 0 `trailing_stop` + `gtc` orders verified via `alpaca_client.py orders`. URGENT ClickUp NOT TRIGGERED. Streak extends from Tue pre-market by one midday fire. Engagement ETA: first future post-entry trailing-stop re-arm (contingent on MSFT attempt #8+ clearing full gate stack; Wed W33 D3 12/23 post-PCE primary re-check).
+
+**§3 Exit-rule scan — VACUOUS (no positions)**:
+- CLAUDE.md §Exit Rules (-7% hard cut / +15% partial-profit / +25% full exit / thesis-break): **N/A** — zero positions to evaluate
+- Rule E §8.4 middle-band review-zone: **197th+ consecutive N/A** (no open positions = no cushion-band readings)
+- 10% trailing-stop + sector cap + position cap: **N/A** on cash sleeve
+
+**§4 Market context (Tue W33 D2 midday, 11:01 ET pre-fire)**:
+- **Mon W33 D1 SPY AUTH close**: **$731.55** (Alpaca daily bar, latest_date 2026-12-21) vs Fri 12/18 AUTH $727.31 → **+0.583% D1 up-tape**
+- **Bull D1 alpha AUTH**: Bull 0.00% all-cash vs SPY +0.583% = **~-0.583pp NEG D1** (mild Rule A SUSPENDED cash-drag on modest up-tape; reconciles cleanly against Mon intraday-working estimate -0.5pp; +0.08pp authoritative vs interim delta = within normal intraday-vs-close noise)
+- **Cumulative-from-inception alpha midpoint**: ~-3.77% (W32 close -3.19% + D1 -0.583pp) = **1.73pp cushion inside -5.5% Rule A re-parameterization trigger** (compressed -0.58pp from W32-close 2.31pp inside; **W33 pre-commit half-threshold**: D1 -0.583pp is roughly half the -1pp re-evaluation-window-reopens threshold with no compensating recovery yet)
+- **VIX**: pre-market monitored sub-18 Mon → mid-session reversion-risk watch under PCE Wed T-1
+- **10Y yield**: Mon intraday **5.01-5.02%** = **structural 5.00% psychological barrier BREACH observed D1** (first >5.00% intraday since W27 regime-widest 5.14-5.16%); +31-32bp above 4.70% auto-resume gate (compressed back by Tue pre-market TBD)
+- **MSFT attempt #7**: **DEFERRED Tue pre-market** per 3-compounding-blocker stack (gate (a) 10Y >5.00% + gate (c) semi-complex COMPRESSING + gate (d) hawkish-locked); 4-gate 1/4 or 2/4 MET at most (gate (b) VIX sub-18 ✓; gate (c) marginal); **attempt #8 pre-staged Wed W33 D3 12/23 post-PCE pre-market**
+
+**§5 Research check — NOT TRIGGERED (no borderline positions)**:
+- Routine §4 "Quick Research Check (if needed)" clause: "If a position is borderline (e.g., down 5–6%)..."
+- Trigger evaluation: zero open positions = no borderline cushion readings = **Perplexity Q NOT SPENT this session**
+
+**§6 Actions taken — NONE (per exit-rule scan result)**:
+- **Sells executed**: 0 (no positions = nothing to cut, trim, or tighten)
+- **Partial profits taken**: 0 (N/A)
+- **Trailing stops adjusted**: 0 (N/A)
+- **Orders placed**: 0 (midday is exit-focused, not entry-focused; MSFT attempt #7 DEFER carries through midday by design; attempt #8 pre-staged Wed post-PCE)
+
+**§7 ClickUp notification — NOT SENT (per routine §7 + CLAUDE.md §Notification Rules)**:
+- Routine §7: "Only send if: position was cut, major loss realized, or portfolio moved significantly" → ALL THREE: NO
+- CLAUDE.md: "Send alerts only if: trade placed, stop triggered, or portfolio drops >3% in a day" → ALL THREE: NO
+- Standing CLICKUP_LIST_ID stale 404 blocker carry-forward from W32 Thu+Fri + W33 D1 MC: **not re-exercised this session** (no urgency trigger = no attempt = no 404 re-observation); user action still pending for list-ID refresh
+
+**§8 Perplexity Q Spend this session**: **0 Qs** (W33 ledger holds **3/15-18** = 12-15 Q headroom intact through Tue MC + Wed PCE-digest pre-market + Wed MO + Wed midday + Wed MC + Thu + Fri + weekly review; comfortable envelope)
+
+**§9 Rule A REGIME-STATUS**: **SUSPENDED 129th consecutive weekday session** (since 2026-08-24 W16 D1); 10Y Mon close ~5.00-5.02% intraday = +30-32bp above 4.70% auto-resume gate = structurally distant; next material macro catalyst = PCE Wed 12/23 (T-1) + Dec 30 Fed minutes (T-8) + Jan FOMC 1/26-27 (T-35)
+
+**§10 Carry to Tue W33 D2 MC (expected ~14:0X ET per n=22+ early-fire pattern)**:
+- Alpaca triple-pull + Rule G 93rd VACUOUS PASS
+- Tue intraday-working alpha vs Mon AUTH baseline $731.55 (ES proxy at midday read)
+- 10Y Tue direction vs 5.00% breach watch (breach-sustained vs reversion-below-5.00%)
+- VIX Tue sub-18 hold vs mid-18s+ drift under PCE Wed T-1 pre-staging
+- PCE Wed T-1 pre-market setup Q budget ~1-2 Qs expected
+
+**§11 Carry-forward items**:
+- MSFT attempt #8 Wed W33 D3 12/23 post-PCE pre-market (conditional on PCE core-print + 10Y reaction + chase-guard reset verification)
+- W33 D1 AUTH SPY $731.55 baseline established; D1 Bull alpha -0.583pp AUTH reconciled
+- Cumulative-alpha cushion 1.73pp inside -5.5% trigger (D1 -0.583pp half-threshold on W33 pre-commit; monitor intensity HIGH if D2-D3 compound without compensating recovery)
+- 10Y 5.00% breach watch (Mon intraday 5.01-5.02% observed; structural vs reversion TBD Tue AUTH close)
+- CLICKUP_LIST_ID stale 404 blocker user-action-pending (not re-exercised midday per no-urgency criterion)
+- Rule F W33 ledger **3/15-18** (12-15 Q headroom) → target 12-16 range per W32-close codified cadence step-down
+- Rule G VACUOUS PASS streak **92** extended
+- Rule E §8.4 **197th+ consecutive N/A** (zero-position carry)
+
+**Continuous-improvement note**:
+- **Worked**: (a) Midday vacuous exit-rule scan executed cleanly in 1-pass pre-flight (triple-pull + Rule G + exit scan all branched-trivial on zero-position state); (b) 0-Q Perplexity discipline maintained (no borderline cushion = no research trigger = Rule F ledger protection); (c) ClickUp NOT-SENT discipline per routine §7 + CLAUDE.md §Notification Rules (no action taken = no notification = user attention preserved per scheduled-task silent-on-empty principle); (d) Mon AUTH SPY close $731.55 reconciled vs Mon MC interim-working estimate within 0.08pp = W31-close codified interim-vs-authoritative discipline working as designed.
+- **Didn't work**: (a) Minor interim-vs-auth delta +0.08pp on D1 alpha (Mon MC -0.5pp interim vs -0.583pp auth) is well within tolerance but tracked; (b) 10Y 5.00% breach is materially adverse for MSFT 4-gate (gate (a) direction-wrong) + Rule A auto-resume (compresses probability further); no mechanical action available (cash-sleeve already 100%; attempt #8 contingent on PCE Wed outcome).
+- **One thing to try differently**: For **Tue W33 D2 12/22 MC (~14:0X ET expected)**, priority stack: (a) Alpaca triple-pull + Rule G 93rd VACUOUS PASS; (b) Tue intraday-working alpha at midday ES-proxy read vs Mon AUTH baseline $731.55; (c) 10Y Tue intraday direction (5.00% hold vs reversion); (d) VIX Tue intraday (sub-18 hold vs mid-18s+ pre-PCE drift); (e) PCE Wed T-1 pre-staging consolidation (core-print expectation + 10Y reaction scenarios + VIX direction scenarios); (f) Rule F Q budget ~1 Q expected (standard EOD bundle).
+
+**Orders Placed this session**: **0** (midday is exit-focused; zero positions = vacuous exit scan; attempt #8 pre-staged Wed W33 D3 12/23 post-PCE)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzagD7NvpKHRqKUY2Sa
