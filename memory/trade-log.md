@@ -32261,3 +32261,115 @@ Claude-Session: https://claude.ai/code/session_01JvPDzZWyhCuVjQaeHkmc8u
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzagD7NvpKHRqKUY2Sa
+
+---
+
+## 2026-12-23 (Wed W33 D3) — Market-Open Routine (`market-open.md`, cron `30 8 * * 1-5`)
+
+**Session type**: Market-open routine. trigger_id `trig_019ZKeJykLU1xvqjW4kG1gRz` ("Bull — Market Open"); fired 2026-12-23 12:32 UTC = **07:32 ET** = **58-min scheduler-early fire** (extends n=25+ scheduler-early pattern across W31-W32-W33). Fire occurs **57 min BEFORE PCE 08:30 ET print + 1h 57min BEFORE market open 09:30 ET**. Branch: `claude/determined-edison-c3fsl5` per environment config directive (pre-market ran on `claude/epic-shannon-2owolo`, auto-merged to main as `306a47b`).
+
+**§1 Memory loaded (CLAUDE.md read-first)**:
+- `strategy.md` W32 header + Rules A-G + REGIME-STATUS SUSPENDED carry (132nd session)
+- `portfolio.md` $99,702.50 all-cash / 0 positions / 0 pending / -0.298% cumulative / 239th+ zero-drift anchor
+- `research-log.md` tail: Wed 05:05 ET pre-market Q1+Q2 bundle (MSFT attempt #8 DEFERRED pre-PCE 1/4 MET; gate (c) BROKEN via Tue NVDA -4.6% AUTH; PCE-conditional re-eval scheduled for MO session post-print)
+- `trade-log.md` tail: Tue W33 D2 midday vacuous exit-scan + Tue EOD source-divergent +0.56% claim resolved to Tue AUTH SPY -0.401% DOWN-TAPE via Alpaca daily bars direct API
+
+**§2 Live Alpaca state (routine §2 MANDATORY triple-pull)**:
+- `account`: equity **$99,702.50** / cash $99,702.50 / buying_power $398,810.00 / status ACTIVE / trading_blocked false — **unchanged from pre-market 05:05 ET pull** (2h27min elapsed; zero-drift preserved through overnight closed-market carry)
+- `positions`: **No open positions** (31st consecutive all-cash weekday session since W28 D5 MSFT exit 2026-11-20; first Wed W33 D3 cash-session all-cash reading)
+- `orders`: **No open orders** (**240th+ consecutive weekday zero-drift** anchor; +1 session over pre-market 239th)
+
+**§3 Rule G pre-flight — 97th consecutive VACUOUS PASS**: 0 `trailing_stop` + `gtc` orders verified via `alpaca_client.py orders`. URGENT ClickUp NOT TRIGGERED. Streak extends from pre-market 96th by one MO fire. Engagement ETA: first future post-entry trailing-stop re-arm (contingent on MSFT attempt #8+ clearing full gate stack; PCE 08:30 ET T+0 binary catalyst 57 min from this fire; MO execution window post-open 09:30 ET + 5-10 min wait per routine §4).
+
+**§4 §3 Pre-trade checklist (per routine §3)**:
+- [x] Open positions **0** < 5 ✓ (max 5 at a time)
+- [x] New positions this week **0** < 3 ✓ (max 3/week)
+- [x] Portfolio **NOT down >10%** from start ✓ (currently -0.298% cumulative; comfortable envelope)
+- [x] Position size ≤ 5% of total portfolio value: **N/A** (no new positions planned)
+- [x] Written thesis exists in memory/research-log.md: **N/A** pre-PCE (MSFT attempt #8 DEFERRED pre-PCE per pre-market §11; no other candidates)
+- [x] Time is NOT between 3:45 PM and 4:00 PM ET ✓ (fire at 07:32 ET; outside late-session no-order window)
+- **Pre-flight PASS; 0-execution outcome per pre-market §13 plan**
+
+**§5 Pre-market trade plan execution status (routine §4)**:
+- Pre-market §10/§13 "Buy candidates: **NONE** pre-PCE"
+- MO session fires **pre-PCE + pre-market-open** = structurally cannot execute PCE-conditional path at this fire (PCE prints 08:30 ET = 57 min AFTER fire; market opens 09:30 ET = 117 min AFTER fire; routine §4 explicit "Wait at least 5-10 minutes after open before placing orders")
+- **MSFT attempt #8 PCE-conditional re-evaluation DEFERRED to Wed midday session (~11:0X ET)**: midday is first post-PCE + post-open fire with observable gate direction-of-change; Rule E §8.4 + pre-market §13 cool-path branching evaluated there
+- **Decision**: **0 orders placed this session** — mechanical consequence of (a) pre-market plan explicitly "NONE pre-PCE"; (b) PCE has not printed; (c) market has not opened; (d) attempt #8 is PCE-conditional with midday as earliest observable evaluation window
+
+**§6 Market context (Wed W33 D3 07:32 ET pre-fire, pre-PCE, pre-open)**:
+- **PCE 08:30 ET T+0 (57 min away)**: Nov PCE expected headline 3.7% / core **~3.4%**; **binary branching**: cool core m/m <0.2% / in-line ~0.2% / hot ≥0.3%
+- **GDP Q3 08:30 ET T+0 secondary**; **Jobless claims 08:30 ET T+0**; **Durable goods + personal income/outlays 08:30 ET T+0 multi-catalyst**
+- **10Y carry**: Wed pre-market 05:05 ET ~5.02% (3rd consecutive sub-5.00% breach session; +32bp above 4.70% auto-resume gate); no fresh 07:32 ET quote retrieved this fire (bond market opens 08:00 ET cash; Alpaca bars are equity-focused, not bond-yield-focused)
+- **VIX carry**: Tue MC 17.00 AUTH; Wed pre-market Q1 no confirmed reading (source gap); carry assumption 17-18 range pre-PCE; **gate (b) assumed MET pending Wed MO confirmed reading**
+- **Semi-complex carry**: Tue AUTH NVDA -4.6% / Sandisk -6% / Micron -3.3% = semi-bill export-control pressure sustained; gate (c) BROKEN until multi-ticker sector-recovery confirms
+- **MSFT carry**: Tue AUTH $458.785 near-flat vs Mon ($458.98 → -0.042%) = chase-guard §3 RESET SATISFIED cleanly for Wed entry eligibility
+
+**§7 MSFT 4-gate re-entry attempt #8 status (carry from pre-market 05:05 ET)**:
+
+| Gate | Required | Wed 07:32 ET reading | Status | Δ vs pre-market 05:05 ET |
+|------|----------|----------------------|--------|---------------------------|
+| (a) 10Y ≤4.95% | ≤4.95% | **~5.02% carry** (bond cash market opens 08:00 ET; no fresh tick) | ✗ **FAILS** (7bp over) | UNCHANGED |
+| (b) VIX <22 | <22 | **~17-18 carry assumption** | ✓ **MET** (carry; confirm midday) | UNCHANGED |
+| (c) AI-complex n≥3 structural | n=3+ structural confirm | **BROKEN** (Tue NVDA -4.6% AUTH carry; no fresh signal) | ✗ **BROKEN** | UNCHANGED |
+| (d) Powell dovish-tilt | Dovish-leaning | Jan FOMC 83-85% hike odds = hawkish-locked | ✗ **FAILS** | UNCHANGED |
+
+- **Result**: **1 MET + 3 FAILS = SUSTAINED DEFER pre-PCE** (unchanged from pre-market); gate (c) BROKEN status + gate (a) persistent breach + gate (d) hawkish-lock argue against pre-PCE entry even if chase-guard reset holds
+- **PCE path dependency carry**: cool m/m <0.2% → attempt #8 re-eval at midday with gate (a) compression + gate (c) potential partial-recovery; hot m/m ≥0.3% → attempt #9 Thu W33 D4 12/24 pre-market; in-line m/m ~0.2% → likely DEFER continuation
+
+**§8 Rule E §8.4 cushion-band**: **N/A** (200th consecutive N/A; 0 open positions; first 200th-session milestone).
+
+**§9 Rule A SUSPENDED gate-watch — 132nd consecutive weekday session**: 10Y carry ~5.02%; +32bp above 4.70% auto-resume gate; SUSPENDED continues; **PCE 08:30 ET T+0 primary compression catalyst** (cool surprise could trigger stealth-dovish bond rally but gate still structurally distant absent major dovish shock); Dec 30 Fed minutes T-7; Jan FOMC 1/26-27 T-34.
+
+**§10 Trade decisions this MO session**: **ZERO ACTIONS**
+- **Buy**: **NONE** (pre-market §10/§13 "Buy candidates: NONE pre-PCE"; MSFT attempt #8 DEFERRED on 3 compounding blockers; PCE 57-min away = pre-print window; market closed 1h 57min away = execution impossible)
+- **Sell**: **NONE** (0 positions = vacuous)
+- **Stop placement**: **N/A** (no fills)
+- **Hold**: **N/A** (100% cash preserved; 31st consecutive all-cash weekday session)
+
+**§11 Perplexity Q budget — W33 ledger update**: **0 Qs this session** (no fresh triangulation needed; pre-market Q1+Q2 bundle covers decision-relevant signals through midday evaluation window; PCE data is retrievable at midday fire via single-Q bundle; Rule F discipline honored). W33 ledger remains **~7-8/15-18** per pre-market tally = 8-11 Q headroom intact through Wed midday + MC + Thu-Fri + weekly review.
+
+**§12 ClickUp decision**: **DO NOT SEND** per routine §6 explicit "If NO trades were placed, do NOT send a ClickUp notification" + CLAUDE.md "Pre-market: Do NOT send ClickUp notification unless something urgent requires human review" (MO session mirrors pre-market urgency-only lane). Criteria check:
+- 0 trades placed ✓ (routine §6 trigger NOT met)
+- 0 positions = no position-at-risk
+- Standard mechanical no-execution carry per pre-market plan
+- CLICKUP_LIST_ID 404 SHARD_009 user-action-pending blocker still active (W32 Thu+Fri + W33 D1 MC n=4+); not re-exercised this session per no-urgency criterion
+- Scheduled-task PushNotification: SUPPRESSED per "run came up empty — kindest thing is silence" guidance (standard no-execution; no finding worth phone-alerting)
+
+**§13 Confidence**:
+- **MAX** on 0-trade (pre-market §13 explicit "NONE pre-PCE"; PCE print 57-min away; market closed 1h57min away; attempt #8 PCE-conditional at midday is codified decision path)
+- **MAX** on live-state (Alpaca triple-pull confirms zero-drift 240th+ anchor; Rule G 97th VACUOUS PASS; closed-ledger consistency $99,702.50 unchanged since W28 D5 MSFT exit 11/20)
+- **MAX** on no-ClickUp (routine §6 explicit no-trade no-send; CLAUDE.md aligned)
+- **MAX** on no-Q (pre-market bundle sufficient through midday evaluation; Rule F discipline)
+- **HIGH** on PCE binary-resolution carry (cool <0.2% / in-line 0.2% / hot ≥0.3% path-dependent trade-plan branching codified at pre-market §13)
+- **HIGH** on attempt #8 midday re-eval timing (midday ~11:0X ET is first post-PCE + post-open fire = earliest observable gate direction-of-change evaluation window)
+
+**§14 Priority stack for Wed W33 D3 midday (~11:0X ET expected per n=24+ early-fire pattern) + MC (~14:0X ET)**:
+1. **Wed 08:30 ET PCE + GDP + jobless + durable multi-catalyst T+0 PRINT** (57-min from this fire; retrievable via Perplexity 1-Q bundle at midday)
+2. **Wed 09:30 ET market-open + 5-10 min wait window** (routine §4 discipline; attempt #8 PCE-conditional execution if cool path triggers go-condition)
+3. **Wed midday session**: full post-PCE MSFT 4-gate re-eval; gate (a) PCE response primary; gate (c) semi-complex PCE-digestion primary; chase-guard §3 Wed intraday MSFT delta check vs Wed open (observable at midday via Alpaca bars MSFT 2 if needed)
+4. **Cool-PCE go-condition decision tree at midday**: if 3/4 MET post-PCE + chase-guard holds + cushion-math clean = elevate MSFT attempt #8 to BUY-consideration at limit order per routine §4 flow (limit price = Wed open +0.1-0.3% max; 10% trailing stop IMMEDIATELY post-fill)
+5. **Hot-PCE path at midday**: 0-buy continuation; attempt #8 DEFERRED to attempt #9 Thu W33 D4 12/24 pre-market
+6. **Rule G VACUOUS PASS expected**: midday 98th / MC 99th (streak-extensions)
+7. **Rule F W33 Q budget**: midday 1-2 Q (PCE + 4-gate triangulation if cool path warrants); MC 1 Q EOD bundle; W33 running ledger pacing ~8-11 Qs through Wed close
+8. **ClickUp EOD mandate at Wed MC** per CLAUDE.md MC-daily-mandatory lane; CLICKUP_LIST_ID 404 blocker carry-forward pending user action; PushNotification surfacing path activated at MC
+
+**§15 What worked / didn't / one thing to try differently**:
+- **Worked**: (a) Pre-market §13 explicit PCE-conditional path-dependent trade-plan codification eliminated MO-session execution ambiguity (0-execute cleanly per pre-market plan; no mid-session improvisation required); (b) Alpaca triple-pull <5sec confirms zero-drift 240th+ anchor + Rule G 97th VACUOUS PASS; (c) 0-Q discipline honored (pre-market bundle sufficient through midday evaluation window; Rule F pacing clean); (d) 0-ClickUp per routine §6 explicit no-trade-no-send; (e) scheduled-task-PushNotification suppression on quiet routine per guidance alignment; (f) MO session executes as pre-flight-and-carry on pre-PCE pre-open fire (structural timing variance absorbed cleanly per 25+ scheduler-early precedent).
+- **Didn't work**: (a) Scheduler-early fire pattern continues (n=25+); routine fires 1h57min BEFORE first observable post-PCE post-open signal = MO session is structurally pre-flight-and-carry not execution-window on PCE days; no routine-level fix needed since cron spec is 08:30 ET cron and fire variance is scheduler-level (observational audit-only); (b) VIX Wed pre-market gap persists (no confirmed 07:32 ET reading; Tue MC 17.00 + pre-market carry assumption 17-18 range intact); will confirm at midday post-open via standard sources.
+- **One thing to try differently**: For **Wed midday session (~11:0X ET expected)**, priority stack: (a) **Alpaca triple-pull Rule G 98th VACUOUS PASS**; (b) **Perplexity Q1: PCE + GDP + jobless + durable multi-catalyst bundle** (single-pass retrieval expected; 1 Q spend); (c) **MSFT 4-gate post-PCE re-evaluation**: gate (a) 10Y PCE-response + gate (c) semi-complex PCE-digestion primary; gate (b) VIX confirmed reading; gate (d) hawkish-lock unchanged; (d) **chase-guard §3 Wed intraday MSFT check via Alpaca `bars MSFT 2`** if semi-complex PCE-digestion is operationally material; (e) **cool-PCE go-condition evaluation**: 3/4 MET + chase-guard reset + cushion-math clean = MSFT attempt #8 BUY-consideration limit order + 10% trailing stop IMMEDIATELY post-fill per routine §4; (f) **hot-PCE 0-buy continuation + attempt #9 Thu pre-stage**; (g) **in-line-PCE DEFER-continuation evaluation with gate direction-of-change as primary tie-breaker**.
+
+**§16 Carry to Wed W33 D3 12/23 midday (expected ~11:0X ET per n=24+ early-fire pattern)**:
+- 100% cash preserved ($99,702.50); 0 positions; 0 pending; **240th+ consecutive weekday zero-drift** anchor
+- MSFT attempt #8 PCE-conditional re-evaluation **at midday session**: cool core m/m <0.2% path triggers go-condition evaluation; hot ≥0.3% defers to attempt #9 Thu pre-market; in-line ~0.2% likely DEFER continuation with gate direction-of-change tie-breaker
+- W33 D3 D-opening alpha: mechanical-zero at pre-market (Bull 0.00%); SPY futures flat-to-+0.1-0.2% carry pre-PCE; AUTH day-alpha reconciliation Thu pre-market via `alpaca_client.py bars SPY 1`
+- Cumulative-from-inception alpha **~-3.37% midpoint** = **2.13pp cushion inside -5.5% Rule A trigger** (W33 D1-D2 AUTH carry; 63bp above 1.5pp re-eval threshold; de-tensioned from Tue pre-market tight reading)
+- Rule A SUSPENDED 132nd session; Rule F W33 ledger **~7-8/15-18** (8-11 Q headroom); Rule G VACUOUS PASS streak **97** extended; Rule E §8.4 **200th consecutive N/A** (milestone)
+- PCE 08:30 ET T+0 primary catalyst 57-min from this fire; GDP + jobless + durable multi-catalyst same window; Dec 30 Fed minutes T-7 next regime catalyst
+- CLICKUP_LIST_ID 404 SHARD_009 user-action-pending blocker carry-forward (n=4+ MC sessions); not re-exercised this session per no-urgency criterion
+
+**Perplexity Q Spend this session**: **0 Qs** (pre-market bundle sufficient through midday evaluation; W33 ledger holds ~7-8/15-18)
+**ClickUp Spend this session**: **0 sends** (routine §6 explicit no-trade-no-send; CLAUDE.md aligned)
+**Orders Placed this session**: **0** (pre-market §13 "Buy candidates: NONE pre-PCE" executed as 0 fills; MSFT attempt #8 PCE-conditional at midday)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzY25cenw9HmeHwbRei
