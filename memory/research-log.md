@@ -38846,3 +38846,48 @@ Claude-Session: https://claude.ai/code/session_01JvPDzZWyhCuVjQaeHkmc8u
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzY25cenw9HmeHwbRei
+
+---
+
+## 2026-12-23 11:01 ET — W33 D3 Wed MIDDAY Perplexity Q1 bundle
+
+**Session**: midday.md §4 quick-research-check lane (pre-market §14 PCE-conditional midday pre-commit executed)
+**Rule F W33 Q spend**: 1 Q midday (W33 running ~8-9 / 15-18; 6-10 Q headroom through Fri close = in-budget)
+**Query bundle**: November 2026 Core PCE MoM + YoY + Q3 GDP final + jobless claims w/e 12/19 + Nov durable goods + MSFT midday price + VIX + 10Y Treasury
+
+### Macro data retrieved
+
+| Indicator | Result | Classification |
+|---|---|---|
+| Core PCE MoM Nov 2026 | +0.2% | IN-LINE (not hot ≥0.3%; not cool <0.2%) |
+| Core PCE YoY Nov 2026 | +3.4% | 3-YEAR HIGH (acceleration tie-breaker UNFAVORABLE) |
+| Q3 2026 GDP final | +4.3% ann. unchanged | STRONG (growth-positive counterbalance) |
+| Initial jobless claims w/e 12/19 | 181k unchanged | TIGHT (below ~190k consensus; hawkish-reinforcing) |
+| Nov durable goods orders | -1.6% MoM to $340.6B; ex-transport -0.2% | WEAK (consumer-durable demand softening) |
+| MSFT intraday midday | Not retrievable from Perplexity sources | Defer to Wed AUTH close |
+| VIX midday | Not retrievable | Carry Tue W33 D2 MC 17.00; gate (b) assumed MET |
+| 10Y Treasury midday | Not retrievable | Carry + inflationary YoY tie-breaker = gate (a) still breached |
+
+### Sources
+1. clearfolioresearch.com/news/core-pce-inflation-rises-monthly-prices-slow/
+2. bigbreakingwire.in/us-gdp-holds-at-4-3-core-pce-hits-three-year-high/
+3. investrade.com/morning-preview-december-23-2026/
+4. moneyandworld.com/wire/us-november-pce-inflation-core-34-percent/
+5. deskterminal.com/news/us-core-pce-inflation-rises-to-3-4-as-gdp-confirmed-at-4-3-wpyds
+
+### Interpretation for Bull strategy
+
+**Net regime classification**: GROWTH-POSITIVE INFLATIONARY = net-hawkish tie-breaker regime. In-line MoM would normally be neutral-to-slightly-positive for risk-on, but YoY acceleration to 3-year high flips the direction-of-change tie-breaker unfavorable for interest-rate-sensitive high-multiple mega-cap tech (MSFT core position hypothesis).
+
+**MSFT attempt #8 decision**: DEFER → attempt #9 Thu W33 D4 12/24 pre-market. See trade-log.md §5 for full rationale (4-gate 2/4 MARGINAL + chase-guard §3 still-active + hawkish-YoY tie-breaker convergence).
+
+**Catalyst calendar forward**:
+- Wed W33 D3 MC: AUTH close reconciliation on SPY + MSFT + VIX + 10Y
+- Thu W33 D4 12/24 pre-market: attempt #9 pre-staging with full 4-gate re-audit + chase-guard reset-eval
+- Fri W33 D5 12/25: Christmas holiday — NYSE CLOSED (W33 is 4-session week)
+- Dec 30 Tue W34 D2: FOMC December minutes release = next regime-catalyst T+5 calendar days
+
+**Rule F W33 D3-D4 projected spend**: midday 1 Q (this session) + MC 0-1 Q + Thu pre-market 1-2 Q + Thu MC 1 Q = **~3-5 Q remaining W33** = projected total **~12-14 / 15-18 = IN-BUDGET close**
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzbmSAVF9vpAxPgvjDX
