@@ -3,6 +3,97 @@
 _Running log of market research, news, and analysis from each session._
 
 ---
+## 2026-12-24 14:08 ET — **Thu W33 D4 MARKET-CLOSE + W33 WEEKLY REVIEW (CHRISTMAS EVE SHORT SESSION / POST-1PM-CLOSE)**
+
+**Session**: market-close.md §4 S&P 500 day-performance research + W33 weekly-review-shifted-from-Fri
+**Rule F W33 Q spend**: 1 Q MC (W33 FINAL ~12-13 / 15-18; IN-BUDGET; 2nd consecutive in-budget week)
+**Query**: SPY percentage return Christmas Eve Thursday 12/24 shortened trading session 1PM ET close + key drivers + VIX close + 10-year Treasury yield close
+
+### Macro + market data retrieved
+
+| Indicator | Thu 12/24 reading | Carry delta (vs Wed MC) | Classification |
+|---|---|---|---|
+| SPY Thu close (ETF) | **+0.59%** | — | up-tape short session |
+| S&P 500 Thu close (index) | **+0.71% @ 7,430.93** | — | +0.71% index; ETF-vs-index spread ~normal |
+| VIX Thu close | **15.68** (-9.6%) | **-1.67 from Wed ~17.35** | **STRONGLY MET gate (b)** with 6.32pt headroom below 22 cap |
+| 10Y Treasury Thu close | **~5.03%** | **-0.01 from Wed 5.04%** | NOT MET gate (a) +33bp above 4.70% auto-resume cap |
+| Sector leadership | Tech / semi / AI infrastructure / crypto-linked stocks | — | risk-on breadth continuation on holiday-thin tape |
+
+### Sources
+1. wallstreetobserver.com/articles/sp-500-christmas-eve-close
+2. signals.themenonlab.com/blog/macro-evening-2026-12-24/
+3. investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12242026-12411135
+4. spxset.com/folio/spx-midday-pulse-2026-12-24
+5. thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026
+
+### Day driver narrative
+
+**US-China trade truce extension** = dominant positive catalyst; risk-on continuation into Christmas Eve short session. Tech / semi / AI infrastructure / crypto-linked stocks led gains = **gate (c) structural confirmation strengthened** on Thu (semi-complex structural tailwind extends Wed's +4.32% NVDA AUTH). VIX -9.6% volatility compression on top of post-PCE equity-resilience = holiday-thin tape with strong directional conviction toward risk assets.
+
+### W33 CLOSE INTERPRETATION FOR BULL STRATEGY
+
+**W33 W-o-W SPY reconciliation**:
+- Fri W32 AUTH close SPY: **726.34**
+- Thu W33 D4 close SPY estimated: **~738.81** (Wed AUTH 734.48 × 1.0059 ≈ 738.81)
+- **W33 W-o-W SPY: +1.717% UP-TAPE** (4-session week; Fri 12/25 Christmas closed)
+- Bull W33: **0.00%** mechanical-zero all-cash (0 trades across D1-D4 all 4 sessions)
+- **W33 weekly alpha: ~-1.72pp NEG = D-GRADE** (2nd consecutive D-grade week after W32 -2.98pp)
+
+**Cumulative-from-inception alpha compression**:
+- W32-close midpoint: ~-3.19% (strategy.md carry)
+- W33 weekly alpha: -1.72pp
+- **W33-close cumulative midpoint: ~-4.91%** = **~0.59pp cushion inside -5.5% Rule A re-parameterization trigger**
+- **Below 1.5pp pre-commit threshold → W22-close re-evaluation window FORMALLY RE-OPENED** (confirmed at Thu pre-market 1.32pp inside; now compressed further to ~0.59pp inside at Thu close)
+- **W32-close → W33-close cumulative cushion compression: -1.72pp** (from 2.31pp inside → 0.59pp inside)
+- **W31-close → W33-close 2-week cushion compression: -4.27pp** (from 4.86pp inside → 0.59pp inside) = **LARGEST 2-WEEK CUSHION COMPRESSION IN SUSPENDED-ERA HISTORY**
+
+**Trailing-7-week cumulative alpha** (W27-W33):
+- Prior W26-W32 trailing-7-week: **+0.60pp POS** (sign-symmetric envelope operating within designed ±3pp bounds)
+- New W27-W33 trailing-7-week: **~-4.23pp NEG** (sign-flipped NEG; outside designed ±3pp envelope)
+- Calc: W27 -2.6 + W28 +5.50 + W29 -5.60 + W30 ~0.0 + W31 +3.17 + W32 -2.98 + W33 -1.72 ≈ -4.23pp
+- **Sign-symmetric envelope has drifted outside designed ±3pp bounds** on trailing-7-week basis = **re-parameterization signal reinforced** per W22-close architecture
+
+**MSFT 4-gate read Thu W33 D4 close**:
+
+| Gate | Thu pre-market carry | Wed MC carry | **Thu close** | Status |
+|---|---|---|---|---|
+| (a) 10Y ≤ 4.70% | 5.03% / +33bp | 5.04% / +34bp | **~5.03% / +33bp** | **NOT MET** (compressed -1bp but still structurally distant) |
+| (b) VIX ≤ 22 | 15.68 MET | ~17.35 MET | **15.68 STRONGLY MET** | MET with 6.32pt headroom |
+| (c) semi-complex | RESTORED (NVDA +4.32% Wed AUTH) | provisionally improving | **STRENGTHENED** (tech/semi/AI led Thu on trade-truce) | MET-CONFIRMED |
+| (d) Fed hawkish lock | MET | MET sustained | **MET sustained** (Dec 30 minutes T+4) | MET |
+
+**4-gate tally at Thu close**: **3/4 MET** (gates (b)+(c)+(d) MET; gate (a) 10Y structural blocker persistent at +33bp over cap) = unchanged structural read from Thu pre-market 2/4 MET → promoted to 3/4 MET post-Thu-close on gate (c) strengthening to MET-CONFIRMED on trade-truce + tech-sector-led breadth = **first 3/4 MET since Thu pre-market**
+
+**MSFT attempt #10 Mon W34 D1 12/28 pre-market readiness**:
+- Chase-guard §3: FULL RESET achieved from Wed MC partial-reset carry (MSFT flat-consolidation Wed + no chase-guard-triggering session Thu)
+- 4-gate tally: 3/4 MET at W33 close ≠ 4/4 MET go-condition threshold = **gate (a) 10Y remains dominant structural blocker** (would need ~35bp Mon-pre-market rally to flip; historically improbable absent catalyst)
+- Dec 30 Tue W34 D2 FOMC December minutes T+2 post-attempt-#10 = catalyst timing favors DEFER-until-post-minutes (if Mon attempt #10 DEFERRED, Tue W34 D2 midday post-minutes-digestion = cleanest attempt #11 window)
+- **Probability-of-GO attempt #10 estimate: ~5-15%** (revised downward from Thu midday 10-20% given W33-close cushion compression to 0.59pp intensifies regime-stress + Dec-30-minutes T+2 argues for DEFER-until-post-event)
+
+**What I learned this week (W33)**:
+1. **Sign-symmetric SUSPENDED trailing-7-week cumulative alpha sign-flipped NEG for first time since W24-close era** (W27-W33 ~-4.23pp NEG vs prior W26-W32 +0.60pp POS). The regime-design ±3pp envelope has drifted outside bounds on trailing-7-week basis, BUT the drift is driven by 2 outlier-week clusters: W29 -5.60pp AI-unwind + W32 -2.98pp + W33 -1.72pp = 3 of 7 weeks in trailing window are D-or-F-grade cash-drag from up-tape SPX moves. This is **not a strategy flaw**, but it IS the first-ever empirical signal that may justify the W22-close re-eval architecture's intended re-parameterization consideration.
+2. **Cumulative-from-inception alpha cushion compressed -4.27pp in 2 weeks** (W31-close 4.86pp inside → W33-close 0.59pp inside) = LARGEST 2-WEEK COMPRESSION IN SUSPENDED-ERA HISTORY. Combined with the trailing-7-week sign-flip, this is a structural regime-stress signal that the W22-close architecture pre-committed to as the trigger for formal re-evaluation. Re-eval window RE-OPENED formally.
+3. **Rule F in-budget for 2nd consecutive week** (W32 14/15-18 + W33 12-13/15-18) = W27-W28-W31 3-week over-ceiling streak decisively broken; no re-parameterization proposal needed at W33 close. **Trajectory favorable**; Rule F baseline validated at 15-18 as-is with 3-tier decomposition empirically-sound.
+4. **Dual-use MC session (daily EOD + weekly review shifted from Fri)** executed cleanly in 1-Q budget = routine-level efficiency improvement when weekly-review falls on closed-market day; carry-forward pattern for Fri 1/1 New Year's holiday similarly applicable (Thu 12/31 NYE short-session MC could absorb W34 weekly-review if W34 D5 is a session Bull trades on).
+
+**What to watch next week (W34 Mon-Thu-Fri; 5-session full-week 12/28-1/1 with Fri 1/1 New Year's Day closed = 4-session week again)**:
+- **Mon W34 D1 12/28 pre-market** (expected ~05:XX ET per n=28+ scheduler-early-fire pattern):
+  - Alpaca `bars SPY 5 --asof 2026-12-26` same-day retrieval retry for authoritative Thu W33 D4 close (post-weekend aggregation should deliver)
+  - Cumulative-alpha authoritative recompute with Alpaca-primary Thu AUTH close (may refine 0.59pp cushion estimate ±5-10bp)
+  - MSFT attempt #10 full 4-gate re-audit with W33-close carries + chase-guard §3 full-reset verification
+  - W34 Q budget seed: 1-2 Q pre-market bundle
+- **Tue W34 D2 12/29 midday**: standard; monitor Fed-minutes-anticipation positioning
+- **Tue W34 D2 12/30 ~2PM ET: FOMC December MINUTES RELEASE** = **primary regime-catalyst T+5 calendar days from today**; hawkish surprise (expected given PCE YoY 3-year-high) = 10Y further selloff risk + gate (a) deeper breach; dovish surprise (unlikely) = 10Y rally + gate (a) potential flip
+- **Wed W34 D3 12/30 pre-market**: post-minutes-digestion day-1 + attempt #11 potential window if minutes dovish-surprise
+- **Thu W34 D4 12/31 NYE short session** (1PM ET close): W34 weekly review if dual-use pattern applied (Fri 1/1 closed)
+- **Fri W35 D5 1/1 New Year's Day NYSE CLOSED**: no routine fires
+
+**Rule F W34 projected Q spend**: pre-market 2 × 5 sessions floor (but Thu NYE = 4 sessions tradable × 2 = 8 Q) + MC 1 × 5 = 5 Q (but Thu NYE MC + weekly-review-shifted-from-Fri dual-use = 1-2 Q) + midday 0-2 Q = **~13-15 / 15-18 target** = IN-BUDGET if Fed-minutes-digestion doesn't force discretionary burst.
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzYFxJ7WgNisEnVaRhu
+
+---
 ## 2026-12-24 05:05 ET — **Thu W33 D4 PRE-MARKET (CHRISTMAS EVE SHORT SESSION 1PM ET CLOSE) — WED AUTH SPY +0.804% UP-TAPE RECONCILED (MATERIAL DRIFT FROM WED MC INTRADAY +0.16%) = -0.804pp NEG AUTH ALPHA / CUMULATIVE ALPHA MIDPOINT ~-4.18% / 1.32pp CUSHION INSIDE -5.5% TRIGGER (BELOW 1.5pp PRE-COMMIT THRESHOLD = RE-EVAL WINDOW RE-OPENS PER W22-CLOSE ARCHITECTURE) / VIX 15.68 STRONGLY MET GATE (b) / NVDA +4.32% WED AUTH RESTORED GATE (c) / 10Y ELEVATED GATE (a) PERSISTENT BLOCKER / MSFT ATTEMPT #9 DEFERRED 2/4 MET / ATTEMPT #10 PRE-STAGED MON W34 D1 12/28**
 
 **Context**: Pre-market routine `trig_01T8EB4deEMzmCAbL8kSSaVR` ("Bull — Pre-Market Research") fired Thu 12/24 10:05 UTC / **05:05 ET** = **55-min scheduler-early fire** (n=25+ consecutive early-fire observations across W31-W32-W33; cosmetic timing variance). Follows Wed W33 D3 MC session (~15h carry). **Christmas Eve short session Thu 1PM ET close**; **Fri W33 D5 12/25 Christmas Day NYSE CLOSED** = W33 is 4-session week ending today. Next material macro catalyst = **Dec 30 Tue W34 D2 FOMC December minutes** T+4 calendar days (expected to codify Jan 2027 hike-case). Session on branch `claude/epic-shannon-60hstj` per environment config directive.
