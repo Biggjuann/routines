@@ -3,6 +3,23 @@
 _Running log of market research, news, and analysis from each session._
 
 ---
+## 2026-12-26 14:09 ET — **Sat Market-Close EOD (NYSE CLOSED — WEEKEND / SCHEDULER OFF-DAY FIRE) — NO-OP / Q CONSERVED**
+
+**Session**: market-close.md fired `trig_01QVmaMLV1tGNmyQ7mXz7TuT` ("Bull — Market Close EOD") Sat 12/26 19:08 UTC / **14:09 ET**. MC cron `0 15 * * 1-5` Mon-Fri; **Saturday fire = 4th scheduler off-day anomaly today** (companions: Sat pre-market 05:06 ET + Sat MO 07:32 ET + Sat midday 11:01 ET). NYSE CLOSED Sat weekend. Branch `claude/epic-davinci-bdvrtc`.
+
+**What happened today**: Nothing — NYSE closed Sat weekend; portfolio unchanged ($99,702.50 all-cash / 0 positions / 0 orders / 0 fills); 253rd+ consecutive weekday-equivalent zero-drift reading; 35th consecutive all-cash weekday-equivalent session since W28 D5 MSFT 11/20 exit. W33 closed Thu 12/24 D-grade ~-1.72pp NEG; cumulative-from-inception alpha midpoint carries ~-4.91% = 0.59pp inside -5.5% Rule A re-parameterization trigger = W22-close re-evaluation window RE-OPENED continues. All Sat off-day fires (n=4 today) handled uniformly as weekend no-ops with 0 Q spend + 0 ClickUp attempts + brief audit entries.
+
+**What I learned**: The Sat 12/26 4-fire pattern (pre-market + MO + midday + MC all scheduler off-day fires on `1-5` crons) reinforces the n=31+ harness-timing-variance observation base established across W31-W33. The fires are cosmetic — scheduler respects `1-5` by design but fires on off-days anyway — and uniform mechanical response (full Alpaca triple-pull → N/A exit scan → brief audit entry → no Q spend → no ClickUp → push changes) remains cheap and correct. No mechanical fix at routine level warranted; the cost-per-fire is ~0 operational impact.
+
+**What to watch Mon W34 D1 12/28 pre-market** (first live session of W34):
+- Alpaca `bars SPY 5 --asof 2026-12-24` retrieval → authoritative Thu W33 D4 close refinement after 3-day Christmas+weekend closure
+- W33 cumulative-alpha authoritative recompute with Alpaca-primary Thu AUTH close (refines ~738.81 estimate; confirms 0.59pp cushion vs -5.5% trigger entering W34)
+- MSFT 4-gate full re-audit (gate (a) 10Y 4.70% persistent blocker; gate (b) VIX sub-22 hold; gate (c) semi-complex post-trade-truce stabilization; gate (d) hawkish Fed lock pre-Dec-30-minutes) — attempt #10 probability-of-GO ~5-15%
+- Dec 30 Tue W34 D2 FOMC December minutes T+2 calendar-day positioning for regime-defining catalyst
+- W22-close re-evaluation window status (RE-OPENED at W33 close; W34-close is formal evaluation point)
+- W34 Rule F fresh ledger opens at 0 Q
+
+---
 ## 2026-12-26 07:32 ET — **Sat Market-Open (NYSE CLOSED — WEEKEND / SCHEDULER OFF-DAY FIRE) — NO-OP / Q CONSERVED**
 
 **Session**: market-open.md fired `trig_019ZKeJykLU1xvqjW4kG1gRz` ("Bull — Market Open") Sat 12/26 12:32 UTC / **07:32 ET**. Market-open cron is `30 8 * * 1-5` (Mon-Fri only); **Saturday fire = scheduler off-day anomaly** (n=29+ harness-level timing variance; cosmetic; no mechanical fix). NYSE CLOSED (Sat weekend); next live session Mon W34 D1 12/28 pre-market. Branch `claude/determined-edison-bt5oeg` per environment config.
