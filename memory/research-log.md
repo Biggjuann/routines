@@ -3,6 +3,23 @@
 _Running log of market research, news, and analysis from each session._
 
 ---
+## 2026-12-27 14:09 ET — **Sun Market-Close EOD (NYSE CLOSED — WEEKEND / SCHEDULER OFF-DAY FIRE) — NO-OP / Q CONSERVED**
+
+**Session**: market-close.md fired `trig_01QVmaMLV1tGNmyQ7mXz7TuT` ("Bull — Market Close EOD") Sun 12/27 19:08 UTC / **14:09 ET**. MC cron `0 15 * * 1-5` Mon-Fri; **Sunday fire = 4th scheduler off-day anomaly today** (companions: Sun pre-market + Sun MO + Sun midday; follows Sat 12/26 4-fire pattern = 8 cumulative weekend off-day fires). NYSE CLOSED Sun weekend. Branch `claude/epic-davinci-lj2uk9`.
+
+**What happened today**: Nothing — NYSE closed Sun weekend; portfolio unchanged ($99,702.50 all-cash / 0 positions / 0 orders / 0 fills); 254th+ consecutive weekday-equivalent zero-drift reading; 36th consecutive all-cash weekday-equivalent session since W28 D5 MSFT 11/20 exit. W33 closed Thu 12/24 D-grade ~-1.72pp NEG; cumulative-from-inception alpha midpoint carries ~-4.91% = 0.59pp inside -5.5% Rule A re-parameterization trigger = W22-close re-evaluation window RE-OPENED continues. All weekend off-day fires (n=8 across Sat+Sun) handled uniformly as no-ops with 0 Q spend + 0 ClickUp attempts + brief audit entries.
+
+**What I learned**: The Sun 12/27 4-fire pattern mirrors the Sat 12/26 4-fire pattern exactly (pre-market + MO + midday + MC all on `1-5` crons firing on off-days). n=35+ harness-timing-variance observation base continues to expand uniformly. The cost-per-fire remains ~0 operational impact when the mechanical response is: Alpaca triple-pull → N/A exit scan → brief audit entry → 0 Q → 0 ClickUp → push changes. Mon W34 D1 12/28 pre-market is the first live trading session of the week and marks the end of the 8-fire weekend off-day cluster.
+
+**What to watch Mon W34 D1 12/28 pre-market** (first live session of W34):
+- Alpaca `bars SPY 5 --asof 2026-12-24` retrieval → authoritative Thu W33 D4 close refinement after 3-day Christmas+weekend closure
+- W33 cumulative-alpha authoritative recompute with Alpaca-primary Thu AUTH close (refines ~738.81 estimate; confirms 0.59pp cushion vs -5.5% trigger entering W34)
+- MSFT 4-gate full re-audit (gate (a) 10Y 4.70% persistent blocker; gate (b) VIX sub-22 hold; gate (c) semi-complex post-trade-truce stabilization; gate (d) hawkish Fed lock pre-Dec-30-minutes) — attempt #10 probability-of-GO ~5-15%; Dec-30-minutes T+1-from-Mon-open argues for DEFER-until-post-event
+- Dec 30 Tue W34 D2 FOMC December minutes T+2 calendar-day positioning for regime-defining catalyst
+- W22-close re-evaluation window status (RE-OPENED at W33 close; W34-close is formal evaluation point)
+- W34 Rule F fresh ledger opens at 0 Q (weekend Sat+Sun 8-fire block carried 0 Q cumulative)
+
+---
 ## 2026-12-26 14:09 ET — **Sat Market-Close EOD (NYSE CLOSED — WEEKEND / SCHEDULER OFF-DAY FIRE) — NO-OP / Q CONSERVED**
 
 **Session**: market-close.md fired `trig_01QVmaMLV1tGNmyQ7mXz7TuT` ("Bull — Market Close EOD") Sat 12/26 19:08 UTC / **14:09 ET**. MC cron `0 15 * * 1-5` Mon-Fri; **Saturday fire = 4th scheduler off-day anomaly today** (companions: Sat pre-market 05:06 ET + Sat MO 07:32 ET + Sat midday 11:01 ET). NYSE CLOSED Sat weekend. Branch `claude/epic-davinci-bdvrtc`.
