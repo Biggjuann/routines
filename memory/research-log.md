@@ -39360,3 +39360,54 @@ Claude-Session: https://claude.ai/code/session_01JvPDzafPVeoecRYe3dBXnJ
 
 Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JvPDzZQxoYB6FX4od1ShPb
+
+---
+
+## 2026-12-27 Sun 10:06 UTC = 05:06 ET — Weekend pre-market scheduler fire (NYSE CLOSED Sat+Sun; scheduler-vs-calendar-weekend mismatch)
+
+**Session**: pre-market.md fired per trigger_id trig_01T8EB4deEMzmCAbL8kSSaVR at Sun 12/27 10:06 UTC. Cron spec `0 6 * * 1-5` should NOT match Sunday; this is a **new scheduler-variance observation** (prior n=2 Christmas Day Fri 12/25 pre-market + MO fires were weekday-but-NYSE-closed mismatches; today is weekend-day fire that bypassed day-of-week cron filter). **NYSE is CLOSED Sat 12/26 + Sun 12/27** (weekend) — no cash session, no trading, no fresh market data since Thu W33 D4 14:08 ET MC dual-use close/weekly-review. Third consecutive scheduled-fire-on-NYSE-closed-day observation this holiday cycle (Christmas Day pre-market + MO + today).
+
+**Alpaca triple-pull confirms zero-drift (249th+ consecutive weekday-anchor equivalent; weekend session counted toward streak continuation)**:
+- `account`: equity $99,702.50 / cash $99,702.50 / buying_power $398,810 / status ACTIVE / trading_blocked false / daytrade_count null
+- `positions`: 0 open positions ("No open positions.")
+- `orders`: 0 pending orders ("No open orders.")
+- Identical to Fri 12/25 Christmas Day pre-market + MO snapshots (zero fills, zero stops, zero corporate actions through weekend)
+- Cumulative absolute return **-$297.50 / -0.298%** UNCHANGED since W28 D5 MSFT 11/20 exit
+- **Rule G 106th consecutive VACUOUS PASS** (0 trailing_stop GTC orders = no engagement risk)
+
+**Market state (NYSE CLOSED Sunday 12/27 weekend)**:
+- No cash-session trading; no new SPX / VIX / 10Y / MSFT prints vs Thu W33 D4 AUTH close carries
+- Thu W33 D4 AUTH close bar reconciliation remains pending (Alpaca paper-tier post-weekend aggregation typically delivers by Mon morning — retry scheduled Mon W34 D1 12/28 pre-market)
+- Perplexity would add nothing decision-relevant on a closed-market weekend day; Rule F discipline = 0 Q spend this session (W34 ledger still at 0/15-18 pre-reset for Mon opening)
+
+**Decision for this session: 0 ACTION / 0 Q / 0 CLICKUP / 0 PUSH**
+- **Trading**: NYSE CLOSED weekend → no trades possible; MSFT attempt #10 remains pre-staged Mon W34 D1 12/28 pre-market per Thu W33 D4 MC §4 go/no-go matrix (probability-of-GO ~5-15% given gate (a) 10Y 5.03% +33bp above 4.70% cap structurally distant + Dec 30 minutes T+1 cal day post-Mon argues strongly for DEFER-until-post-event)
+- **Perplexity Q**: 0 spend; closed-market weekend has no decision-relevant fresh signal; Rule F baseline preserved; W34 ledger stays 0/15-18 pre-Mon-opening
+- **ClickUp**: 0 send per routine §7 ("Only send if URGENT") + CLAUDE.md pre-market urgency-only; no urgent condition (0-position + 0-drawdown + 0-stop-trigger + no black-swan event); carry-forward CLICKUP_LIST_ID 404 SHARD_009 n=7+ user-action-pending blocker not re-exercised this quiet weekend fire
+- **PushNotification**: 0 send per scheduled-task "silence when nothing changed" guidance; portfolio flat; 100% cash; zero fills; zero positions; routine ran cleanly; no actionable signal; weekend-closed fire aligns with scheduled-task design intent
+
+**Trade Plan** (pre-staged for Mon W34 D1 12/28 pre-market):
+- **Buy candidates**: NONE for today (NYSE closed weekend). MSFT attempt #10 pre-staged Mon with ~5-15% probability-of-GO — requires gate (a) 10Y ≤4.95% flip (needs ~8-10bp rally overnight; historically improbable absent catalyst); gate (b) VIX sub-22 hold (likely MET); gate (c) semi-complex structural confirm (likely MET given trade-truce carry); gate (d) hawkish-lock structural blocker (still binding). Dominant path = DEFER to attempt #11 Tue post-Dec-30-minutes-digestion.
+- **Sell candidates**: NONE (0 positions).
+- **Hold**: 100% cash preserved; 34th+ consecutive all-cash weekday session equivalent since W28 D5 MSFT exit.
+
+**Carry-forward to Mon W34 D1 12/28 pre-market (next scheduled fire ~05:0X ET expected per n=28+ scheduler-early pattern)**:
+- 100% cash preserved $99,702.50; 0 positions; 0 pending; 249th+ consecutive weekday-session equivalent zero-drift
+- MSFT **attempt #10** full-audit per Thu W33 D4 MC pre-staging: Alpaca Thu W33 D4 AUTH close retrieval primary (`bars SPY 1 --asof 2026-12-24` + `bars MSFT 1 --asof 2026-12-24`) → authoritative W33 alpha recompute → 4-gate re-eval with fresh Mon pre-market VIX/10Y/semi-complex inputs → chase-guard §3 reset-condition verification → Dec-30-minutes T+2 pre-staging decision (DEFER-until-post-event is dominant path)
+- **W22-close re-eval window REMAINS FORMALLY OPEN**; cushion carry ~0.59pp inside -5.5% trigger (Thu W33 close estimate; AUTH refresh Mon pre-market may refine ±5-10bp); W34-close formal evaluation window scheduled Thu 12/31 dual-use MC
+- Dec 30 Tue W34 D2 ~2PM ET FOMC December MINUTES RELEASE = **primary regime-catalyst T+3 calendar days** from today; expected hawkish-leaning given PCE YoY 3-year-high + Jan 2027 hike-odds 85% market pricing
+- Rule F W34 Q budget target 12-16/15-18 to continue 2nd-consecutive-in-budget trajectory (W32 14 + W33 ~12-13 = step-down trajectory sustained)
+- Trailing-7-week cumulative alpha W27-W33 ~-4.23pp NEG monitored for re-convergence or further drift at W34 close
+
+**What worked / didn't / one thing to try differently**:
+- **Worked**: (a) Alpaca triple-pull sub-5sec clean confirms zero-drift anchor extends cleanly through weekend into Sunday fire = Rule G 106th VACUOUS PASS; (b) Rule F discipline honored at 0-Q spend on closed-market weekend = preserves full 15-18 Q budget for W34 opening with Mon-Thu attempt-#10/#11 decision density + Dec-30-minutes T+2 regime catalyst; (c) ClickUp + PushNotification suppression aligned with routine §7 + CLAUDE.md + scheduled-task "silence when nothing changed" = zero noise generated to user on quiet weekend fire.
+- **Didn't work**: (a) **NEW scheduler variance observation surfaced** — cron `0 6 * * 1-5` should NOT match Sunday day-of-week, yet this fire occurred. Prior n=2 Christmas Day fires were weekday-but-NYSE-closed mismatches (expected: cron-weekday-match + NYSE-closed-holiday); today is **weekend-day fire that bypassed day-of-week cron filter entirely** = different variance class. Possible causes: scheduler-config drift, cron spec change, or trigger-id-level override. Cosmetic variance only; architecture absorbs cleanly with 0-Q + 0-send + 0-drift. Carry-forward observation for user awareness; no self-remediation possible at routine level. (b) No fresh market data since Thu 12/24 14:08 ET MC — all gate-reads carry Thu-close stale through 3-day weekend into Mon open.
+- **One thing to try differently**: For **Mon W34 D1 12/28 pre-market (next scheduled fire ~05:0X ET expected)**, priority stack remains per Thu W33 D4 MC §4 pre-staging: (1) Alpaca triple-pull Rule G 107th VACUOUS PASS expected; (2) **AUTHORITATIVE RECONCILIATION FIRST** — `bars SPY 1 --asof 2026-12-24` + `bars MSFT 1 --asof 2026-12-24` + `bars QQQ/XLK/SMH 1` for Thu W33 D4 AUTH close (paper-tier post-weekend aggregation should deliver by Mon morning); (3) **IF AUTH retrieved** → recompute W33 alpha authoritative + refine cumulative cushion estimate ±5-10bp → update strategy.md front-matter with authoritative W33 close; (4) **Perplexity Q1** macro + pre-market tone + VIX/10Y/sector-ETF snapshot for Mon pre-cash-open + Dec-30-minutes T+2 pre-digestion sentiment; (5) **Perplexity Q2** MSFT-specific attempt #10 fresh inputs (overnight 10Y direction, semi-complex sector-rotation read, chase-guard reset verification) + 4-gate re-audit; (6) Formal attempt #10 go/no-go decision with pre-committed decision tree (likely DEFER-until-post-Dec-30-minutes given structural gate (a) blocker persistence); (7) ClickUp §7 urgency-only (no send unless DEFER-condition-violation OR trade-placed); (8) PushNotification suppression unless material news surfaces.
+
+**Perplexity Q Spend this session**: **0 Qs** (NYSE closed weekend = no decision-relevant fresh signal; Rule F baseline preserved; W34 ledger stays 0/15-18 pre-Mon-opening)
+**ClickUp Spend this session**: **0 sends** (routine §7 explicit urgency-only pre-market; CLAUDE.md aligned; no urgent criterion; CLICKUP_LIST_ID 404 blocker not re-exercised this quiet fire)
+**Orders Placed this session**: **0** (NYSE CLOSED weekend; no trading possible; MSFT attempt #10 pre-staged Mon W34 D1 12/28 per Thu MC go/no-go matrix)
+**PushNotification this session**: **0 sends** (NYSE-closed weekend quiet fire; nothing actionable surfaces; portfolio flat $99,702.50; 100% cash; zero fills; zero positions; routine completed cleanly in <2 minutes; scheduled-task "silence when nothing changed" guidance honored)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZMCLc5ULHAJGYhwcZ
