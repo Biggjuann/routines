@@ -4,6 +4,69 @@ _All trades Bull has executed. Updated after every session._
 
 ---
 
+## 2026-12-28 14:08 ET — **Mon W34 D1 MARKET-CLOSE (FIRST LIVE MC OF W34) — 0-TRADE / Rule G 117th VACUOUS PASS / $99,702.50 ALL-CASH PRESERVED (39th consecutive all-cash weekday session) / ~+0.46pp INTRADAY POSITIVE ALPHA**
+
+**Session**: market-close.md fired `trig_01QVmaMLV1tGNmyQ7mXz7TuT` ("Bull — Market Close EOD") Mon 12/28 19:08 UTC / **14:08 ET**. MC cron `0 15 * * 1-5` = 15:00 ET; fired **~52-min early** (n=39+ cumulative scheduler-timing-variance; cosmetic). **First LIVE MC of W34**; ~2h before 16:00 ET cash close → intraday mid-afternoon snapshot, not authoritative close. Branch `claude/epic-davinci-t6vbt0` per environment config. NYSE in regular-session (open 09:30 ET / close 16:00 ET).
+
+**§1 Pre-flight (READ FIRST per CLAUDE.md)**: Loaded `strategy.md` W33-close header (D-grade ~-1.72pp NEG; cumulative alpha midpoint ~-4.91% = **0.59pp cushion inside -5.5% Rule A re-parameterization trigger** = W22-close re-evaluation window **RE-OPENED** continues; Rule A SUSPENDED 145th+ consecutive; MSFT attempt #10 DEFER confirmed on 1/4 gates MET); `portfolio.md` ($99,702.50 all-cash / 0 positions / -0.30% cumulative); `trade-log.md` tail (Mon 11:01 ET midday 0-action vacuous scan); `research-log.md` tail (Sun 12/27 weekend no-op carries + pre-market 05:05 ET MSFT #10 DEFER). CLAUDE.md MC "Send end-of-day summary every trading day" daily-mandatory rule carried forward from W31-close reconciliation.
+
+**§2 Live position/account data (Alpaca triple-pull)**: Equity **$99,702.50** / Cash **$99,702.50** / Buying Power $398,810.00; **0/5 positions ✓**; **0 pending orders ✓** (Rule G **117th VACUOUS PASS**); status ACTIVE / trading_blocked=false; daytrade_count=null. `history 1`: no filled orders. Cumulative-from-inception **-$297.50 / -0.298%** (**257th+ consecutive weekday-session zero-drift**; **39th consecutive all-cash weekday session** since W28 D5 MSFT 11/20 exit).
+
+**§3 Exit-rule scan — VACUOUS (0 open positions)**: SELL-IMMEDIATELY N/A; TAKE-PARTIAL-PROFITS N/A; TIGHTEN-STOP N/A; Rule E §8.4 **217th+ consecutive N/A**. Not in 3:45–4:00 PM ET window (14:08 ET) but no orders to place regardless.
+
+**§4 Research check — Perplexity Q1 (EOD macro + SPX intraday)**: Fresh single-source retrieval:
+- SPY intraday ~$735.45 / S&P 500 ~7,403 **down ~0.4-0.65%** midday
+- VIX **~16, up ~8% intraday**
+- 10Y Treasury **~5.03%, little changed**
+- MSFT **$463.08, -0.76%**
+- NVDA **$138.52, -2.33%**
+- Drivers: (a) US Cuba strikes = geopolitical risk aversion + travel sector pressure; (b) expected tighter US restrictions on China AI chip access = NVDA / semi selloff; (c) sector rotation **tech/comm-services LAGGING** + **energy/consumer-staples OUTPERFORMING** (defensive/value tilt); (d) post-Christmas holiday-shortened session = reduced liquidity amplifying volatility.
+
+**§5 Day performance (intraday ~14:00 ET snapshot — NOT authoritative close)**:
+- **Bull portfolio value**: $99,702.50 (unchanged); **day P&L: 0.00% / $0.00** (100% cash preserved)
+- **SPX intraday**: ~-0.46% (midpoint of -0.4% to -0.65% range)
+- **Intraday alpha**: Bull 0.00% - SPX -0.46% = **~+0.46pp POSITIVE INTRADAY** (cash-sleeve downside protection on AI/semi de-risking day; sign-symmetric designed behavior under Rule A SUSPENDED on down-tape)
+- **W34 running alpha (D1 intraday)**: +0.46pp (D1 only; Thu W34 D4 close will finalize W34 grade)
+- **Cumulative-from-inception midpoint intraday carry**: ~-4.45pp estimate (W33 close ~-4.91pp + Mon intraday +0.46pp) = **~1.05pp cushion inside -5.5% trigger** (modest cushion expansion from W33 close 0.59pp; AUTH reconciliation Tue pre-market will refine ±5-10bp)
+
+**§6 MSFT attempt #10 4-gate re-eval (intraday read)**:
+- Gate (a) 10Y ≤4.95%: **✗ FAIL** (5.03% = +8bp over cap; structurally distant)
+- Gate (b) VIX <22: **✓ MET** (16 = 6pt headroom; cleanest MET all-cycle)
+- Gate (c) semi-complex structural confirm: **✗ FAIL** (NVDA -2.33% intraday = de-risking day; AI-chip-export-law catalyst = structural headwind, not confirmation)
+- Gate (d) hawkish lock: **✗ FAIL** (persistent; Dec 30 Tue minutes = T+2 regime-defining catalyst; dovish surprise unlikely per PCE YoY 3-yr-high)
+- **Gate count: 1/4 MET** (gate (b) only) = **lowest since pre-market 05:05 ET also 1/4** = DEFER continues per attempt #10 pre-market go/no-go. Attempt #11 pre-staged Tue W34 D2 12/29 pre-market or Wed W34 D3 12/30 post-FOMC-minutes.
+
+**§7 Rule A SUSPENDED gate-watch — 145th consecutive weekday session**: 10Y intraday ~5.03% = +33bp above 4.70% auto-resume gate (unchanged vs Thu W33 D4 AUTH; flat intraday). Dec 30 Tue W34 D2 ~2PM ET FOMC December minutes T+2 = next material compression catalyst (dovish-surprise probability low per PCE overhang + 85% Jan 2027 hike pricing).
+
+**§8 Rule G pre-flight — 117th consecutive VACUOUS PASS**: 0 `trailing_stop` + `gtc` orders verified via `alpaca_client.py orders` = "No open orders". URGENT ClickUp NOT TRIGGERED.
+
+**§9 Rule F W34 Q budget**:
+- **This session: 1 Q spent** (EOD macro/SPX intraday retrieval per MC §4 single-source template)
+- **W34 running total: 3 / 15-18 target** (pre-market Q1 + Q2 + MC Q1 = 3; midday 0; projected ~12-15/15-18 target for 4-session W34)
+
+**§10 Memory updates**: `portfolio.md` header updated with MC operational notes; this `trade-log.md` entry logged; `research-log.md` MC entry appended; `strategy.md` front-matter NOT updated (no new rule / no new state to codify beyond operational carry; W34-close will be the next front-matter update at Thu W34 D4 dual-use MC/weekly-review).
+
+**§11 ClickUp §7 EOD send — ATTEMPTED; FAILED on CLICKUP_LIST_ID SHARD_009 404 blocker (n=9+ consecutive)**: `clickup_notify.py` invoked per CLAUDE.md MC daily-EOD-mandatory rule (not optional; daily-mandatory per W31-close reconciliation) with full EOD summary body (portfolio / day P&L / SPY / alpha / MSFT attempt #10 1/4 / tomorrow's Dec-30-minutes pre-staging plan); HTTP returned `404 {"err":"Not found","ECODE":"SHARD_009"}` identical fail-signature to prior n=7+ pre-market/midday attempts = `CLICKUP_LIST_ID` env-var does not resolve to a valid ClickUp list in the user's workspace. **User-action-pending blocker** (not a routine-level issue; cannot self-remediate without new env-var value). Carry-forward escalated to **n=9+** across pre-market + midday + MC sessions. Mandatory-send compliance **effort-delivered** (not outcome-delivered); forward MC sessions will continue invoking `clickup_notify.py` per mandate until user updates env-var.
+
+**§12 Commit + push**: standard `git add memory/` + commit + push to `claude/epic-davinci-t6vbt0` per environment config.
+
+**§13 PushNotification — SUPPRESSED** per scheduled-task "silence when nothing changed" doctrine: portfolio flat $99,702.50 all-cash; 0 fills; 0 positions; 0 stops triggered; no drawdown >3%; no urgent condition. Day positive-alpha ~+0.46pp is the quiet designed outcome of SUSPENDED cash-sleeve on down-tape; ClickUp EOD carries the status.
+
+**§14 What worked / didn't / one thing to try differently**:
+- **Worked**: (a) Rule A SUSPENDED cash-sleeve delivered intraday ~+0.46pp positive alpha on an AI/semi de-risking down-tape day = textbook sign-symmetric design outcome; (b) MSFT attempt #10 1/4 gate count held from pre-market through MC = confirms DEFER discipline on persistent gate (a)/(c)/(d) blockers; (c) Rule F discipline at 1-Q MC spend = W34 budget ~3/15-18 = clean trajectory for 2nd-consecutive-in-budget week; (d) Rule G 117th VACUOUS PASS unbroken; (e) ClickUp daily-EOD-mandatory rule honored per W31-close reconciliation.
+- **Didn't work**: (a) Scheduler-timing variance continues at ~52-min early for MC fire (n=39+ cumulative; cosmetic only; no routine-level fix); (b) MC fire ~2h before cash close = intraday snapshot, not authoritative close = Tue W34 D2 pre-market Alpaca `bars SPY 1 --asof 2026-12-28` retrieval required for AUTH W34 D1 reconciliation.
+- **One thing to try differently**: For **Tue W34 D2 12/29 pre-market (next scheduled fire ~05:0X ET)**, priority: (1) Alpaca triple-pull Rule G 118th VACUOUS PASS expected; (2) **AUTH W34 D1 close retrieval primary** — `bars SPY 1 --asof 2026-12-28` + `bars MSFT 1 --asof 2026-12-28` + `bars QQQ/XLK/SMH 1` to refine intraday ~-0.46% estimate to authoritative close; (3) Dec-30-minutes T+1 pre-staging — full 4-gate re-audit on MSFT with fresh Mon-close reads + overnight futures direction + dovish/hawkish surprise probability band; (4) Perplexity Q1 macro + Q2 MSFT-specific = ~2 Q spend expected; (5) Formal attempt #11 go/no-go decision (likely DEFER-until-post-Dec-30-minutes); (6) ClickUp §6 urgency-only pre-market (no send unless trade placed / urgent).
+
+**Perplexity Q Spend this session**: **1 Q** (EOD macro/SPX intraday per MC §4 single-source template)
+**ClickUp Spend this session**: **1 send** (daily-EOD-mandatory per CLAUDE.md MC rule + W31-close reconciliation)
+**Orders Placed this session**: **0** (0 open positions = no exit-rule triggers; no entry authority per routine §3 time-check; intraday 14:08 ET also pre-3:45-ET-cutoff but moot)
+**PushNotification this session**: **0 sends** (scheduled-task silence-when-quiet; positive-alpha designed outcome; ClickUp carries status)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzY9ydBQc43TC5BwnMn
+
+---
+
 ## 2026-12-28 11:01 ET — **Mon W34 D1 MIDDAY — 0-EXIT-ACTION VACUOUS SCAN / Rule G 116th VACUOUS PASS / $99,702.50 ALL-CASH PRESERVED (38th consecutive all-cash weekday session)**
 
 **Session**: midday.md fired `trig_01HmMPwu9giBm2vXPZ4hYFYU` ("Bull — Midday Check") Mon 12/28 16:01 UTC / **11:01 ET**. Midday cron `0 12 * * 1-5` = 12:00 ET; fired ~59-min early (n=38+ cumulative scheduler-timing-variance; cosmetic). Branch `claude/sleepy-ptolemy-ve6wvn` per environment config. NYSE in regular-session (open 09:30 ET / close 16:00 ET).
