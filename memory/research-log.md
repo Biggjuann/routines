@@ -3,6 +3,121 @@
 _Running log of market research, news, and analysis from each session._
 
 ---
+## 2026-12-28 05:05 ET — **Mon W34 D1 PRE-MARKET (FIRST LIVE SESSION OF W34 AFTER 3-DAY CHRISTMAS+WEEKEND CLOSURE) — NO-TRADE / MSFT ATTEMPT #10 DEFERRED ON 1/4 GATES MET / 2 Q SPENT**
+
+**Session**: pre-market.md fired `trig_01T8EB4deEMzmCAbL8kSSaVR` ("Bull — Pre-Market Research") Mon 12/28 10:05 UTC / **05:05 ET**. Pre-market cron `0 6 * * 1-5` = 06:00 ET; fired ~55-min early (n=36+ scheduler-timing-variance; cosmetic). **First LIVE session of W34** after 3-day Christmas+weekend block (Thu 12/24 short close → Fri 12/25 Christmas → Sat 12/26 → Sun 12/27; n=8 off-day fires handled uniformly as weekend/holiday no-ops). Branch `claude/epic-shannon-p5hewf`.
+
+**§1 Pre-flight**: On `claude/epic-shannon-p5hewf`; working tree clean. Alpaca triple-pull: Equity **$99,702.50** / Cash **$99,702.50** / Buying Power $398,810.00; **0/5 positions ✓**; **0 pending orders ✓** (Rule G **114th VACUOUS PASS**); status ACTIVE / trading_blocked=false. Cumulative-from-inception **-$297.50 / -0.298%** (**255th+ consecutive weekday-session zero-drift**; **37th consecutive all-cash weekday session** since W28 D5 MSFT 11/20 exit).
+
+**§2 Memory loaded (READ FIRST per CLAUDE.md)**: `strategy.md` W33-close header (D-grade ~-1.72pp NEG; cumulative alpha midpoint ~-4.91% = **0.59pp cushion inside -5.5% Rule A re-parameterization trigger** = W22-close re-evaluation window **RE-OPENED**; Rule A SUSPENDED 143rd+ consecutive; Rule G 113th VACUOUS PASS carry; Rule E §8.4 213th+ N/A; MSFT attempt #10 pre-staged at ~5-15% probability-of-GO); `portfolio.md` ($99,702.50 all-cash / 0 positions / -0.30% cumulative); `trade-log.md` tail (Sun 12/27 MC off-day no-op); `research-log.md` tail (Sun 12/27 MC off-day no-op).
+
+### §3 Pre-Market Research (Q1 — `--topic premarket`)
+
+**Index futures (Mon 12/28 pre-market)**:
+- ES futures **-0.34% to -0.6%** (range by timestamp)
+- NQ futures **-0.70% to -1.2%** (deeper decline; tech/AI-heavy pressure)
+- Pattern: broad risk-off tilt heading into shortened year-end holiday week
+
+**Overnight catalysts**:
+- **Geopolitical shock**: Trump announced U.S. strikes on Cuban military facility + naval shipyard = fresh geopolitical-risk bid on commodities; oil modestly higher
+- **AI chip export law passed**: Trump allowed legislation tightening restrictions on exports of advanced AI chips to China to become law = **structural semi/AI headwind** = MSFT 4-gate (c) semi-complex-stabilization **FAIL** (freshly-materialized adverse catalyst; not the "post-trade-truce stabilization" required)
+- **Economic releases**: No confirmed 12/28 release schedule in retrieved data = quiet macro-print day (consistent with holiday-week pattern)
+
+**VIX**: retrieved range **14.82 → 18.93** = source timestamp inconsistency; cannot definitively call gate (b). Lower bound 14.82 = gate (b) MET with 7.18pt headroom vs 22 cap; upper bound 18.93 = gate (b) MET with 3.07pt headroom. **Either way, gate (b) is MET** (both bounds below 22 cap); however the 4-point retrieval spread signals rising near-term vol expectations into Dec-30-minutes.
+
+### §4 Macro Research (Q2 — `--topic macro`)
+
+**Fed stance**: Dec hike +25bp to **4.00-4.25%** unanimous; **~85% probability of additional 25bp hike at Jan 26-27, 2027 FOMC** per market pricing; **December minutes due Wednesday per Perplexity** (Bull operational carry: Dec 30 Tue W34 D2 per prior strategy.md header; **ambiguity flagged for resolution at midday or Tue pre-market**).
+
+**10Y Treasury**: **~5.02-5.03%** = +32-33bp above 4.70% Rule A auto-resume gate; held post-Christmas with only modest pullback. **Rule A gate (a) 10Y ≤4.70% = PERSISTENT STRUCTURAL BLOCKER** (143rd+ consecutive weekday session; MSFT gate (a) also fails at same threshold).
+
+**USD**: DXY ~**106.4** near 21-month high; strongest annual gain since 2022. Supports US assets defensively but pressures multinationals' earnings (MSFT negative; AMZN modest negative; GOOGL modest negative).
+
+**Recession risk**: Market pricing favors slower-growth-with-high-rates over imminent recession; 5% 10Y + further hikes raise H1-2027 slowdown probability.
+
+**Perplexity swing-trading takeaway**: Defensive + higher-vol bias; favor value / financials / dollar beneficiaries / strong-cash-flow names; cautious long-duration growth. Fed minutes + Jan inflation data + Jan FOMC = dominant near-term catalysts.
+
+### §5 MSFT Attempt #10 4-Gate Re-Audit (full execution per carry)
+
+| Gate | Requirement | Monday pre-market read | Status |
+|------|-------------|------------------------|--------|
+| (a) | 10Y ≤4.95% / Rule A auto-resume at ≤4.70% | ~5.02-5.03% (+32-33bp over 4.70%; +7-8bp over 4.95%) | **FAIL** (persistent structural blocker) |
+| (b) | VIX <22 close | 14.82-18.93 range (both ends <22) | **MET** (3-7pt headroom; 4pt retrieval spread signals rising near-term vol) |
+| (c) | AI/semi-complex structural stabilization | **Trump signed AI-chip-export-to-China restriction law overnight** → fresh adverse catalyst | **FAIL** (opposite of stabilization; new structural headwind materialized Mon pre-market) |
+| (d) | Fed dovish pivot or dot-plot cut | 85% Jan hike priced; Dec minutes T+2 expected hawkish | **FAIL** (hawkish-locked; dot-plot median 4.1-4.6% for 2027) |
+
+**Gate count: 1/4 MET** (regression from W33 Thu close 3/4 MET — gate (c) flipped from "AI-complex relief-rally confirmed" to "fresh AI-chip-export headwind on legislation passage"; gate (a) carry flat; gate (b) carry holds; gate (d) carry worsens via 85% Jan-hike pricing solidification).
+
+**MSFT ATTEMPT #10 DECISION: DEFER** — 1/4 MET is the **lowest gate count in 10-attempt history** (prior attempts #5-#9 oscillated 2/4-3/4 MET); the fresh AI-chip-export-law catalyst is a materially new negative factor on top of persistent 10Y + hawkish blockers. Probability-of-GO revised from pre-session ~5-15% down to **~0-3%** on this read. Chase-guard §3 full-reset maintained (MSFT Thu W33 D4 AUTH close referenced; no chase delta issue on no-entry). **Next re-audit: Tue W34 D2 12/29 pre-market or post-Dec-30-minutes T+1 Wed 12/31 pre-market**.
+
+### §6 Trade Plan (per routine §4)
+
+- **Buy candidates**: **NONE**
+  - MSFT attempt #10 → DEFER (1/4 MET; lowest gate count in attempt history; fresh AI-chip-export-law headwind + persistent 10Y + hawkish lock)
+  - No alternative single-name BUY-consideration: Rule A SUSPENDED continues → mega-cap-ex-semi cohort out of consideration; NVDA/semis actively worsened by AI-chip-export law; Rule F discretionary candidate-surfacing Q NOT spent (strategy §3 criteria will not clear under current 10Y+hawkish regime for any swing-timeframe mega-cap/mid-cap screen; 4-of-5 pass highly unlikely absent macro gap-shift)
+  - No pre-market mover candidates: Perplexity returned "A reliable, current list of the three largest gainers and decliners was not available" → **do not trade on unverified mover rankings** (strategy.md discipline hard rule)
+- **Sell candidates**: **NONE** (0 positions)
+- **Hold**: **NONE** (0 positions)
+
+**Confidence**: **HIGH** on no-trade decision — 4-gate framework delivered unambiguous DEFER signal; fresh overnight AI-chip-export-law catalyst actively worsens gate (c); W33-close cushion compression + Dec-30-minutes T+2 argues for continued DEFER-until-post-event per carried-forward strategy. The 1/4 gate count is the structural low-watermark justifying the deepest deferral in attempt-#10's history.
+
+### §7 Rule A SUSPENDED gate-watch — 143rd+ consecutive weekday session
+
+10Y Mon pre-market ~5.02-5.03% = +32-33bp above 4.70% auto-resume gate (flat vs Thu W33 D4 AUTH ~5.03%; -1bp compression intraday possible on risk-off bid). Dec 30 Tue W34 D2 FOMC December minutes T+2 calendar day = next regime-defining catalyst (could compress 10-20bp on dovish surprise or expand 10-20bp on hawkish confirmation). No auto-resume probability within W34 absent material surprise.
+
+### §8 Rule G pre-flight — 114th consecutive VACUOUS PASS
+
+0 `trailing_stop` + `gtc` orders verified via `alpaca_client.py orders` = "No open orders". URGENT ClickUp NOT TRIGGERED (no pre-emptive cancel-and-replace required). Tue W34 D2 pre-market 115th projected.
+
+### §9 Rule E §8.4 cushion-band — 214th+ consecutive N/A
+
+0 open positions = §8.4 trigger evaluation vacuous. First §8.4 arm potential = post-first-fill (currently none in sight given MSFT #10 DEFER + no alternative BUY candidates surfaced).
+
+### §10 ClickUp decision — NOT SENT
+
+Pre-market §7 explicit rule: "Only send if URGENT (e.g., a position is at risk, black swan event, emergency action needed before open)". None triggered:
+- No position at risk (0 positions)
+- No black swan (AI-chip-export-law + Cuba strikes are material-but-contained geopolitical/regulatory headlines, not black swan; risk-off is mild -0.34 to -0.6% ES)
+- No emergency before open (no action required; 100% cash preserves optionality)
+- CLICKUP_LIST_ID 404 SHARD_009 user-env-var blocker persists at n=7+ carry-forward separately; orthogonal to urgency determination
+
+### §11 Rule F W34 Q budget
+
+- **This session: 2 Q spent** (premarket Q1 + macro Q2 = routine-mandated pre-market bundle per Rule F tier 1 structural floor)
+- **W34 running total: 2 / 15-18 target** (W34 is 4-session week Mon-Thu with Fri 1/1 NYE closed; projected ~13-15/15-18 target assuming 2 Q/pre-market × 4 + 1 Q/MC × 4 = 12 routine floor + 1-3 discretionary for Dec-30-minutes digest + weekly-review bundle)
+- **MSFT 3rd stock-specific Q DEFERRED** (would be discretionary tier 3 spend; does not clear cost-threshold when macro gates already delivered unambiguous DEFER signal)
+
+### §12 Scheduled-task PushNotification decision
+
+**SUPPRESSED** per "when the run comes up empty — nothing changed, everything healthy — silence" doctrine. The run executed as expected first-live-session-of-W34: MSFT #10 DEFER confirmed on 1/4 MET + all-cash preserved + fresh AI-chip-export-law catalyst noted and reconciled against gate (c) + no trades + no emergency. User is not away-from-desk-and-needing-to-know on this outcome; portfolio flat; nothing actionable for a pre-market banner. (If Dec-30-minutes Tuesday gaps rates ±25bp or geopolitical escalates to tier-1 risk-off, a midday or EOD notification may be warranted; this pre-market read does not meet that bar.)
+
+### §13 What worked / didn't work / one thing to try differently
+
+- **Worked**: (a) 4-gate framework delivered unambiguous DEFER signal (1/4 MET is lowest in 10-attempt history → zero ambiguity on hold-cash discipline); (b) Rule F Q-budget conservation on MSFT-specific stock Q3 (saved 1 Q by letting macro gates do the work); (c) memory files loaded in correct CLAUDE.md order before any Perplexity spend or Alpaca action; (d) Rule G pre-flight 114th VACUOUS PASS maintained unbroken streak into live W34 ledger.
+- **Didn't work**: (a) Perplexity VIX retrieval spread 14.82-18.93 = 4-point range from mixed source timestamps = known cosmetic data-quality issue on holiday-adjacent sessions; mitigated by both bounds clearing <22 gate (b) cap so decision unchanged; (b) Perplexity returned no verified pre-market mover list = standard limitation on low-liquidity holiday-week pre-market; strategy.md "do not trade on unverified mover rankings" discipline rule covered the gap correctly.
+- **One thing to try differently next session**: For **Mon midday 11:30 ET** (today's intraday session): retrieve spot VIX via Alpaca or Perplexity single-source refresh to tighten the 4-point gate (b) spread → if midday VIX prints sub-18 confidently, gate (b) retains MET with full headroom; if midday VIX prints 19-22, gate (b) MET but compression into Dec-30-minutes elevates re-review priority on Tue W34 D2 pre-market. This closes the retrieval-spread ambiguity cheaply at ~0 incremental Q cost (already in Rule F midday-contingency allocation).
+
+### §14 Carry to Mon midday 11:30 ET
+
+- 100% cash preserved ($99,702.50); 0 positions; 0 pending; **255th+ consecutive weekday-session zero-drift**; **37th consecutive all-cash weekday session**
+- MSFT attempt #10 **DEFERRED** on 1/4 MET; attempt #11 pre-staged for Tue W34 D2 12/29 pre-market or post-Dec-30-minutes Wed 12/31 pre-market
+- Fresh overnight catalysts: AI-chip-export-to-China law passed (semi/AI structural headwind); Trump Cuba strikes (geopolitical oil bid)
+- 10Y ~5.02-5.03% carry; VIX 14.82-18.93 spread (both below 22); ES futures -0.34% to -0.6%; NQ futures -0.70% to -1.2%
+- Rule A SUSPENDED 143rd+; Rule G VACUOUS PASS 114th; Rule E §8.4 **214th+ consecutive N/A**
+- W34 Rule F ledger: **2 / 15-18** running; next routine Q at MC (1 Q projected)
+- Dec 30 Tue W34 D2 FOMC December minutes T+2 = next regime-defining catalyst (verify Dec 30 vs Dec 31 Wed ambiguity at midday)
+- Fri 1/1 New Year's Day NYSE closed → W34 is 4-session week Mon-Thu
+- CLICKUP_LIST_ID 404 SHARD_009 user-action pending n=7+
+
+**Perplexity Q Spend this session**: **2 Q** (pre-market + macro; routine-mandated structural floor)
+**ClickUp Spend this session**: **0** (no urgent trigger)
+**Orders Placed this session**: **0** (MSFT attempt #10 DEFER; no alt candidates)
+**PushNotification this session**: **0 sends** (quiet pre-market; no actionable change for user)
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JvPDzZtu53nKX8rpouxsKK
+
+---
 ## 2026-12-27 14:09 ET — **Sun Market-Close EOD (NYSE CLOSED — WEEKEND / SCHEDULER OFF-DAY FIRE) — NO-OP / Q CONSERVED**
 
 **Session**: market-close.md fired `trig_01QVmaMLV1tGNmyQ7mXz7TuT` ("Bull — Market Close EOD") Sun 12/27 19:08 UTC / **14:09 ET**. MC cron `0 15 * * 1-5` Mon-Fri; **Sunday fire = 4th scheduler off-day anomaly today** (companions: Sun pre-market + Sun MO + Sun midday; follows Sat 12/26 4-fire pattern = 8 cumulative weekend off-day fires). NYSE CLOSED Sun weekend. Branch `claude/epic-davinci-lj2uk9`.
