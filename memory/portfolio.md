@@ -1,6 +1,6 @@
 # Portfolio State
 
-_Last updated: 2026-12-30 07:32 ET (Wed W34 D3 Market-Open — 0-trade / DEFER pre-FOMC-minutes)_
+_Last updated: 2026-12-30 11:01 ET (Wed W34 D3 Midday — vacuous no-action; FOMC minutes 2PM ET not yet released)_
 
 ## Account Summary
 - **Mode**: Paper Trading
