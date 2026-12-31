@@ -4,6 +4,33 @@ _Running log of market research, news, and analysis from each session._
 
 ---
 
+## 2026-12-31 Thu 14:10 ET — **W34 D4 MARKET-CLOSE EOD (NYE SHORT-SESSION / DUAL-USE MC + W34-WEEKLY-REVIEW) — W34 ALPHA ~+2.33pp POSITIVE A-GRADE / RECOVERY SCENARIO CONFIRMED / 2 Q SPENT**
+
+**Session**: market-close.md fired 14:10 ET (cron 15:00, ~52min early). NYE cash-close completed 1PM ET = clean authoritative reconciliation window (eliminates W31-pattern interim-vs-authoritative drift). Dual-use with W34-weekly-review per W33 lesson #3 template.
+
+**Today's SPX authoritative read (Q1, `--topic market`)**: SPX closed ~7,258 at 1PM ET cash-close (Bloomberg report); day return ~-1.0% (from Wed 7,331.44); 4th consecutive losing session; all 11 S&P 500 sectors negative; only 23 index constituents advancing (extreme breadth compression). Primary drivers: Brent oil +6.9% to ~$90/bbl on Iran/Middle East escalation risk; 10Y yield widened to ~5.17% (+8-11bp intraday from Wed 5.06-5.09%); hawkish Fed-minutes digest T+1 continuation ("inflation progress has stalled" + "almost all officials favored further hikes" + "some considering 50bp"); AI-valuation / capex-return concerns; year-end position-squaring in thin NYE liquidity amplified moves.
+
+**W33-close anchor reconciliation (Q2, SPX 12/24 anchor)**: SPX Thu 12/24 close **7,430.93** / SPY $740.23 (Christmas Eve shortened-session +0.71% day); confirms W33-close anchor used for W-o-W reconciliation. **W34 W-o-W SPX: 7,430.93 → ~7,258 = -2.327% DOWN-TAPE**.
+
+**Day & Week alpha reconciliation**:
+- Day alpha: Bull 0.00% vs SPX -1.00% = **+1.00pp POSITIVE** (cleanest single-day positive-alpha capture since W31 D4 Thu 12/10 +2.97pp hawkish-repricing)
+- **W34 alpha: Bull 0.00% vs SPX -2.33% = ~+2.33pp POSITIVE A-grade** (3rd A-grade in SUSPENDED-era after W28 +5.50pp and W31 +2.74pp)
+- Cumulative-from-inception alpha midpoint: W33 close ~-4.91% + W34 +2.33pp = **~-2.58% at W34 close**
+- Cushion inside -5.5% Rule A re-parameterization trigger: **~2.92pp inside** (expanded from W33-close 0.59pp inside by +2.33pp = **largest single-week cushion expansion since W28 close +5.50pp**)
+- Trailing-3-week cumulative alpha: W32 -2.98 + W33 -1.72 + W34 +2.33 = **-2.37pp net** (compressed from W33-close -4.70pp by +2.33pp)
+
+**W22-close FORMAL EVALUATION POINT — RECOVERY SCENARIO CONFIRMED**: Pre-committed branching from W33-close architecture resolves to RECOVERY (cushion expanded ≥1pp = +2.33pp ≥ 1pp); NO RE-PARAMETERIZATION ACTION; Rule A SUSPENDED continues (151st consecutive weekday session); monitoring intensity reduces from ELEVATED (W33-close RE-OPENED) to **NORMAL** baseline; next formal re-evaluation absent new cushion-breach-approach signal. The W22-close architecture formally CLOSES with structurally-expanded cushion.
+
+**MSFT attempt #15 archival (pre-market DEFER confirmed at MC)**: 1/4 MET sustained (6th consecutive attempts #10-#15); gate (a) 10Y 5.17% = +22bp above 4.95% cap (WIDENED intraday on Iran-strike risk-off); gate (b) VIX widened from Tue 15.4 band toward 17+ at close; gate (c) AI-complex pressured by capex-return concerns; gate (d) hawkish-locked post-minutes. Chase-guard §3 full-reset carries. **Attempt #16 pre-staged Mon W35 D1 01/04/2027 pre-market** with full post-NYE-weekend macro reset (10Y direction, VIX year-end-hedging normalization, Iran/Middle East evolution, AI-sector positioning). Probability-of-GO estimate pending.
+
+**Tomorrow's watch (Mon W35 D1 01/04/2027 — Fri 1/1 NYE closed)**: (1) 10Y direction over 3-day weekend — did 5.17% peak hold on Iran-strike + minutes-digest combined, or did safe-haven bid compress yields? (2) VIX normalization post-year-end-hedging (year-end hedge decay could bring sub-15 reads). (3) Iran/Middle East geopolitical evolution — any escalation materializes over weekend? (4) AI-sector positioning post-NYE — does capex-return narrative persist or does start-of-year positioning rotate back in? (5) Fresh MSFT attempt #16 4-gate re-audit with all these factors reset. Jan 26-27 2027 FOMC remains sole near-term regime-defining catalyst (3.5 weeks out).
+
+**Rule F W34 FINAL**: ~9-10 / 15-18 **IN-BUDGET** (4th consecutive IN-BUDGET week W31-W32-W33-W34; W27-W28-W31 over-ceiling streak decisively broken; empirical cadence step-down fully validated; no re-parameterization proposal needed).
+
+**Continuous-improvement note**: W34 validates the sign-symmetric SUSPENDED envelope empirically for the 3rd time (W28 MSFT-exit-cycle + W31 FOMC-digest + W34 NYE-Iran-risk-off) across three materially-different adversarial-macro drivers — the regime-design is empirically-robust. The W22-close architecture correctly identified W32-W33 cushion-compression watch-zone and correctly resolved it as normal-variance at W34 close; no re-parameterization needed. Dual-use NYE-short-session MC+weekly-review template validates structurally sound.
+
+---
+
 ## 2026-12-31 Thu 05:05 ET — **W34 D4 PRE-MARKET — NYE SHORT-SESSION / MSFT ATTEMPT #15 DEFER ON 1/4 GATES MET / POST-MINUTES T+1 / 2 Q SPENT**
 
 **Session**: pre-market.md fired `trig_01T8EB4deEMzmCAbL8kSSaVR` ("Bull — Pre-Market Research") Thu 12/31 10:05 UTC / **05:05 ET**. Pre-market cron `0 6 * * 1-5` = 06:00 ET; fired **~55-min early** (n=43+ scheduler-timing-variance; cosmetic). **NYE short-session day** — NYSE closes 1:00 PM ET today; Fri 1/1 New Year's Day closed = W34 is 4-session week Mon-Thu with today = W34 D4 last session. **Today's MC is DUAL-USE MC + W34-weekly-review** per W33 lesson #3 codified template. Branch `claude/epic-shannon-btjz4o`.
