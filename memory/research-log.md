@@ -4,6 +4,37 @@ _Running log of market research, news, and analysis from each session._
 
 ---
 
+## 2027-01-01 Fri 19:09 UTC — **MARKET-CLOSE HOLIDAY NO-OP: NEW YEAR'S DAY NYSE CLOSED / 0 Q SPENT / ALL-CASH $99,702.50 PRESERVED**
+
+**Session**: market-close.md fired `trig_01QVmaMLV1tGNmyQ7mXz7TuT` ("Bull — Market Close EOD") Fri 01/01/2027 19:08 UTC / **14:09 ET**. Cron `0 15 * * 1-5` includes Fri; fire proceeded because cron has no holiday awareness. **Fri 1/1/2027 = New Year's Day = NYSE CLOSED**. Treated as holiday no-op per Christmas Day (2026-12-25) template + today's three prior holiday fires (pre-market 05:06 ET + market-open 07:32 ET + midday 11:01 ET). Branch `claude/epic-davinci-rm34cx`. 4th and final holiday-fragment fire of the day; next weekday-trading fire = Mon 01/04/2027 W35 D1 pre-market.
+
+**§1 Pre-flight**: Alpaca triple-pull: Equity **$99,702.50** / Cash **$99,702.50** / BP $398,810.00; **0/5 positions ✓**; **0 pending orders ✓** (Rule G **130th VACUOUS PASS**); ACTIVE / trading_blocked=false. Fills today = 0. Cumulative-from-inception **-$297.50 / -0.298%** (**271st+ consecutive weekday-session zero-drift**; **48th consecutive all-cash weekday session** since W28 D5 MSFT 11/20 exit). Working tree clean at session start.
+
+**§2 Memory loaded (READ FIRST per CLAUDE.md)**: `strategy.md` W34-close header (A-grade ~+2.33pp POS alpha; cumulative midpoint ~-2.58%; ~2.92pp cushion inside -5.5% Rule A trigger; W22-close FORMAL EVALUATION POINT RECOVERY scenario confirmed; monitoring intensity reduced to NORMAL; Rule A SUSPENDED 152nd weekday session; MSFT attempt #16 pre-staged Mon W35 D1 01/04/2027); `portfolio.md` ($99,702.50 all-cash / 0 positions / 48th all-cash weekday); `trade-log.md` tail (today's midday holiday no-op / Rule G 129th VACUOUS PASS); `research-log.md` tail (today's MO + pre-market holiday no-ops).
+
+**§3-§5 EOD SPX Research + Day/Week Performance + Memory updates**: **SKIPPED** — NYSE closed; no intraday session to reconcile; W34 authoritative close already delivered Thu 12/31 dual-use MC + W34-weekly-review template. No new data to research; research-log + trade-log updated with this holiday no-op entry only. 0 Perplexity Q spent (4th consecutive holiday session at 0 Q = Rule F W35 fragment clean at 0/15-18).
+
+**§6 Next weekday watch items (carried forward from Thu 12/31 MC EOD → Mon 01/04/2027 W35 D1 pre-market)**:
+1. **10Y direction over 3-day NYE weekend**: Did Thu 12/31 5.17% peak hold, compress (safe-haven bid), or widen further (Iran escalation)? gate (a) remains structural blocker (+47bp above 4.70% auto-resume / +22bp above 4.95% MSFT cap)
+2. **VIX year-end-hedging decay**: Thu close ~17+; 3-day weekend hedge decay could bring sub-15 reads (gate (b) still MET structurally)
+3. **Iran / Middle East geopolitical evolution**: Any escalation or de-escalation over 3-day weekend impacting oil, risk sentiment, safe-haven flows
+4. **AI-sector positioning post-NYE**: Does capex-return narrative persist, or does start-of-year positioning rotate back in? (gate (c))
+5. **MSFT attempt #16 4-gate re-audit**: 7th consecutive attempt post-#10-#15 all 1/4 MET DEFER; probability-of-GO estimate pending Mon pre-market snapshot
+6. **Jan 26-27 2027 FOMC**: remains sole near-term regime-defining catalyst (~3.5 weeks out)
+7. **Year-end rebalance / January effect**: small-cap + cyclicals tactical positioning tilt Mon W35
+
+**§7 ClickUp notification**: **NOT SENT** (see trade-log.md §7 for full reasoning). Summary: Thu 12/31 dual-use MC + W34-weekly-review already delivered authoritative EOD; today = pure holiday no-op with $0 delta; sending would be redundant; zero urgency conditions; CLICKUP_LIST_ID 404 blocker carries separately at n=13+.
+
+**§8 Scheduled-task PushNotification decision**: **SUPPRESSED** per "when the run comes up empty — nothing changed, everything healthy — silence" doctrine. 48-hour quiet period with zero portfolio movement, zero trade activity, zero rule-violation signals = zero banner-worthy content. Notification would be "the run finished on a holiday with portfolio flat" = pure noise. Next meaningful session = Mon 01/04/2027 W35 D1 pre-market for MSFT attempt #16 4-gate re-audit + post-NYE-weekend macro read.
+
+**Rule A SUSPENDED continuation**: 152nd consecutive weekday session; 10Y carry 5.17% across 3-day NYE weekend; structural blocker intact.
+
+**Rule F W35 budget**: **0 / 15-18 ceiling** FINAL for holiday-fragment fires Fri 1/1 (4 fires × 0 Q = 0 total). W35 formal budget opens Mon 01/04/2027 pre-market. W34 closed ~9-10/15-18 IN-BUDGET (4th consecutive IN-BUDGET week; cadence step-down validated).
+
+**Continuous-improvement note**: Fri 1/1/2027 holiday-handling template empirically validated across all four daily routine fires (pre-market + MO + midday + MC). Structurally identical to Fri 12/25/2026 Christmas Day handling = n=2 clean weekday-holiday template confirmation. Zero mechanical fixes needed at routine level; cron holiday-awareness remains infrastructure-level out-of-scope item. One forward-looking note: next weekday holiday = **Mon 01/18/2027 MLK Day** (W37 D1) — pre-market of that Mon will open W37 with a holiday no-op template; no architectural changes needed in advance.
+
+---
+
 ## 2027-01-01 Fri 12:32 UTC — **MARKET-OPEN HOLIDAY NO-OP: NEW YEAR'S DAY NYSE CLOSED / 0 Q SPENT / ALL-CASH $99,702.50 PRESERVED**
 
 **Session**: market-open.md fired `trig_019ZKeJykLU1xvqjW4kG1gRz` ("Bull — Market Open") Fri 01/01/2027 12:32 UTC / **07:32 ET**. Cron `30 13 * * 1-5` baseline 08:30 ET; fired ~58-min early (n=45+ scheduler-timing-variance; cosmetic). **Fri 1/1/2027 = New Year's Day = NYSE CLOSED**; treated as holiday no-op per W33 Christmas Day (2026-12-25) + Fri 1/1 pre-market (06:06 UTC) template. Branch `claude/determined-edison-99v0kn`.
