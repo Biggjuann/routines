@@ -4,6 +4,32 @@ _Running log of market research, news, and analysis from each session._
 
 ---
 
+## 2027-01-01 Fri 10:06 UTC — **HOLIDAY NO-OP: NEW YEAR'S DAY NYSE CLOSED / 0 Q SPENT / ALL-CASH $99,702.50 PRESERVED**
+
+**Session**: pre-market.md fired `trig_01T8EB4deEMzmCAbL8kSSaVR` ("Bull — Pre-Market Research") Fri 01/01/2027 10:06 UTC / **05:06 ET**. Cron `0 6 * * 1-5` includes Fri; fire proceeded because cron has no holiday awareness. **Fri 1/1/2027 = New Year's Day = NYSE CLOSED**. Treated as holiday no-op per Christmas Day (2026-12-25) template: 0 Perplexity Q spend, 0 ClickUp, 0 orders, 0 analysis beyond pre-flight verification. Branch `claude/epic-shannon-k8ip77`.
+
+**§1 Pre-flight**: Alpaca triple-pull: Equity **$99,702.50** / Cash **$99,702.50** / BP $398,810.00; **0/5 positions ✓**; **0 pending orders ✓** (Rule G **127th VACUOUS PASS**); ACTIVE / trading_blocked=false. Cumulative-from-inception **-$297.50 / -0.298%** (**268th+ consecutive weekday-session zero-drift**; **48th consecutive all-cash weekday session** since W28 D5 MSFT 11/20 exit — first weekday of calendar-year 2027).
+
+**§2 Memory loaded (READ FIRST per CLAUDE.md)**: `strategy.md` W34-close header (A-grade ~+2.33pp POS alpha; cumulative midpoint ~-2.58%; ~2.92pp cushion inside -5.5% Rule A trigger; W22-close FORMAL EVALUATION POINT RECOVERY scenario confirmed; monitoring intensity reduced to NORMAL; Rule A SUSPENDED 151st weekday session; MSFT attempt #16 pre-staged Mon W35 D1 01/04/2027); `portfolio.md` ($99,702.50 all-cash / 0 positions / 47th all-cash weekday); `trade-log.md` tail (Thu 12/31 MC 0-trade / dual-use MC + W34-weekly-review); `research-log.md` tail (Thu 12/31 MC EOD W34 close reconciliation).
+
+**§3-§5 Research / Opportunities / Trade Plan**: **SKIPPED** — NYSE closed; no pre-market data to analyze; no trade staging possible; no fundamental shift between Thu 12/31 W34-close and Mon 01/04 W35 D1 open without fresh intervening data. Holiday no-op matches W33 Christmas Day template exactly. Fresh pre-market research + MSFT attempt #16 4-gate re-audit scheduled for Mon 01/04/2027 W35 D1 pre-market (next trading-day fire).
+
+**§6 Watch items carried into Mon W35 D1 01/04/2027 pre-market** (from Thu 12/31 MC EOD):
+1. **10Y direction over 3-day weekend**: Did Thu 12/31 5.17% peak hold on Iran-strike + minutes-digest combined, or did safe-haven bid compress yields? (gate (a) remains structural blocker at 5.17% = +47bp above 4.70% auto-resume gate / +22bp above 4.95% MSFT cap)
+2. **VIX year-end-hedging decay**: Thu close ~17+ on Iran-strike + year-end hedging overlay; weekend hedge decay could bring sub-15 reads (gate (b) still MET)
+3. **Iran/Middle East geopolitical evolution**: Any escalation over 3-day weekend? (gate (c) AI-complex pressure persistence)
+4. **AI-sector positioning post-NYE**: Does capex-return narrative persist or does start-of-year positioning rotate back in?
+5. **MSFT attempt #16 4-gate re-audit**: Probability-of-GO estimate pending; 7th consecutive attempt post-attempts #10-#15 all 1/4 MET DEFER
+6. **Jan 26-27 2027 FOMC** remains sole near-term regime-defining catalyst (~3.5 weeks out)
+
+**§7 ClickUp notification**: **SKIP** per pre-market.md §7 ("Only send if URGENT"); no urgent/black-swan/emergency condition; holiday no-op = zero urgency.
+
+**Rule F W35 budget opens fresh**: 0 / 15-18 ceiling (Q0 spent today = today's pre-market is a 0-Q no-op). W34 closed at ~9-10/15-18 IN-BUDGET (4th consecutive IN-BUDGET week; cadence step-down fully validated).
+
+**Continuous-improvement note**: Holiday no-op on weekday-falling holiday (Fri 1/1 NYE) is structurally identical to Christmas Day (Fri 12/25) handling. The Fri 1/1 fire was expected given `0 6 * * 1-5` cron has no holiday calendar; scheduler-fire timing 05:06 ET (~54min early vs 06:00 ET cron baseline; n=44+ consecutive early-fire observations = cosmetic variance). No rule changes needed; existing template covers cleanly.
+
+---
+
 ## 2026-12-31 Thu 14:10 ET — **W34 D4 MARKET-CLOSE EOD (NYE SHORT-SESSION / DUAL-USE MC + W34-WEEKLY-REVIEW) — W34 ALPHA ~+2.33pp POSITIVE A-GRADE / RECOVERY SCENARIO CONFIRMED / 2 Q SPENT**
 
 **Session**: market-close.md fired 14:10 ET (cron 15:00, ~52min early). NYE cash-close completed 1PM ET = clean authoritative reconciliation window (eliminates W31-pattern interim-vs-authoritative drift). Dual-use with W34-weekly-review per W33 lesson #3 template.
