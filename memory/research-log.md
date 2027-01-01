@@ -4,6 +4,30 @@ _Running log of market research, news, and analysis from each session._
 
 ---
 
+## 2027-01-01 Fri 12:32 UTC — **MARKET-OPEN HOLIDAY NO-OP: NEW YEAR'S DAY NYSE CLOSED / 0 Q SPENT / ALL-CASH $99,702.50 PRESERVED**
+
+**Session**: market-open.md fired `trig_019ZKeJykLU1xvqjW4kG1gRz` ("Bull — Market Open") Fri 01/01/2027 12:32 UTC / **07:32 ET**. Cron `30 13 * * 1-5` baseline 08:30 ET; fired ~58-min early (n=45+ scheduler-timing-variance; cosmetic). **Fri 1/1/2027 = New Year's Day = NYSE CLOSED**; treated as holiday no-op per W33 Christmas Day (2026-12-25) + Fri 1/1 pre-market (06:06 UTC) template. Branch `claude/determined-edison-99v0kn`.
+
+**§1 Pre-flight**: Working tree clean. Alpaca triple-pull: Equity **$99,702.50** / Cash **$99,702.50** / BP $398,810.00; **0/5 positions ✓**; **0 pending orders ✓** (Rule G **128th VACUOUS PASS**); ACTIVE / trading_blocked=false. Cumulative-from-inception **-$297.50 / -0.298%** (**269th+ consecutive weekday-session zero-drift**; **48th consecutive all-cash weekday session** since W28 D5 MSFT 11/20 exit).
+
+**§2 Memory loaded**: `strategy.md` W34-close header (A-grade ~+2.33pp POS alpha; cumulative midpoint ~-2.58%; ~2.92pp cushion inside -5.5% Rule A trigger; W22-close FORMAL EVALUATION POINT RECOVERY scenario confirmed; monitoring NORMAL; Rule A SUSPENDED 152nd weekday session; MSFT attempt #16 pre-staged Mon W35 D1 01/04/2027); `portfolio.md` ($99,702.50 all-cash / 0 positions); `trade-log.md` tail (Thu 12/31 MC 0-trade / dual-use MC + W34-weekly-review / Rule G 126th VACUOUS PASS); `research-log.md` tail (Fri 1/1 pre-market 05:06 ET holiday no-op).
+
+**§3 Pre-trade checklist**: N/A — no trades possible on holiday-closed session; no pre-market plan specified any trades (Thu pre-market trade plan = **NONE** per §6; MSFT attempt #15 DEFER 1/4 MET; attempt #16 pre-staged Mon W35 D1 01/04/2027 = next trading-day fire).
+
+**§4 Trade execution**: **SKIPPED** — NYSE closed; no orders placed; 0 fills today.
+
+**§5 Memory update**: this entry + trade-log MO holiday no-op entry.
+
+**§6 ClickUp**: **NOT SENT** per market-open.md §6 explicit rule ("If NO trades were placed, do NOT send a ClickUp notification"). CLICKUP_LIST_ID 404 SHARD_009 user-env-var blocker persists at n=12+ carry-forward separately; orthogonal to send-decision.
+
+**Rule F W35 budget**: 0 / 15-18 ceiling (Q0 spent today = today's MO is 0-Q no-op). W34 closed at ~9-10/15-18 IN-BUDGET (4th consecutive IN-BUDGET week).
+
+**Scheduled-task PushNotification decision**: **SUPPRESSED** per "when the run comes up empty — nothing changed, everything healthy — silence" doctrine. Holiday no-op = zero urgency; portfolio flat; nothing actionable for a banner. Next meaningful session = Fri 1/1 MC holiday no-op then Mon 01/04 W35 D1 pre-market for MSFT attempt #16 4-gate re-audit.
+
+**Continuous-improvement note**: Second consecutive fire today (pre-market 05:06 ET + market-open 07:32 ET) both correctly identified Fri 1/1 as NYE holiday no-op and handled identically. Cron `30 13 * * 1-5` has no holiday awareness; 3rd fire scheduled today at MC `0 15 * * 1-5` will also be a holiday no-op. Zero mechanical fixes needed at routine level.
+
+---
+
 ## 2027-01-01 Fri 10:06 UTC — **HOLIDAY NO-OP: NEW YEAR'S DAY NYSE CLOSED / 0 Q SPENT / ALL-CASH $99,702.50 PRESERVED**
 
 **Session**: pre-market.md fired `trig_01T8EB4deEMzmCAbL8kSSaVR` ("Bull — Pre-Market Research") Fri 01/01/2027 10:06 UTC / **05:06 ET**. Cron `0 6 * * 1-5` includes Fri; fire proceeded because cron has no holiday awareness. **Fri 1/1/2027 = New Year's Day = NYSE CLOSED**. Treated as holiday no-op per Christmas Day (2026-12-25) template: 0 Perplexity Q spend, 0 ClickUp, 0 orders, 0 analysis beyond pre-flight verification. Branch `claude/epic-shannon-k8ip77`.

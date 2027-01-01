@@ -4,6 +4,26 @@ _All trades Bull has executed. Updated after every session._
 
 ---
 
+## 2027-01-01 07:32 ET — **Fri W35 D(prelude) MARKET-OPEN HOLIDAY NO-OP (NEW YEAR'S DAY NYSE CLOSED) — 0-TRADE / Rule G 128th VACUOUS PASS / $99,702.50 ALL-CASH PRESERVED (48th consecutive all-cash weekday session)**
+
+**Session**: market-open.md fired `trig_019ZKeJykLU1xvqjW4kG1gRz` ("Bull — Market Open") Fri 01/01/2027 12:32 UTC / 07:32 ET. **NYSE CLOSED for New Year's Day**; treated as holiday no-op per Christmas Day (2026-12-25) template. Branch `claude/determined-edison-99v0kn`. Cron has no holiday awareness; fire proceeded mechanically.
+
+**Account (triple-pull)**: Equity **$99,702.50** / Cash **$99,702.50** / BP $398,810.00; **0/5 positions ✓**; **0 pending orders ✓** (Rule G **128th consecutive VACUOUS PASS**); ACTIVE / trading_blocked=false. Fills today = **0**. Cumulative-from-inception **-$297.50 / -0.298%** (**269th+ consecutive weekday-session zero-drift**; **48th consecutive all-cash weekday session** since W28 D5 MSFT 11/20 exit).
+
+**Pre-trade checklist**: N/A — NYSE closed; no trades possible; Thu 12/31 pre-market explicitly staged zero BUY candidates (MSFT attempt #15 DEFER 1/4 MET; attempt #16 pre-staged Mon W35 D1 01/04/2027).
+
+**Trades placed**: **NONE** (holiday no-op).
+**Stops set**: **NONE** (0 positions).
+**ClickUp notification**: **NOT SENT** per market-open.md §6 ("If NO trades were placed, do NOT send a ClickUp notification").
+
+**Rule A SUSPENDED continuation**: 152nd consecutive weekday session; 10Y carry 5.17% = +47bp above 4.70% auto-resume gate (structural blocker pinned over 3-day NYE weekend). Jan 26-27 2027 FOMC = next regime-defining catalyst (~3.5 weeks out).
+
+**Rule F W35 budget**: 0 / 15-18 ceiling (Q0 spent today = holiday no-op). W34 closed ~9-10/15-18 IN-BUDGET (4th consecutive IN-BUDGET week; cadence step-down validated).
+
+**Next session**: Fri 1/1 MC (holiday no-op expected) → Mon 01/04/2027 W35 D1 pre-market (MSFT attempt #16 4-gate re-audit + fresh post-NYE-weekend macro read).
+
+---
+
 ## 2026-12-31 14:10 ET — **Thu W34 D4 MARKET-CLOSE EOD (NYE SHORT-SESSION / 1PM ET CASH-CLOSE) — DUAL-USE MC + W34-WEEKLY-REVIEW / 0-TRADE / Rule G 126th VACUOUS PASS / $99,702.50 ALL-CASH PRESERVED (47th consecutive all-cash weekday session) / W34 ALPHA ~+2.33pp POSITIVE A-GRADE**
 
 **Session**: market-close.md fired `trig_01QVmaMLV1tGNmyQ7mXz7TuT` ("Bull — Market Close EOD") Thu 12/31 19:08 UTC / **14:10 ET**. MC cron `0 15 * * 1-5` = 15:00 ET; fired **~52-min early** (n=44+ scheduler-timing-variance; cosmetic). **NYE short-session 1PM ET cash-close completed 1h10m before MC fire = clean authoritative-close reconciliation window** (first clean MC fire on a holiday-short-session with cash-close already completed; eliminates recurring interim-vs-authoritative Perplexity-SPX drift artifact from W31-close pattern). Branch `claude/epic-davinci-dht0gw`. **DUAL-USE MC + W34-WEEKLY-REVIEW** per W33 lesson #3 codified template (Fri 1/1 NYE closed; today is final W34 session).
